@@ -83,7 +83,7 @@
   function mau(id) {
     const p = byId[id]; if (!p) return home();
     const i = PATS.indexOf(p), prev = PATS[i - 1], next = PATS[i + 1];
-    const sent = p.ex.map(e => `<div class="yf-sent"><div><div class="jp ${SHOW_PY ? "" : "yf-hide"}" lang="zh">${ruby(e.zh)}</div>${e.vi ? `<div class="yf-vi">${esc(e.vi)}</div>` : ""}</div>${SPK.replace("data-say", `data-say="${esc(plain(e.zh))}"`)}</div>`).join("");
+    const sent = p.ex.map(e => `<div class="yf-sent"><div><div class="jp ${SHOW_PY ? "" : "yf-hide"}" lang="zh">${rubyHL(e.zh, markers(p))}</div>${e.vi ? `<div class="yf-vi">${esc(e.vi)}</div>` : ""}</div>${SPK.replace("data-say", `data-say="${esc(plain(e.zh))}"`)}</div>`).join("");
     main.innerHTML = hero(`<span lang="zh" style="font-size:${p.p.length > 30 ? 22 : p.p.length > 14 ? 30 : 48}px;display:block;line-height:1.9" class="${SHOW_PY ? "" : "yf-hide"}">${ruby(p.pr || p.p)}</span>`, `${esc(gName(p.g))} · ${esc(cName(p.c))}${p.d ? " · " + esc(p.d) : ""}`, pill("Cấp", LVN[p.lv]) + pill("Số", String(p.n).padStart(3, "0"))) +
       `<div class="wrap"><a class="crumb" href="#/cap-do/${p.lv}">← ${LVN[p.lv]}</a>
       <div class="yf-tools"><button class="btn ${known(p.id) ? "btn--ghost" : "btn--primary"}" data-known>${known(p.id) ? "✓ Đã thuộc (bỏ đánh dấu)" : "Đánh dấu đã thuộc"}</button><button class="btn btn--ghost" data-py>${SHOW_PY ? "Ẩn pinyin" : "Hiện pinyin"}</button><button class="btn btn--ghost" data-say="${esc(plain(p.p).replace(/[^㐀-鿿]/g, ""))}">Nghe mẫu</button></div>
@@ -98,6 +98,17 @@
 
   /* ---------- luyện tập ---------- */
   const COMMON = ["的", "了", "在", "把", "被", "比", "就", "都", "也", "还", "很", "不", "没", "过", "着", "得", "地", "会", "能", "要", "和", "跟", "从", "对", "给", "又", "再", "才", "但是", "因为", "所以", "如果", "虽然"];
+  /* tô sáng dấu hiệu của điểm ngữ pháp trong câu ví dụ (giữ nguyên pinyin trên chữ) */
+  function rubyHL(zh, ms) {
+    const u = []; let i = 0;
+    for (const m of zh.matchAll(RB)) { for (const ch of zh.slice(i, m.index)) u.push([ch, ""]); u.push([m[1], m[2]]); i = m.index + m[0].length; }
+    for (const ch of zh.slice(i)) u.push([ch, ""]);
+    const t = u.map(x => x[0]).join(""), mask = new Array(u.length).fill(false);
+    [...(ms || [])].sort((a, b) => b.length - a.length).forEach(m => { let k = t.indexOf(m); while (k >= 0) { if (!mask.slice(k, k + m.length).some(Boolean)) for (let j = k; j < k + m.length; j++) mask[j] = true; k = t.indexOf(m, k + 1); } });
+    let o = "", on = false;
+    u.forEach((x, j) => { if (mask[j] && !on) { o += '<mark class="yf-hl">'; on = true; } if (!mask[j] && on) { o += "</mark>"; on = false; } o += x[1] ? "<ruby>" + esc(x[0]) + "<rt>" + esc(x[1]) + "</rt></ruby>" : esc(x[0]); });
+    return o + (on ? "</mark>" : "");
+  }
   function markers(p) {
     const raw = p.p.replace(/[（(][^）)]*[）)]/g, "").replace(/\d/g, "");
     return [...new Set(raw.split(/[、；;，,/／\s…·.:：“”"'+＋]+/).map(x => x.trim()).filter(x => /^[㐀-鿿]{1,3}$/.test(x)))];

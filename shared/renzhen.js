@@ -141,3 +141,30 @@
   });
 
 })();
+
+/* ---------- chọn cỡ chữ (nhỏ / vừa / lớn), lưu trên máy ---------- */
+(function () {
+  "use strict";
+  const KEY = "renzhen:fs", de = document.documentElement;
+  const page = (document.body && document.body.dataset.renzhen) || (/\/(hanzi|cihui|yufa|youxi|kouyu)\//.test(location.pathname) ? RegExp.$1 : "home");
+  de.dataset.page = page;
+  let cur = "m"; try { cur = localStorage.getItem(KEY) || "m"; } catch (e) { /* bỏ qua */ }
+  const apply = v => { cur = v; de.dataset.fs = v; try { localStorage.setItem(KEY, v); } catch (e) { /* bỏ qua */ } };
+  de.dataset.fs = cur;
+  const OPT = [["s", "Nhỏ", "文"], ["m", "Vừa", "文"], ["l", "Lớn", "文"]];
+  function mount() {
+    if (page === "home") return;
+    const tools = document.querySelector("[data-hk-tools]"); if (!tools || tools.querySelector(".hk-fs")) return;
+    const w = document.createElement("div"); w.className = "hk-fs";
+    w.innerHTML = '<button class="hk-btn" type="button" aria-haspopup="true" aria-expanded="false" title="Cỡ chữ" aria-label="Cỡ chữ">A<b>A</b></button><div class="hk-fsm" role="menu"><p>Cỡ chữ</p>' + OPT.map(o => '<button type="button" role="menuitemradio" data-fs="' + o[0] + '" aria-checked="false">' + o[1] + '<i style="font-size:' + (o[0] === "s" ? 14 : o[0] === "m" ? 18 : 23) + 'px">' + o[2] + '</i></button>').join("") + "</div>";
+    const btn = w.querySelector(".hk-btn"), menu = w.querySelector(".hk-fsm");
+    const mark = () => menu.querySelectorAll("[data-fs]").forEach(b => b.setAttribute("aria-checked", b.dataset.fs === cur));
+    btn.addEventListener("click", e => { e.stopPropagation(); const o = menu.classList.toggle("open"); btn.setAttribute("aria-expanded", o); mark(); });
+    menu.addEventListener("click", e => { const b = e.target.closest("[data-fs]"); if (!b) return; apply(b.dataset.fs); mark(); menu.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); });
+    document.addEventListener("click", () => { menu.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); });
+    const first = tools.querySelector(".tg") || tools.firstChild; tools.insertBefore(w, tools.querySelector(".themes,.hk-themes") || first);
+  }
+  const go = () => { mount(); setTimeout(mount, 60); setTimeout(mount, 400); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
+  window.addEventListener("load", mount);
+})();

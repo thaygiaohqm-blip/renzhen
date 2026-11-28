@@ -706,3 +706,7 @@ button.oi__g { cursor: pointer; }
   --coral: #e0533d; --coral-soft: #fdebe7; --cream: #f0f2f3; --bg: #f8f9f9; --line: #dcdfe1;
   --muted: #647078; --grid: rgba(143,166,178,.2); --band-sub: #c3ced5; --band-text: #eef1f3; --hero-text: #3b464c; --shadow: rgba(32,40,44,.16);
 }
+
+.yf-hl { background: color-mix(in srgb, var(--coral) 20%, transparent); color: var(--coral-ink, var(--coral)); border-radius: 5px; padding: 0 2px; font-weight: 800; box-shadow: 0 -2px 0 var(--coral) inset; }
+.yf-sent .jp { font-size: 25px; line-height: 2.4; }
+.yf-vi { font-size: 1.05em; }

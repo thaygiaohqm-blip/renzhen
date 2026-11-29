@@ -1,0 +1,24 @@
+.gt-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:20px 0}
+.gt-book{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);text-decoration:none;color:var(--ink)}
+.gt-book:hover{border-color:var(--mint)}
+.gt-book__lv{align-self:flex-start;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--mint-soft);color:var(--teal2,var(--ink))}
+.gt-book h3{margin:4px 0 0;font-size:19px}.gt-book p{margin:0;color:var(--muted);font-size:14px}
+.gt-book__zh{font-family:"Noto Serif SC",serif;font-size:26px;font-weight:700}
+.gt-lessons{display:grid;gap:10px;margin:18px 0}
+.gt-lesson{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);text-decoration:none;color:var(--ink)}
+.gt-lesson:hover{border-color:var(--mint)}
+.gt-no{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--mint-soft)}
+.gt-lesson b{display:block}.gt-lesson small{color:var(--muted)}
+.gt-text{margin:22px 0}.gt-text h2{font-size:18px;margin:0 0 4px}
+.gt-ctx{color:var(--muted);font-size:14px;margin:0 0 10px}
+.gt-line{display:flex;gap:12px;align-items:flex-start;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);margin:8px 0}
+.gt-sp{flex:none;min-width:64px;font-weight:700;font-size:13px;padding-top:6px;color:var(--teal2,var(--ink))}
+.gt-line .jp{font-size:24px;line-height:2.3}
+.gt-line ruby rt{font-size:.5em;color:var(--muted)}
+.gt-vi{color:var(--muted);font-size:15px}
+.gt-para .gt-line{display:block}
+.gt-hide-vi .gt-vi{visibility:hidden}
+.gt-tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.gt-miss{padding:14px 16px;border-radius:var(--r);background:var(--mint-soft);margin:16px 0}
+.gt-prog{font-size:13px;color:var(--muted)}
+@media(max-width:600px){.gt-line{flex-wrap:wrap;gap:4px 10px}.gt-sp{min-width:0;flex:0 0 100%;padding-top:0}.gt-line>div{flex:1 1 0;min-width:0}.gt-line .jp{font-size:22px}}

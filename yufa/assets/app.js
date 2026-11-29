@@ -225,10 +225,7 @@
   luyen = function (key, mode) { _luyen(key, mode); };
 
   /* ---------- giáo trình ---------- */
-  function giaotrinh() {
-    main.innerHTML = hero("Giáo trình", "Ngữ pháp theo từng bài của giáo trình bạn đang học.", "") +
-      `<div class="wrap"><div class="yf-note" style="background:var(--mint-soft);color:var(--ink)"><b>Đang chờ giáo trình.</b> Khi bạn gửi giáo trình, mỗi bài sẽ được gắn với các điểm ngữ pháp HSK 3.0 tương ứng và hiện ở đây, có luyện tập riêng theo từng bài. Hiện tại bạn có thể học theo <a href="#/">cấp độ</a> hoặc <a href="#/nhom">nhóm ngữ pháp</a>.</div></div>`;
-  }
+  function giaotrinh() { location.replace("../giaotrinh/"); }
 
   /* ---------- tìm kiếm ---------- */
   const fold = t => (t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/[1-5\s'’]/g, "");

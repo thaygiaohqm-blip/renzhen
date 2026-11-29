@@ -1,0 +1,383 @@
+@B b2|2|HSK 2|新HSK教程 2|Giáo trình Chuẩn HSK 3.0 · Quyển 2|Du lịch Bắc Kinh, sinh hoạt gia đình Trung Quốc, sinh nhật, thi cử, ăn uống và học tiếng Trung
+@L 1|她请我们吃了北京烤鸭|Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh
+#T Bài khóa 1
+白家月|请问，您是王一飞老师的姐姐吗？|Xin hỏi, chị là chị gái của cô Vương Nhất Phi phải không ạ?
+王一雪|是的，你们就是她的学生吧？|Đúng vậy, các em là học sinh của em ấy phải không?
+白家月|对。我是白家月，她是安妮。|Vâng. Em là Bạch Gia Nguyệt, bạn ấy là Annie.
+王一雪|你们好，我叫王一雪。一飞给我打电话了，让我来接你们。|Chào các em, chị tên là Vương Nhất Tuyết. Nhất Phi đã gọi điện cho chị, nhờ chị đến đón các em.
+安妮|谢谢您。|Em cảm ơn chị.
+王一雪|不客气。|Đừng khách sáo.
+#T Bài khóa 2
+王一雪|你们是第一次来北京吗？|Các em là lần đầu đến Bắc Kinh à?
+白家月|是的，我们都是第一次来。|Vâng, chúng em đều là lần đầu đến ạ.
+王一雪|你们是来学中文的吗？|Các em đến để học tiếng Trung à?
+安妮|不是，我们是来旅游的。|Không ạ, chúng em đến để du lịch.
+王一雪|我这几天都不忙，你们有事就找我。|Mấy ngày nay chị đều không bận, các em có việc gì cứ tìm chị.
+白家月|好的，谢谢您。|Vâng, cảm ơn chị.
+#T Bài khóa 3
+陈天中|喂，家月，你明天有时间吗？我想请你帮个忙。|A lô, Gia Nguyệt, ngày mai bạn có thời gian không? Mình muốn nhờ bạn giúp một việc.
+白家月|不好意思，天中，我已经到北京了。|Xin lỗi, Thiên Trung, mình đã đến Bắc Kinh rồi.
+陈天中|你是什么时候到的？|Bạn đến từ khi nào vậy?
+白家月|我是今天早上到的。你有事可以叫李文帮忙，他还在学校呢。|Mình đến sáng nay. Bạn có việc có thể nhờ Lý Văn giúp, cậu ấy vẫn còn ở trường.
+陈天中|好的，那我给他打个电话。|Được, vậy mình gọi cho cậu ấy.
+白家月|好，再见！|Được, tạm biệt!
+#T Bài khóa 4
+-|王老师，我们已经到北京了，是您姐姐来接的我们。她请我们吃了北京烤鸭，还给我们介绍了很多东西。我们的中文不太好，有时不太懂她的意思。|Thưa cô Vương, chúng em đã đến Bắc Kinh rồi, là chị gái cô đến đón chúng em. Chị ấy mời chúng em ăn vịt quay Bắc Kinh, còn giới thiệu cho chúng em rất nhiều thứ. Tiếng Trung của chúng em chưa tốt lắm, đôi khi không hiểu hết ý chị ấy.
+@L 2|还是打车去北大吧|Hay là đi taxi đến Bắc Đại đi
+#T Bài khóa 1
+白家月|请问，这儿有到北京大学的公交车吗？|Xin hỏi, ở đây có xe buýt đến Đại học Bắc Kinh không ạ?
+路人|有，但车站有点儿远。|Có, nhưng trạm xe hơi xa một chút.
+白家月|这儿好打车吗？|Ở đây có dễ bắt taxi không ạ?
+路人|好打车。|Dễ bắt.
+白家月|谢谢。安妮，我们还是打车去吧。|Cảm ơn ạ. Annie, hay là chúng ta đi taxi đi.
+安妮|好，没问题。|Được, không vấn đề gì.
+#T Bài khóa 2
+白家月|学校里人真多啊！|Trong trường đông người thật!
+安妮|是啊，北京大学有四万多名学生呢！|Đúng vậy, Đại học Bắc Kinh có hơn bốn vạn sinh viên đấy!
+白家月|你是怎么知道的？|Sao bạn biết vậy?
+安妮|是网上说的，网上还说北京大学有三千多名外国学生。|Là trên mạng nói, trên mạng còn nói Đại học Bắc Kinh có hơn ba nghìn sinh viên nước ngoài.
+白家月|我也想来这儿学习。|Mình cũng muốn đến đây học.
+安妮|那边就有一间教室，我们去看一下吧。|Bên kia có một phòng học, chúng ta đến xem thử đi.
+#T Bài khóa 3
+安妮|家月，你看，学校里有家电影院！|Gia Nguyệt, bạn nhìn kìa, trong trường có một rạp chiếu phim!
+白家月|是啊，电影院还不小。|Đúng vậy, rạp còn không nhỏ nữa.
+安妮|他们卖的电影票也很便宜。|Vé phim họ bán cũng rất rẻ.
+白家月|天啊！有的还不到二十块钱。|Trời ơi! Có vé còn chưa đến hai mươi tệ.
+安妮|那你想不想去看个电影？|Vậy bạn có muốn đi xem phim không?
+白家月|还是别看电影了，北京大学就很好看！|Thôi đừng xem phim nữa, chỉ riêng Đại học Bắc Kinh đã rất đẹp rồi!
+#T Bài khóa 4
+-|北京大学很大，有四万多名学生。学校很漂亮，里边还有家电影院，电影票也不贵，我们有时间还想再过来看个电影。|Đại học Bắc Kinh rất rộng, có hơn bốn vạn sinh viên. Trường rất đẹp, bên trong còn có một rạp chiếu phim, vé phim cũng không đắt, nếu có thời gian chúng tôi còn muốn quay lại xem một bộ phim.
+@L 3|我想去西安旅游|Tôi muốn đi du lịch Tây An
+#T Bài khóa 1
+王一雪|今天回来这么晚啊！|Hôm nay anh về muộn thế!
+刘明|工作太多了，下班的时候没做完。|Công việc nhiều quá, lúc tan làm vẫn chưa làm xong.
+王一雪|菜都做好了，过来吃饭吧。|Em nấu xong hết rồi, lại ăn cơm đi.
+刘明|我想休息一下，喝杯水。|Anh muốn nghỉ một lát, uống cốc nước.
+王一雪|好的。|Vâng.
+#T Bài khóa 2
+刘明|我们找个时间去旅游，怎么样？|Chúng mình tìm thời gian đi du lịch nhé, thấy sao?
+王一雪|好啊，我也很想一起出去玩。|Được chứ, em cũng rất muốn cùng đi chơi.
+刘明|你想去哪儿？|Em muốn đi đâu?
+王一雪|我还没想好呢。|Em còn chưa nghĩ ra.
+刘明|那你再想一想，你想好了，我来买票。|Vậy em nghĩ thêm đi, khi nào em nghĩ xong, anh sẽ mua vé.
+#T Bài khóa 3
+刘明|吃个苹果吧，我都洗好了。|Ăn quả táo đi, anh rửa xong hết rồi.
+王一雪|好的。|Vâng.
+刘明|就在桌子上，你自己拿。|Ở trên bàn đó, em tự lấy nhé.
+王一雪|我去洗洗手。对了，我们去西安旅游，怎么样？|Em đi rửa tay đã. À này, chúng mình đi du lịch Tây An nhé, thấy sao?
+刘明|为什么想去西安？|Sao em lại muốn đi Tây An?
+王一雪|我看了看网上的介绍，这个时候去西安很不错！|Em đã xem qua giới thiệu trên mạng, thời điểm này đi Tây An rất tuyệt!
+#T Bài khóa 4
+-|早上，刘明开车送孩子去学校，送完孩子回家后，医院就来电话了，让他回去上班。我觉得他这个月每天都很累，真想让他休息休息。|Buổi sáng, Lưu Minh lái xe đưa con đến trường, đưa con xong về đến nhà thì bệnh viện gọi điện, bảo anh quay lại làm việc. Tôi thấy tháng này ngày nào anh ấy cũng rất mệt, thật muốn để anh ấy nghỉ ngơi một chút.
+@L 4|你穿红色的很好看|Bạn mặc màu đỏ rất đẹp
+#T Bài khóa 1
+刘小雪|妈妈，我们来过这家商场吗？|Mẹ ơi, chúng ta đã đến trung tâm thương mại này chưa?
+王一雪|没来过，这是新开的。|Chưa đến, đây mới mở.
+刘小雪|我们进去看看吧。|Chúng ta vào xem thử đi.
+王一雪|好啊！你想买点儿什么？|Được thôi! Con muốn mua gì?
+刘小雪|我想买条裤子。|Con muốn mua một cái quần.
+王一雪|没问题。|Không vấn đề gì.
+#T Bài khóa 2
+刘小雪|妈妈，我想买这条白色的裤子。|Mẹ ơi, con muốn mua cái quần màu trắng này.
+王一雪|你有很多白色的衣服，为什么还买白色的？|Con có nhiều quần áo màu trắng rồi, sao còn mua màu trắng?
+刘小雪|因为我喜欢白色啊！|Vì con thích màu trắng mà!
+王一雪|我觉得这条白色的不太好看，你试试那条红色的吧。|Mẹ thấy cái màu trắng này không đẹp lắm, con thử cái màu đỏ kia xem.
+刘小雪|我没穿过红色的，红色的好看吗？|Con chưa mặc màu đỏ bao giờ, màu đỏ có đẹp không?
+王一雪|就是因为没穿过，所以要试试啊！|Chính vì chưa mặc bao giờ nên mới phải thử chứ!
+#T Bài khóa 3
+刘小雪|妈妈，我想买个新书包。|Mẹ ơi, con muốn mua một cái cặp mới.
+王一雪|好，那边卖书包，我们过去看看吧。|Được, bên kia bán cặp, chúng ta qua xem thử.
+刘小雪|这么多漂亮的书包！|Nhiều cặp đẹp quá!
+王一雪|红色的、绿色的、黑色的，你想买哪个？|Màu đỏ, màu xanh lá, màu đen, con muốn mua cái nào?
+刘小雪|绿色的吧。|Màu xanh lá đi ạ.
+王一雪|不错，我也觉得绿色的更好看。|Được đấy, mẹ cũng thấy màu xanh lá đẹp hơn.
+#T Bài khóa 4
+-|我和妈妈去了一家商场。因为是新开的，所以这几天东西很便宜。商场里的衣服颜色很多。我没穿过红色的裤子，妈妈让我试了试，我觉得我穿红色的也很好看。|Tôi và mẹ đã đến một trung tâm thương mại. Vì mới khai trương nên mấy ngày nay đồ rất rẻ. Quần áo trong đó có rất nhiều màu. Tôi chưa từng mặc quần màu đỏ, mẹ bảo tôi thử, tôi thấy mình mặc màu đỏ cũng rất đẹp.
+@L 5|第一次去中国朋友家|Lần đầu đến nhà bạn Trung Quốc
+#T Bài khóa 1
+安妮|家月，快下来吧，第一次去中国朋友家，别晚了。|Gia Nguyệt, xuống nhanh đi, lần đầu đến nhà bạn Trung Quốc, đừng đến muộn.
+白家月|还有时间，你上来吧。|Vẫn còn thời gian, bạn lên đây đi.
+安妮|我不上去了，就在下面等你。|Mình không lên đâu, đợi bạn ở dưới này.
+白家月|那我一会儿就下去。|Vậy lát nữa mình xuống.
+安妮|你快点儿吧。|Bạn nhanh lên nhé.
+白家月|没事，一雪姐说11点前到就可以。|Không sao, chị Nhất Tuyết nói trước 11 giờ đến là được.
+#T Bài khóa 2
+王一雪|家月、安妮，快进来！我给你们介绍一下，这是孩子们的爷爷、奶奶。|Gia Nguyệt, Annie, mau vào đi! Chị giới thiệu một chút, đây là ông bà của các cháu.
+白家月|你们好！|Chào ông bà ạ!
+王一雪|爸，妈，这是白家月，这是安妮。她们都是一飞的学生。|Bố, mẹ, đây là Bạch Gia Nguyệt, đây là Annie. Hai bạn đều là học sinh của Nhất Phi.
+爷爷奶奶|家月、安妮，你们好！|Gia Nguyệt, Annie, chào hai cháu!
+白家月|这是送你们的礼物。|Đây là quà tặng ông bà ạ.
+爷爷奶奶|你们太客气了，还拿这么多礼物来！|Các cháu khách sáo quá, còn mang nhiều quà thế này!
+白家月|一雪姐，这是给孩子们准备的礼物。|Chị Nhất Tuyết, đây là quà em chuẩn bị cho các cháu.
+王一雪|谢谢！你们别客气，快坐吧！|Cảm ơn các em! Đừng khách sáo, ngồi nhanh đi!
+#T Bài khóa 3
+王一雪|都12点了，我们吃饭吧。|Đã 12 giờ rồi, chúng ta ăn cơm thôi.
+白家月|这么多好吃的，您太客气了！|Nhiều món ngon thế này, chị khách sáo quá!
+王一雪|都是我自己做的，你们多吃点儿。|Đều là chị tự nấu, các em ăn nhiều vào nhé.
+白家月|奶茶也很好喝，是您自己做的吗？|Trà sữa cũng rất ngon, là chị tự làm ạ?
+王一雪|不是，奶茶是爷爷买的。|Không phải, trà sữa là ông mua.
+白家月|在哪儿买的？我还没喝过这么好喝的奶茶。|Mua ở đâu vậy ạ? Em chưa từng uống trà sữa nào ngon thế này.
+王一雪|就在前边的商场，吃完饭你们可以跟我去看看。|Ở ngay trung tâm thương mại phía trước, ăn xong các em có thể theo chị đi xem.
+#T Bài khóa 4
+-|回国前一天，我们去一雪姐家了。到她家的时候，饭菜都做好了。刘爷爷还准备了奶茶。因为吃了太多东西，我们吃完饭是走回酒店的。|Một ngày trước khi về nước, chúng tôi đến nhà chị Nhất Tuyết. Khi đến nơi, cơm nước đã làm xong. Ông Lưu còn chuẩn bị trà sữa. Vì ăn quá nhiều nên ăn xong chúng tôi đi bộ về khách sạn.
+@L 6|小雪，生日快乐！|Tiểu Tuyết, chúc mừng sinh nhật!
+#T Bài khóa 1
+王一雪|明天就是女儿的生日了。|Ngày mai là sinh nhật con gái rồi.
+刘明|你不说，我还真忘了。我们给她准备个什么礼物呢？|Em không nói thì anh quên mất thật. Chúng ta chuẩn bị quà gì cho con nhỉ?
+王一雪|她喜欢画画，你觉得画笔怎么样？|Con thích vẽ, anh thấy bút vẽ thế nào?
+刘明|就送画笔吧！|Vậy tặng bút vẽ đi!
+王一雪|那我明天上午就去买。|Thế sáng mai em đi mua.
+刘明|好的！我再给她买个大大的生日蛋糕。|Được! Anh sẽ mua thêm cho con một cái bánh sinh nhật thật to.
+#T Bài khóa 2
+刘明|小雪，生日快乐！|Tiểu Tuyết, chúc mừng sinh nhật!
+刘小明|姐姐，生日快乐！|Chị ơi, chúc mừng sinh nhật!
+王一雪|小雪，这是爸爸、妈妈送你的礼物。|Tiểu Tuyết, đây là quà bố mẹ tặng con.
+刘明|你打开看看喜欢不喜欢。|Con mở ra xem có thích không.
+刘小雪|画笔！我很喜欢！|Bút vẽ! Con rất thích!
+王一雪|那你想画点儿什么？|Vậy con muốn vẽ gì?
+刘小雪|画我们的家！有爸爸、妈妈、弟弟，还有黑色的狗、白色的猫什么的。|Vẽ gia đình mình! Có bố, mẹ, em trai, còn có chú chó đen, chú mèo trắng nữa.
+刘小明|那我要画一个穿白色衣服的姐姐。|Vậy em sẽ vẽ một chị gái mặc quần áo màu trắng.
+#T Bài khóa 3
+刘明|小雪，看看今天有什么好吃的。|Tiểu Tuyết, xem hôm nay có món gì ngon này.
+刘小雪|长长的面条儿，大大的蛋糕。|Mì sợi dài, bánh kem to.
+刘明|你看，还有鱼啊肉啊什么的，都是你喜欢吃的。|Con xem, còn có cá, thịt nữa, đều là món con thích ăn.
+刘小雪|谢谢爸爸、妈妈！|Con cảm ơn bố mẹ!
+王一雪|快去叫弟弟过来吃饭吧，吃完饭我们还要出去玩呢。|Mau gọi em lại ăn cơm đi, ăn xong chúng ta còn ra ngoài chơi nữa.
+刘小雪|过生日真好啊！|Được đón sinh nhật thật tuyệt!
+王一雪|是的，过生日就要吃好吃的，还要高高兴兴地玩。|Đúng vậy, đón sinh nhật thì phải ăn món ngon, còn phải chơi vui vẻ nữa.
+#T Bài khóa 4
+-|今天是女儿的生日。我们买了蛋糕，做了面条儿，还做了鱼啊肉啊什么的。吃完晚饭，一家人去看了个电影。回家后，孩子们早早地就上床了。明天不上学，他们说要舒舒服服地睡一觉，让我们晚点儿叫他们起床。这是很忙、很累，但很快乐的一天。|Hôm nay là sinh nhật con gái. Chúng tôi mua bánh kem, nấu mì, còn nấu cả cá, thịt. Ăn tối xong, cả nhà đi xem phim. Về nhà, các con đi ngủ sớm. Ngày mai không phải đi học, các con nói muốn ngủ một giấc thật thoải mái, bảo chúng tôi gọi dậy muộn một chút. Đây là một ngày rất bận, rất mệt, nhưng rất vui.
+@L 7|他篮球打得很好|Anh ấy chơi bóng rổ rất giỏi
+#T Bài khóa 1
+陈天中|安妮，你是什么时候从北京回来的？|Annie, bạn từ Bắc Kinh về khi nào vậy?
+安妮|昨天下午。天中，你怎么一下课就往外跑？|Chiều hôm qua. Thiên Trung, sao vừa tan học là bạn chạy ra ngoài ngay thế?
+陈天中|我跟同学说好了，一起去打篮球。|Mình hẹn với các bạn rồi, cùng đi chơi bóng rổ.
+安妮|我也想跟你们一起玩。|Mình cũng muốn chơi cùng các bạn.
+陈天中|没问题，走吧。|Không vấn đề gì, đi thôi.
+#T Bài khóa 2
+安妮|天中，你是不是很喜欢打篮球？|Thiên Trung, bạn có phải rất thích chơi bóng rổ không?
+陈天中|没错。|Đúng vậy.
+安妮|你还喜欢什么运动？|Bạn còn thích môn thể thao nào nữa?
+陈天中|我还喜欢踢足球，一到星期天就跟朋友们去踢球。|Mình còn thích đá bóng, cứ đến Chủ nhật là cùng bạn bè đi đá bóng.
+安妮|你踢得怎么样？|Bạn đá thế nào?
+陈天中|我踢得还可以。|Mình đá cũng tạm được.
+#T Bài khóa 3
+陈天中|你篮球打得怎么样？|Bạn chơi bóng rổ thế nào?
+安妮|打得还可以。|Cũng tạm được.
+陈天中|跑步呢？你跑得快不快？|Còn chạy bộ thì sao? Bạn chạy có nhanh không?
+安妮|我跑得不快，也不太喜欢跑步。|Mình chạy không nhanh, cũng không thích chạy bộ lắm.
+陈天中|那你喜欢游泳吗？|Vậy bạn có thích bơi không?
+安妮|喜欢，但我游泳游得不快。|Thích, nhưng mình bơi không nhanh.
+#T Bài khóa 4
+-|我的爱好是运动。从上小学开始，我每天都跟爸爸去运动。现在我篮球打得很好，足球踢得不错，游泳游得也很快。我一有时间就去运动。|Sở thích của tôi là thể thao. Từ khi học tiểu học, ngày nào tôi cũng cùng bố đi tập thể thao. Bây giờ tôi chơi bóng rổ rất giỏi, đá bóng khá tốt, bơi cũng rất nhanh. Hễ có thời gian là tôi đi tập thể thao.
+@L 8|虽然你忘了，但是我记得|Tuy bạn quên, nhưng tôi nhớ
+#T Bài khóa 1
+王一雪|你看，这两块手表怎么样？|Anh xem, hai chiếc đồng hồ này thế nào?
+刘明|都不错！|Đều không tồi!
+王一雪|我喜欢左边这个。|Em thích chiếc bên trái.
+刘明|我也觉得左边的比右边的好看。|Anh cũng thấy chiếc bên trái đẹp hơn chiếc bên phải.
+王一雪|你看看要多少钱！|Anh xem giá bao nhiêu này!
+刘明|真不便宜！八千八！|Đúng là không rẻ! Tám nghìn tám!
+#T Bài khóa 2
+刘明|今天有不少电影，我们看个电影吧。|Hôm nay có khá nhiều phim, chúng mình xem một bộ nhé.
+王一雪|好啊！我们看哪个？|Được chứ! Chúng mình xem phim nào?
+刘明|我记得你喜欢看爱情片，我们看那个爱情片，怎么样？|Anh nhớ em thích xem phim tình cảm, mình xem phim tình cảm kia nhé?
+王一雪|还是看这个吧，我看网上说这个电影比那个爱情片更有意思。|Hay là xem phim này đi, em xem trên mạng nói phim này hay hơn phim tình cảm kia.
+刘明|好。我去买票。|Được. Anh đi mua vé.
+王一雪|到网上买吧，网上买比在这里买便宜。|Mua trên mạng đi, mua trên mạng rẻ hơn mua ở đây.
+#T Bài khóa 3
+刘明|您好！就要这几个菜吧，谢谢！|Chào chị! Cứ gọi mấy món này nhé, cảm ơn!
+王一雪|怎么点这么多菜？|Sao gọi nhiều món thế?
+刘明|你想想，今天是几月几号？|Em nghĩ xem, hôm nay là ngày mấy tháng mấy?
+王一雪|8月27号。啊！我的生日！|Ngày 27 tháng 8. A! Sinh nhật em!
+刘明|生日快乐！虽然你忘了，但是我记得。看看这是什么？|Chúc mừng sinh nhật! Tuy em quên, nhưng anh nhớ. Xem đây là gì này?
+王一雪|手表！吃饭、看电影、买手表，今天花了不少钱吧？|Đồng hồ! Ăn cơm, xem phim, mua đồng hồ, hôm nay tốn không ít tiền nhỉ?
+刘明|虽然花了一些钱，但是我们过了一个快乐的生日。|Tuy tốn một ít tiền, nhưng chúng ta đã có một sinh nhật vui vẻ.
+#T Bài khóa 4
+-|虽然妻子忘了今天是自己的生日，但是丈夫记得。丈夫请妻子去饭馆吃饭、去电影院看电影，还给妻子买了一块非常漂亮的手表。妻子觉得今天很快乐。|Tuy người vợ quên hôm nay là sinh nhật của mình, nhưng người chồng nhớ. Chồng mời vợ đi nhà hàng ăn cơm, đến rạp xem phim, còn mua cho vợ một chiếc đồng hồ rất đẹp. Người vợ thấy hôm nay rất vui.
+@L 9|我去买杯奶茶|Tôi đi mua cốc trà sữa
+#T Bài khóa 1
+王一雪|儿子的裤子坏了，我们给他买条新的吧。|Quần của con trai hỏng rồi, mình mua cho nó cái mới nhé.
+刘明|好啊。|Được thôi.
+王一雪|你看这条黑色的怎么样？|Anh xem cái màu đen này thế nào?
+刘明|没有你上次买的那条好看。|Không đẹp bằng cái lần trước em mua.
+王一雪|旁边那个男孩儿就穿了这样的裤子，我觉得很好看啊！|Cậu bé bên cạnh mặc đúng kiểu quần này, em thấy rất đẹp mà!
+刘明|儿子的个子没有他那么高，穿上就不会太好看。|Con trai mình không cao bằng cậu bé đó, mặc vào sẽ không đẹp lắm.
+王一雪|好吧，我们再去那边看看。|Được rồi, chúng ta qua bên kia xem thử.
+#T Bài khóa 2
+王一雪|门口有家奶茶店。你想喝杯奶茶吗？|Ở cửa có một tiệm trà sữa. Anh có muốn uống một cốc trà sữa không?
+刘明|我想喝咖啡，还是去咖啡店吧。|Anh muốn uống cà phê, hay là đến quán cà phê đi.
+王一雪|咖啡店离这儿有点儿远。|Quán cà phê cách đây hơi xa.
+刘明|没关系，那家店的咖啡很好喝。|Không sao, cà phê quán đó rất ngon.
+王一雪|那你等一下，我去买杯奶茶。|Vậy anh đợi một chút, em đi mua cốc trà sữa.
+刘明|你不想喝咖啡吗？|Em không muốn uống cà phê à?
+王一雪|喝了咖啡，晚上就别想睡觉了。|Uống cà phê rồi thì buổi tối đừng hòng ngủ được.
+#T Bài khóa 3
+刘明|我们打车回去吧。|Chúng mình đi taxi về nhé.
+王一雪|这里离家很近，还是走路吧。|Ở đây cách nhà rất gần, hay là đi bộ đi.
+刘明|要走多长时间？|Phải đi bao lâu?
+王一雪|走半个多小时就到了。|Đi hơn nửa tiếng là tới.
+刘明|好的。每天上下班都坐车，今天运动运动吧。|Được. Ngày nào đi làm, tan làm cũng đi xe, hôm nay vận động một chút.
+#T Bài khóa 4
+-|这周刘明休息，我下班后跟他去了一家商店。商店里边的衣服没有大商场里的好看。我们没有买到喜欢的衣服，从商店出来就到咖啡店坐了坐。因为想运动运动，所以喝完东西，我们就走回家了。|Tuần này Lưu Minh được nghỉ, tan làm tôi cùng anh ấy đến một cửa hàng. Quần áo trong cửa hàng không đẹp bằng ở trung tâm thương mại lớn. Chúng tôi không mua được bộ nào ưng ý, ra khỏi cửa hàng thì vào quán cà phê ngồi một lát. Vì muốn vận động một chút nên uống xong, chúng tôi đi bộ về nhà.
+@L 10|就要考试了|Sắp thi rồi
+#T Bài khóa 1
+刘明|小明，你们明天开学，你准备好了吗？|Tiểu Minh, mai con khai giảng, con chuẩn bị xong chưa?
+刘小明|明天就开学啊？爸爸，我的书包你看见了吗？|Mai đã khai giảng rồi à? Bố ơi, bố có thấy cặp của con không?
+刘明|书包在门后面。|Cặp ở sau cánh cửa.
+刘小明|书在哪儿呢？笔呢？|Sách ở đâu ạ? Bút đâu?
+刘明|书在床上，笔在桌子上。|Sách ở trên giường, bút ở trên bàn.
+刘小明|太好了！现在都准备好了。|Tốt quá! Giờ chuẩn bị xong hết rồi.
+刘明|这次爸爸帮你，下次你自己准备，好不好？|Lần này bố giúp con, lần sau con tự chuẩn bị, được không?
+刘小明|好！|Vâng!
+#T Bài khóa 2
+王一雪|小雪，你在做什么呢？|Tiểu Tuyết, con đang làm gì đấy?
+刘小雪|明天考试，我在看书呢。|Mai thi, con đang xem sách ạ.
+王一雪|这些词要好好看看。|Những từ này phải xem kỹ.
+刘小雪|我看过了，意思也都懂了。|Con xem rồi, nghĩa cũng hiểu hết rồi.
+王一雪|你的本子呢？本子上做错的题也要看一看。|Vở của con đâu? Những câu làm sai trong vở cũng cần xem lại.
+刘小雪|妈妈，是您准备考试还是我准备考试？|Mẹ ơi, là mẹ chuẩn bị thi hay con chuẩn bị thi vậy?
+#T Bài khóa 3
+刘小雪|妈妈，我回来了！|Mẹ ơi, con về rồi!
+王一雪|我买了奶茶，就在桌子上，自己去拿吧。|Mẹ mua trà sữa rồi, ở trên bàn, con tự lấy nhé.
+刘小雪|谢谢妈妈！|Con cảm ơn mẹ!
+王一雪|今天考试考得怎么样？|Hôm nay con thi thế nào?
+刘小雪|我觉得比上次好。|Con thấy tốt hơn lần trước.
+王一雪|真不错！饭菜快要做好了，你叫弟弟一起去洗手吧。|Giỏi lắm! Cơm nước sắp xong rồi, con gọi em cùng đi rửa tay đi.
+刘小明|妈妈，我是第一名，姐姐还没洗完呢。|Mẹ ơi, con nhất rồi, chị còn chưa rửa xong ạ.
+王一雪|你洗得真快啊！|Con rửa nhanh thật đấy!
+#T Bài khóa 4
+-|快要开学了，爸爸帮弟弟准备书包、本子和笔。我就要考试了，妈妈让我看书、看做错的题。我们上学，爸爸、妈妈比我们还忙。我问他们：“是我和弟弟上学还是你们上学？”我问完，他们都笑了。|Sắp khai giảng rồi, bố giúp em trai chuẩn bị cặp, vở và bút. Tôi sắp thi, mẹ bảo tôi xem sách, xem lại những câu làm sai. Chúng tôi đi học, bố mẹ còn bận hơn chúng tôi. Tôi hỏi họ: "Là tôi và em đi học hay là bố mẹ đi học?" Tôi hỏi xong, họ đều cười.
+@L 11|我最喜欢吃中国菜|Tôi thích nhất món ăn Trung Quốc
+#T Bài khóa 1
+王一飞|家月，都下课了，你怎么还不回家？|Gia Nguyệt, tan học rồi, sao em còn chưa về nhà?
+白家月|我头疼，不太舒服。|Em bị đau đầu, hơi khó chịu ạ.
+王一飞|你这几天经常头疼，去医院看看吧。|Mấy hôm nay em hay đau đầu, đến bệnh viện khám đi.
+白家月|我想休息一下，现在不能动，一动就疼。|Em muốn nghỉ một lát, bây giờ không cử động được, cử động là đau.
+王一飞|那你在这儿坐着，我去开车，一会儿送你去医院。|Vậy em ngồi đây, cô đi lấy xe, lát nữa đưa em đến bệnh viện.
+白家月|谢谢王老师。|Em cảm ơn cô Vương.
+#T Bài khóa 2
+王一飞|现在路上车多，还下着雪，我开慢一点儿。|Bây giờ trên đường nhiều xe, lại đang có tuyết, cô lái chậm một chút.
+白家月|没问题，现在头没那么疼了。|Không sao ạ, bây giờ đầu đỡ đau hơn rồi.
+王一飞|好。李文来电话了，你帮我接一下。|Được. Lý Văn gọi điện đến, em nghe giúp cô nhé.
+白家月|喂，李文，王老师开着车呢，你找她有事吗？|A lô, Lý Văn, cô Vương đang lái xe, bạn tìm cô có việc gì không?
+李文|没什么事。今天雪这么大，你们开车去哪儿啊？|Không có việc gì. Hôm nay tuyết to thế này, các bạn lái xe đi đâu vậy?
+白家月|去医院，我头有点儿疼。|Đi bệnh viện, mình hơi đau đầu.
+李文|那我一会儿去看看你。|Vậy lát nữa mình đến thăm bạn.
+#T Bài khóa 3
+白家月|李文，快请进！|Lý Văn, mời vào nhanh!
+李文|家月，你怎么样了？头还疼吗？|Gia Nguyệt, bạn thế nào rồi? Còn đau đầu không?
+白家月|不那么疼了。医生开了一些药，吃完就好多了。|Không đau như trước nữa. Bác sĩ kê một ít thuốc, uống xong đỡ nhiều rồi.
+李文|那就好！|Thế thì tốt!
+王一飞|家月，你想不想吃点儿东西？|Gia Nguyệt, em có muốn ăn chút gì không?
+李文|吃点儿吧，身体不舒服时更要好好吃饭。|Ăn chút đi, lúc người không khỏe càng phải ăn uống đàng hoàng.
+白家月|吃点儿什么呢？|Ăn gì bây giờ ạ?
+王一飞|你最喜欢吃中国菜，我做几个中国菜吧。|Em thích nhất món Trung Quốc, cô nấu mấy món Trung Quốc nhé.
+白家月|好的，谢谢王老师。|Vâng, cảm ơn cô Vương.
+#T Bài khóa 4
+-|我这几天经常头疼，从药店买了点儿药，没去医院。今天下课后，王老师看我不舒服，就送我去医院了。从医院回来，李文也来看我了。现在他们都回去了，我也要睡觉了。|Mấy hôm nay tôi hay đau đầu, mua ít thuốc ở hiệu thuốc, không đến bệnh viện. Hôm nay sau giờ học, cô Vương thấy tôi không khỏe nên đưa tôi đến bệnh viện. Từ bệnh viện về, Lý Văn cũng đến thăm tôi. Bây giờ họ đã về hết, tôi cũng sắp đi ngủ rồi.
+@L 12|这里比北京冷多了|Ở đây lạnh hơn Bắc Kinh nhiều
+#T Bài khóa 1
+王一雪|喂，家月，是你啊！有什么事情吗？|A lô, Gia Nguyệt, là em à! Có chuyện gì không?
+白家月|没什么事，就想跟您说说话。|Không có gì ạ, chỉ muốn nói chuyện với chị thôi.
+王一雪|好啊。你今天没课吗？|Được chứ. Hôm nay em không có tiết à?
+白家月|下午有课。您那里天气怎么样？|Chiều em có tiết. Chỗ chị thời tiết thế nào ạ?
+王一雪|北京这几天虽然是晴天，但是有点儿冷。|Mấy hôm nay Bắc Kinh tuy trời nắng nhưng hơi lạnh.
+白家月|我这里比北京冷多了，外边还正下着雪呢！|Chỗ em lạnh hơn Bắc Kinh nhiều, bên ngoài còn đang có tuyết rơi nữa!
+#T Bài khóa 2
+王一雪|喂，一飞，听家月说你那边下雪了，下得大不大？|A lô, Nhất Phi, nghe Gia Nguyệt nói chỗ em có tuyết, tuyết có to không?
+王一飞|今天不大，昨天比今天下得大。|Hôm nay không to, hôm qua to hơn hôm nay.
+王一雪|天气不好，你去外面的时候多穿点儿衣服。|Thời tiết xấu, lúc em ra ngoài nhớ mặc thêm áo.
+王一飞|这几天我在网上上课，没出去过。|Mấy hôm nay em dạy học trực tuyến, chưa ra ngoài.
+王一雪|那就好，有事记得给我打电话。|Vậy thì tốt, có việc nhớ gọi điện cho chị.
+王一飞|好的。现在不下雪了，我出去买点儿吃的。|Vâng. Bây giờ tuyết ngừng rồi, em ra ngoài mua chút đồ ăn.
+王一雪|一次多买点儿，阴天下雪什么的就少出去吧。|Mua nhiều một lần, những hôm trời âm u, có tuyết thì ra ngoài ít thôi.
+#T Bài khóa 3
+李文|喂，家月，今天天气不错，我们去跑步吧！|A lô, Gia Nguyệt, hôm nay thời tiết đẹp, chúng ta đi chạy bộ đi!
+白家月|你跑步跑得比我快，我们能一起跑吗？|Bạn chạy nhanh hơn mình, chúng ta chạy cùng nhau được không?
+李文|可以的，我慢慢跑，等着你。|Được chứ, mình chạy chậm, đợi bạn.
+白家月|好吧。你真爱跑步啊！|Được rồi. Bạn thích chạy bộ thật đấy!
+李文|我从小就经常跟爸爸跑步，跑步能让人快乐！|Từ nhỏ mình đã hay chạy bộ cùng bố, chạy bộ làm người ta vui!
+白家月|好，那我准备一下。我现在坐地铁去找你，一会儿楼下见。|Được, vậy mình chuẩn bị một chút. Bây giờ mình đi tàu điện ngầm đến chỗ bạn, lát nữa gặp ở dưới nhà.
+#T Bài khóa 4
+-|前几天天气不好，我没走路，每天坐两站地铁去学校。今天是个大晴天，李文让我跟他去外面跑步。他小时候经常跑步，跑得比我快，但是他会等我。跟李文一起跑步，我好高兴啊！|Mấy hôm trước thời tiết xấu, tôi không đi bộ mà mỗi ngày ngồi hai trạm tàu điện ngầm đến trường. Hôm nay trời nắng đẹp, Lý Văn rủ tôi ra ngoài chạy bộ. Hồi nhỏ anh ấy hay chạy bộ, chạy nhanh hơn tôi, nhưng anh ấy chờ tôi. Chạy bộ cùng Lý Văn, tôi vui quá!
+@L 13|我们爱上中文课|Chúng tôi yêu những giờ học tiếng Trung
+#T Bài khóa 1
+白家月|时间过得真快啊！新年就要到了。|Thời gian trôi nhanh thật! Năm mới sắp đến rồi.
+陈天中|这一年王老师教我们中文，每天工作都很累。|Cả năm nay cô Vương dạy tiếng Trung cho chúng ta, ngày nào làm việc cũng rất mệt.
+白家月|是啊，她教得很好。因为她，我们都非常爱上中文课。|Đúng vậy, cô dạy rất hay. Nhờ cô mà chúng ta đều rất yêu giờ học tiếng Trung.
+陈天中|我们给她准备个新年礼物吧。你觉得送给她什么好呢？|Chúng ta chuẩn bị cho cô một món quà năm mới nhé. Bạn thấy tặng cô gì thì tốt?
+白家月|王老师喜欢花，就送给她花吧。|Cô Vương thích hoa, vậy tặng cô hoa đi.
+陈天中|那我们去花店看看，现在买花的人多，希望花店还有漂亮的花。|Vậy chúng ta đến tiệm hoa xem thử, bây giờ nhiều người mua hoa, mong là tiệm vẫn còn hoa đẹp.
+#T Bài khóa 2
+白家月|王老师，今天的词比昨天多了十个。|Thưa cô, từ hôm nay nhiều hơn hôm qua mười từ ạ.
+王一飞|是啊！你们都学会了吗？|Đúng vậy! Các em đều học được chưa?
+安妮|学会了，没有问题。|Học được rồi ạ, không vấn đề gì.
+王一飞|好。现在我来说，你们在本子上面写。|Tốt. Bây giờ cô đọc, các em viết vào vở.
+王一飞|同学们，“洗手间”的“间”字写错了，它的里面是“日”，不是“口”。|Các em, chữ "间" trong "洗手间" viết sai rồi, bên trong nó là "日", không phải "口".
+白家月|“日”比“口”多一笔，对吗？|"日" nhiều hơn "口" một nét, đúng không ạ?
+王一飞|没错，你说得很对。|Đúng rồi, em nói rất đúng.
+#T Bài khóa 3
+安妮|家月，你觉得这个本子怎么样？|Gia Nguyệt, bạn thấy quyển vở này thế nào?
+白家月|很漂亮，多少钱一个？|Rất đẹp, bao nhiêu tiền một quyển?
+安妮|比我们一起买的那个本子贵一点儿。|Đắt hơn quyển chúng mình mua cùng nhau một chút.
+白家月|这么漂亮的本子，不可能贵一点儿吧？|Quyển vở đẹp thế này, không thể chỉ đắt hơn một chút thôi chứ?
+安妮|我是上网买的，真没那么贵。我买了两个，送你一个。|Mình mua trên mạng, thật sự không đắt thế đâu. Mình mua hai quyển, tặng bạn một quyển.
+白家月|谢谢！那我送给你什么呢？|Cảm ơn bạn! Vậy mình tặng bạn gì đây?
+安妮|咖啡杯吧，我最喜欢喝咖啡了。|Cốc cà phê đi, mình thích uống cà phê nhất.
+白家月|好，那样我们就都有新年礼物了！|Được, vậy chúng ta đều có quà năm mới rồi!
+#T Bài khóa 4
+-|新年就要到了，安妮送给我一个新本子。她告诉我是在网上买的，比我的本子贵一点儿。我们班同学也送了王老师漂亮的花，希望她高高兴兴地过个新年。|Năm mới sắp đến, Annie tặng tôi một quyển vở mới. Bạn ấy bảo mua trên mạng, đắt hơn vở của tôi một chút. Các bạn trong lớp cũng tặng cô Vương những bông hoa đẹp, mong cô đón năm mới vui vẻ.
+@L 14|一个人过年多没意思啊|Một mình đón Tết thì chán lắm
+#T Bài khóa 1
+李文|王老师，你家楼下站着一个人。|Cô Vương, dưới nhà cô có một người đang đứng.
+王一飞|我看看。我家楼下？|Để cô xem. Dưới nhà cô à?
+李文|那个人穿着黑色的裤子，手里还拿着一个黑色的包。|Người đó mặc quần màu đen, trong tay còn cầm một cái túi màu đen.
+王一飞|我看见那个人了，他是我男朋友。|Cô thấy người đó rồi, anh ấy là bạn trai của cô.
+李文|那我们快过去吧。|Vậy chúng ta mau qua đó đi.
+#T Bài khóa 2
+王一飞|同乐，真是你啊！上次打电话，你说有时间过来看我，没想到这么快就来了！|Đồng Nhạc, đúng là anh rồi! Lần trước gọi điện, anh nói có thời gian sẽ sang thăm em, không ngờ đến nhanh thế!
+杨同乐|就要过年了，你一个人在这儿多没意思啊，所以我就早早过来了。|Sắp Tết rồi, em một mình ở đây chán lắm, nên anh sang sớm.
+王一飞|你能来，我太高兴了！|Anh đến được, em vui quá!
+杨同乐|一飞，你旁边这位是？|Nhất Phi, vị bên cạnh em là?
+王一飞|同乐，这是李文，他在我们学校学医。李文，这是我男朋友杨同乐。|Đồng Nhạc, đây là Lý Văn, cậu ấy học y ở trường em. Lý Văn, đây là bạn trai cô, Dương Đồng Nhạc.
+杨同乐|李文，很高兴认识你！|Lý Văn, rất vui được làm quen với cậu!
+李文|认识你我也很高兴！我家就在前面那个楼，有时间来玩。|Quen anh em cũng rất vui! Nhà em ở ngay tòa nhà phía trước, có thời gian anh đến chơi nhé.
+#T Bài khóa 3
+杨同乐|一飞，你住的房子真不错，很大，离学校也不远。|Nhất Phi, căn nhà em ở thật tốt, rất rộng, cách trường cũng không xa.
+王一飞|是啊！我楼下还住着一家中国人，他们人很好。|Đúng vậy! Dưới nhà em còn có một gia đình người Trung Quốc ở, họ rất tốt.
+杨同乐|这样你有事情就可以找他们帮忙。|Như vậy em có việc là có thể nhờ họ giúp.
+王一飞|对，我也帮他们家的小孩儿学中文。|Vâng, em cũng giúp bé nhà họ học tiếng Trung.
+杨同乐|我记得你跟我说过，是个女孩儿，学得也很好。|Anh nhớ em từng nói, là một bé gái, học cũng rất giỏi.
+王一飞|没错，她经常跑上来找我玩。|Đúng rồi, bé thường chạy lên tìm em chơi.
+杨同乐|你问问他们什么时候有时间，我请他们吃个饭。|Em hỏi họ khi nào rảnh, anh mời họ ăn một bữa.
+#T Bài khóa 4
+-|我男朋友姓杨，叫杨同乐。他高个子、大眼睛，唱歌唱得很好，跳舞跳得也不错。他和我姐姐一起工作，是姐姐介绍我们认识的。他告诉我，从见到我的第一天开始，他就喜欢上我了。|Bạn trai tôi họ Dương, tên Dương Đồng Nhạc. Anh dáng cao, mắt to, hát rất hay, nhảy cũng khá. Anh làm việc cùng chị gái tôi, là chị giới thiệu chúng tôi quen nhau. Anh nói với tôi, từ ngày đầu tiên gặp tôi, anh đã thích tôi.
+@L 15|我想再去一次中国|Tôi muốn đến Trung Quốc thêm một lần nữa
+#T Bài khóa 1
+王一飞|考试就要开始了，请大家写上姓名，写好后就可以做题了。|Sắp bắt đầu thi rồi, mời cả lớp ghi họ tên, ghi xong là có thể làm bài.
+白家月|老师，我做完了。|Thưa cô, em làm xong rồi ạ.
+陈天中|老师，我也做完了。|Thưa cô, em cũng làm xong rồi ạ.
+王一飞|对了，你们考完试想做什么？|À này, thi xong các em muốn làm gì?
+白家月|我很想去中国，虽然去过一次，但是很想再去一次。|Em rất muốn đến Trung Quốc, tuy đã đi một lần nhưng rất muốn đi lại.
+王一飞|不错，到中国后你就可以经常说中文了。|Hay đấy, đến Trung Quốc rồi em có thể thường xuyên nói tiếng Trung.
+#T Bài khóa 2
+白家月|考完试了，我现在可以出国旅游了。|Thi xong rồi, bây giờ mình có thể ra nước ngoài du lịch.
+李文|你要去哪儿？|Bạn định đi đâu?
+白家月|我要再去一次北京。|Mình muốn đến Bắc Kinh thêm một lần nữa.
+李文|为什么还去北京？|Sao vẫn đi Bắc Kinh?
+白家月|因为我想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影……|Vì mình muốn ăn vịt quay thêm một lần, uống trà sữa thêm một lần, lại đến Đại học Bắc Kinh xem phim thêm một lần…
+李文|你想做的事情很多啊！|Bạn muốn làm nhiều việc thật đấy!
+白家月|是啊，你看，我还在网上买好颐和园的门票了呢。|Đúng vậy, bạn xem, mình còn mua sẵn vé Di Hòa Viên trên mạng rồi.
+李文|我的高中同学就在颐和园上班，可以让他给你好好介绍介绍。|Bạn học cấp ba của mình làm việc ngay ở Di Hòa Viên, có thể nhờ cậu ấy giới thiệu cho bạn thật kỹ.
+白家月|太好了！出门旅游，多个朋友多条路。|Tuyệt quá! Đi du lịch, thêm một người bạn là thêm một con đường.
+#T Bài khóa 3
+白家月|李文，你有一年没回国了吧？|Lý Văn, bạn một năm chưa về nước rồi nhỉ?
+李文|不到一年。我六月的时候回去了一次。|Chưa đến một năm. Tháng sáu mình có về một lần.
+白家月|我怎么忘了？还是我送你去的机场呢。|Sao mình lại quên nhỉ? Còn là mình tiễn bạn ra sân bay nữa.
+李文|是啊。|Đúng vậy.
+白家月|我记得你那次的机票很便宜。|Mình nhớ vé máy bay lần đó của bạn rất rẻ.
+李文|没错，可能因为那个时候去北京的人不多吧。|Đúng thế, có lẽ vì lúc đó ít người đi Bắc Kinh.
+白家月|这次的机票虽然有点儿贵，但想到就要飞北京了，我还是很高兴的。|Vé máy bay lần này tuy hơi đắt, nhưng nghĩ đến sắp bay đến Bắc Kinh, mình vẫn rất vui.
+#T Bài khóa 4
+-|我六月的时候回过一次北京，现在有半年多没回去了，我有点儿想家。就要过年了，我要回家过年。家月这次也要去北京，我们都是星期五的飞机。家月说我们好像小鸟，一起飞到北京，再一起飞回这里。|Tháng sáu tôi có về Bắc Kinh một lần, giờ đã hơn nửa năm chưa về, tôi hơi nhớ nhà. Sắp Tết rồi, tôi sẽ về nhà ăn Tết. Gia Nguyệt lần này cũng đi Bắc Kinh, chúng tôi đều đi chuyến bay thứ Sáu. Gia Nguyệt nói chúng tôi giống như hai chú chim nhỏ, cùng bay đến Bắc Kinh, rồi lại cùng bay về đây.

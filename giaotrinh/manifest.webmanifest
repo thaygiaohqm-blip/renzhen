@@ -1,0 +1,38 @@
+{
+ "name": "Super Jiaocheng",
+ "short_name": "Giáo trình",
+ "description": "Giáo trình HSK 3.0",
+ "lang": "vi",
+ "start_url": "/giaotrinh/",
+ "scope": "/giaotrinh/",
+ "id": "/giaotrinh/",
+ "display": "standalone",
+ "background_color": "#f8fbfa",
+ "theme_color": "#004646",
+ "icons": [
+  {
+   "src": "/shared/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/shared/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/shared/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/shared/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -188,3 +188,12 @@ html[data-theme="yoru"] .hk-fsm { background: #16242a; color: #e4eeee; }
 html[data-theme="yoru"] .hk-fsm button:hover { background: #1f3239; }
 html[data-theme="yoru"] .hk-fsm button[aria-checked="true"] { background: #17403c; }
 ruby { ruby-align: center; margin: 0 .07em; } rt { letter-spacing: 0; white-space: nowrap; }
+.hk-strip__in { max-width: 1360px; }
+.hk-strip__nav { min-width: 0; flex: 0 1 auto; }
+.hk-strip__tools { flex: none; margin-left: auto; }
+.hk-strip__tools .tg .tg__sw { display: none; }
+.hk-strip__tools .tg { padding: 7px 12px; }
+@media (max-width: 1280px) { .hk-strip__nav a { padding: 9px 9px; } }
+
+.hk-switch{grid-template-columns:repeat(3,1fr)}
+@media (max-width:420px){.hk-switch{font-size:13px}}

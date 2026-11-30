@@ -195,6 +195,11 @@ html[data-theme="than"]{--teal:#20282c;--mint:#8fa6b2;--red:#e0533d;--redk:#b23f
 html[data-theme="yoru"] #cong-cu .card__ja { color: rgba(255,255,255,.16); }
 
 .card--gt{background:linear-gradient(160deg,#fff,#f4efe6);border-color:#c9a45c}.card--gt .card__tag{background:#9a7326}
-#cong-cu .card--gemu{grid-column:3 / 4;justify-self:stretch;width:auto;min-width:0}
-#cong-cu .card--gt{grid-column:2 / 3}
-@media (max-width:1180px){#cong-cu .card--gemu,#cong-cu .card--gt{grid-column:auto;width:auto}}
+.card--tc{background:linear-gradient(160deg,#fff,#e8f0ff);border-color:#3f6fcf}.card--tc .card__tag{background:#2f5fb8}
+/* hàng 1: 4 thẻ; hàng 2: 3 thẻ căn giữa (lưới 24 cột) */
+#cong-cu .cards{grid-template-columns:repeat(24,1fr)}
+#cong-cu .card{grid-column:span 6;width:auto;min-width:0}
+#cong-cu .card--tc{grid-column:4 / span 6}
+#cong-cu .card--gt{grid-column:10 / span 6}
+#cong-cu .card--gemu{grid-column:16 / span 6;justify-self:stretch}
+@media (max-width:1180px){#cong-cu .cards{grid-template-columns:repeat(2,1fr)}#cong-cu .card,#cong-cu .card--tc,#cong-cu .card--gt,#cong-cu .card--gemu{grid-column:auto}}

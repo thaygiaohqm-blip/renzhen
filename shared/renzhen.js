@@ -29,13 +29,13 @@
     { id: "yoru", ja: "夜", name: "Ban đêm", note: "Nền tối, học buổi tối", c: ["#0b1416", "#134e4c", "#3fd1c0", "#ff6b6b"] }];
 
   /* ---------- Super Cihui / Super Bunpou: thanh thương hiệu dựng ngay khi trang bắt đầu tải ---------- */
-  if (page === "cihui" || page === "yufa" || page === "hanzi" || page === "youxi" || page === "kouyu" || page === "giaotrinh") {
+  if (page === "cihui" || page === "yufa" || page === "hanzi" || page === "youxi" || page === "kouyu" || page === "giaotrinh" || page === "tracuu") {
     const link = (id, label) => '<a href="' + root + id + '/"' + (page === id ? ' aria-current="true"' : "") + ">" + label + "</a>";
     const s = document.createElement("div"); s.className = "hk-strip";
     s.innerHTML = '<div class="hk-strip__in"><a class="hk-strip__brand" href="' + root + '" title="Về trang chủ Super Renzhen"><img src="' + base + 'logo-mark.svg" alt="" width="48" height="48"><span><b>Super</b> Renzhen</span></a>' +
-      '<nav class="hk-strip__nav" aria-label="Các công cụ của Super Renzhen">' + link("hanzi", "Super Hanzi") + link("cihui", "Super Cihui") + link("yufa", "Super Yufa") + link("youxi", "Super Youxi") + link("kouyu", "Super Kouyu") + link("giaotrinh", "Giáo trình") + '</nav><span class="hk-strip__grow"></span><div class="hk-strip__tools" data-hk-tools></div></div>';
+      '<nav class="hk-strip__nav" aria-label="Các công cụ của Super Renzhen">' + link("hanzi", "Super Hanzi") + link("cihui", "Super Cihui") + link("yufa", "Super Yufa") + link("youxi", "Super Youxi") + link("kouyu", "Super Kouyu") + link("giaotrinh", "Giáo trình") + link("tracuu", "Tra cứu") + '</nav><span class="hk-strip__grow"></span><div class="hk-strip__tools" data-hk-tools></div></div>';
     const sw = document.createElement("nav"); sw.className = "hk-switch"; sw.setAttribute("aria-label", "Chuyển công cụ");
-    sw.innerHTML = link("hanzi", "<i>Super </i>Hanzi") + link("cihui", "<i>Super </i>Cihui") + link("yufa", "<i>Super </i>Yufa") + link("youxi", "<i>Super </i>Youxi") + link("kouyu", "<i>Super </i>Kouyu") + link("giaotrinh", "Giáo trình");
+    sw.innerHTML = link("hanzi", "<i>Super </i>Hanzi") + link("cihui", "<i>Super </i>Cihui") + link("yufa", "<i>Super </i>Yufa") + link("youxi", "<i>Super </i>Youxi") + link("kouyu", "<i>Super </i>Kouyu") + link("giaotrinh", "Giáo trình") + link("tracuu", "Tra cứu");
     document.body.insertBefore(sw, document.body.firstChild);
     document.body.insertBefore(s, document.body.firstChild);
     const setH = () => document.documentElement.style.setProperty("--hk-h", s.offsetHeight + "px");
@@ -51,7 +51,7 @@
   }
 
   /* ---------- Trang chủ: màu giao diện, tài khoản, hộp thoại đăng nhập ngay tại chỗ ---------- */
-  if (page === "home" || page === "hanzi" || page === "youxi" || page === "kouyu" || page === "giaotrinh") ready(() => {
+  if (page === "home" || page === "hanzi" || page === "youxi" || page === "kouyu" || page === "giaotrinh" || page === "tracuu") ready(() => {
     const tools = document.querySelector("[data-hk-tools]");
     const applyTheme = id => { if (!id || id === "reu") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = id; };
     applyTheme(get("renzhen:theme"));
@@ -146,7 +146,7 @@
 (function () {
   "use strict";
   const KEY = "renzhen:fs", de = document.documentElement;
-  const page = (document.body && document.body.dataset.renzhen) || (/\/(hanzi|cihui|yufa|youxi|kouyu|giaotrinh)\//.test(location.pathname) ? RegExp.$1 : "home");
+  const page = (document.body && document.body.dataset.renzhen) || (/\/(hanzi|cihui|yufa|youxi|kouyu|giaotrinh|tracuu)\//.test(location.pathname) ? RegExp.$1 : "home");
   de.dataset.page = page;
   let cur = "m"; try { cur = localStorage.getItem(KEY) || "m"; } catch (e) { /* bỏ qua */ }
   const apply = v => { cur = v; de.dataset.fs = v; try { localStorage.setItem(KEY, v); } catch (e) { /* bỏ qua */ } };

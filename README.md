@@ -7,7 +7,8 @@ index.html            trang chủ Super Renzhen
 shared/               logo, thanh chuyển app, đồng bộ tiến độ (rzsync.js), hộp ủng hộ, ảnh
 hanzi/                Super Hanzi: 3.088 chữ Hán (bản 2026); dữ liệu sinh bằng hanzi/tools/build.py
 cihui/                Super Cihui: 11.000 từ vựng HSK 1–7–9 (bản 2026) + 1.315 từ mở rộng; dữ liệu sinh bằng cihui/tools/build26.py
-yufa/                 Super Yufa: 573 điểm ngữ pháp; dữ liệu sinh bằng yufa/tools/build_gram.py; có tab "Giáo trình" chờ nội dung
+yufa/                 Super Yufa: 593 điểm ngữ pháp (bản 2026) + 239 điểm mở rộng; dữ liệu sinh bằng yufa/tools/build26.py; có tab "Giáo trình" chờ nội dung
+tracuu/               Super Chaxun: tra cứu từ vựng, chữ Hán, ngữ pháp, câu ví dụ; không có dữ liệu riêng, đọc thẳng data của cihui, hanzi, yufa
 kouyu/                Super Kouyu: luyện nói HSKK; nội dung ở kouyu/tools/c_*.py, sinh data bằng kouyu/tools/build.py
 youxi/                Super Youxi: 5 trò chơi; api/youxi.js lưu bảng xếp hạng và ghép trận bằng Redis
 api/                  đăng ký, đăng nhập, lưu tiến độ, ủng hộ (Vercel Functions)

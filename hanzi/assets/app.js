@@ -783,7 +783,7 @@
       const f = $(".flip"); if (!f) return;
       let pid = null, sx = 0, sy = 0, dx = 0, t0 = 0, axis = null;
       const reset = anim => { f.style.transition = anim ? "transform .22s cubic-bezier(.2,.8,.3,1), opacity .22s" : ""; f.style.transform = ""; f.style.opacity = ""; if (anim) setTimeout(() => { f.style.transition = ""; }, 240); };
-      f.addEventListener("pointerdown", ev => { if (pid !== null || (ev.pointerType === "mouse" && ev.button !== 0)) return; if (ev.target.closest("button,a,input,[data-k],[data-comp],.part")) return; pid = ev.pointerId; sx = ev.clientX; sy = ev.clientY; dx = 0; t0 = performance.now(); axis = null; });
+      f.addEventListener("pointerdown", ev => { if (pid !== null || (ev.pointerType === "mouse" && ev.button !== 0)) return; if (window.RZFlip && !RZFlip.on()) return; if (ev.target.closest("button,a,input,[data-k],[data-comp],.part")) return; pid = ev.pointerId; sx = ev.clientX; sy = ev.clientY; dx = 0; t0 = performance.now(); axis = null; });
       f.addEventListener("pointermove", ev => {
         if (ev.pointerId !== pid) return;
         const mx = ev.clientX - sx, my = ev.clientY - sy;

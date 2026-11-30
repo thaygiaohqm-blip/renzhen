@@ -611,7 +611,8 @@
   }
 
   function study(cfg) {
-    const items = cfg.items;
+    const all = cfg.items;
+    let items = all;
     const st = { mode: cfg.mode || "card", i: 0, flip: false, quiz: null, write: null, match: null, listOpen: false };
     const report = (box, mode, right, total) => { if (box.reported || !cfg.onResult) return; box.reported = true; cfg.onResult(mode, right, total); };
     main.innerHTML = band({ big: "", title: `${cfg.titleJa ? `<span lang="zh" class="jp" style="display:block;font-size:.72em;color:#bcd3d1;margin-bottom:4px">${jp(cfg.titleJa, { hl: false })}</span>` : ""}${esc(cfg.title)}`,
@@ -628,7 +629,8 @@
             <button type="button" data-mode="write"><span class="jp" lang="zh">書</span>Viết lại</button>
             <button type="button" data-mode="match"><span class="jp" lang="zh">合</span>Ghép cặp</button>
           </div>
-          <div class="study__stats"><span>Đã học <b data-s-ok></b></span><span class="rv">Cần ôn <b data-s-rv></b></span>
+          <button class="rvonly" type="button" data-rv-only aria-pressed="false" title="Chỉ ôn các từ đang ở trạng thái Cần ôn của gói này">↺ Ôn từ cần ôn <b data-s-rv>0</b></button>
+          <div class="study__stats"><span>Đã học <b data-s-ok></b></span>
             <button class="btn btn--ghost btn--sm only-m" type="button" data-list>Danh sách</button></div>
         </div>
         <div class="study__grid"><div data-stage></div>
@@ -657,21 +659,35 @@
       wl.innerHTML = items.map((e, i) => `<li><button type="button" data-go="${i}" ${st.mode === "card" && i === st.i ? 'aria-current="true"' : ""}>
         <span class="wl__i">${String(i + 1).padStart(3, "0")}</span>
         <span class="wl__w" lang="zh">${jp(e.w, { hl: false })}<span class="wl__v">${esc(e.vi)}</span></span>
-        <span class="dot ${stateOf(e.id) ? "dot--" + stateOf(e.id) : ""}"></span></button></li>`).join("");
+        <span class="dot ${stateOf(e.id) ? "dot--" + stateOf(e.id) : ""}"></span></button><button class="wl__say" type="button" data-say="${esc(surf(e.w))}" aria-label="Nghe từ" title="Nghe từ">${ICON_SPEAK}</button></li>`).join("");
     }
     wl.addEventListener("click", ev => {
+      const sp = ev.target.closest("[data-say]"); if (sp) { ev.stopPropagation(); speak(sp.dataset.say, sp); return; }
       const b = ev.target.closest("[data-go]"); if (!b) return;
       st.mode = "card"; st.i = +b.dataset.go; st.flip = false; setList(false); paint();
     });
     function paintStats() {
-      $("[data-s-ok]").textContent = `${learnedIn(items)}/${items.length}`;
-      $("[data-s-rv]").textContent = items.filter(e => P.rv[e.id]).length;
+      $("[data-s-ok]").textContent = `${learnedIn(all)}/${all.length}`;
+      const nrv = all.filter(e => P.rv[e.id]).length;
+      $$("[data-s-rv]").forEach(x => { x.textContent = nrv; });
+      const rb = $("[data-rv-only]"); if (rb) { rb.disabled = !nrv && !st.onlyRv; rb.setAttribute("aria-pressed", !!st.onlyRv); }
     }
 
+    // chỉ ôn các từ cần ôn
+    const resetDecks = () => { st.i = 0; st.flip = false; st.quiz = null; st.write = null; st.match = null; };
+    const rvb = $("[data-rv-only]");
+    rvb.addEventListener("click", () => {
+      st.onlyRv = !st.onlyRv;
+      items = st.onlyRv ? all.filter(e => P.rv[e.id]) : all;
+      if (!items.length) { items = all; st.onlyRv = false; }
+      $(".aside__head b").textContent = `${items.length} mục từ${st.onlyRv ? " cần ôn" : ""}`;
+      resetDecks(); if (st.onlyRv) toast(`Đang ôn ${items.length} từ cần ôn`); paint();
+    });
     // chế độ
     $$("[data-mode]").forEach(b => b.addEventListener("click", () => { st.mode = b.dataset.mode; st.flip = false; paint(); }));
 
     function paint(dir) {
+      clearInterval(st.tm); st.tm = null;
       $$("[data-mode]").forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === st.mode));
       if (st.mode === "card") paintCard(typeof dir === "string" ? dir : "");
       if (st.mode === "quiz") paintQuiz();
@@ -688,6 +704,7 @@
           <button class="nav-btn prev" type="button" data-act="prev" aria-label="Mục trước">‹</button>
           <button class="nav-btn" type="button" data-act="next" aria-label="Mục sau">›</button>
           <button class="btn btn--primary" type="button" data-act="ok">✓ Đã học</button></div>
+        <div class="ctl ctl--sub"><button class="btn btn--ghost btn--sm" type="button" data-act="shuffle">🔀 Trộn thẻ</button></div>
         <p class="kbd-hint"><kbd>Space</kbd> lật thẻ · <kbd>←</kbd><kbd>→</kbd> chuyển thẻ · <kbd>1</kbd> chưa thuộc · <kbd>2</kbd> đã học · <kbd>K</kbd> Hán tự · <kbd>F</kbd> pinyin trên chữ</p>
         <p class="swipe-hint" aria-hidden="true"><span>‹</span> Vuốt phải: thẻ trước · Vuốt trái: thẻ sau <span>›</span></p>`;
       bindSpeak(stage);
@@ -718,6 +735,7 @@
       f.addEventListener("pointerdown", ev => {
         if (pid !== null || (ev.pointerType === "mouse" && ev.button !== 0)) return;
         if (ev.target.closest("[data-say], .icon-btn")) return;
+        if (window.RZFlip && !RZFlip.on()) return;   // đã tắt tương tác chạm thẻ: tắt luôn vuốt
         pid = ev.pointerId; sx = ev.clientX; sy = ev.clientY; dx = 0; t0 = performance.now(); axis = null;
       });
       f.addEventListener("pointermove", ev => {
@@ -769,6 +787,7 @@
       const btn = $("button[data-flip]", face); if (btn) btn.focus({ preventScroll: true });
     }
     function act(a) {
+      if (a === "shuffle") { items = shuffle(items); st.i = 0; st.flip = false; toast("Đã trộn thẻ"); return paint(); }
       let dir = a === "prev" ? "prev" : "next";
       if (a === "prev") { st.i = (st.i - 1 + items.length) % items.length; st.flip = false; }
       if (a === "next") { st.i = (st.i + 1) % items.length; st.flip = false; }
@@ -785,7 +804,7 @@
     function makeOpts(e) {
       /* chọn đáp án nhiễu giống đáp án đúng cả ở mặt chữ Nhật lẫn nghĩa tiếng Việt, cùng từ loại → không lộ đáp án qua hình thức */
       const mE = HKD.shape(meaningOf(e), "vi");
-      const cands = shuffle(items.filter(x => x !== e && meaningOf(x) !== meaningOf(e) && surf(x.c || x.w) !== surf(e.c || e.w))).slice(0, 160);
+      const cands = shuffle(all.filter(x => x !== e && meaningOf(x) !== meaningOf(e) && surf(x.c || x.w) !== surf(e.c || e.w))).slice(0, 160);
       const bonus = x => (x.p.split(",")[0][0] === e.p[0] ? 2.5 : 0) + 0.8 * HKD.sim(mE, HKD.shape(meaningOf(x), "vi"), "vi");
       const picks = [];
       for (const x of HKD.pickBy(surf(e.c || e.w), cands, 12, Math.random, "jp", x => surf(x.c || x.w), bonus)) {
@@ -798,7 +817,8 @@
       if (!st.quiz) newQuiz();
       const q = st.quiz;
       if (q.k >= q.deck.length) {
-        stage.innerHTML = doneHTML(`Xong ${q.deck.length} câu`, q.right, q.deck.length, `Đúng ${q.right}, sai ${q.wrong.length}. Các câu sai đã nằm trong danh sách cần ôn.`,
+        clearInterval(st.tm); st.tm = null;
+        stage.innerHTML = doneHTML(q.timeout ? "Hết giờ" : `Xong ${q.deck.length} câu`, q.right, q.deck.length, q.timeout ? `Đúng ${q.right}/${q.deck.length} trong ${q.limit} giây. Các câu sai đã nằm trong danh sách cần ôn.` : `Đúng ${q.right}, sai ${q.wrong.length}. Các câu sai đã nằm trong danh sách cần ôn.`,
           `<button class="btn btn--primary" type="button" data-again>Làm lại</button>${q.wrong.length ? '<button class="btn btn--ghost" type="button" data-wrong>Chỉ làm lại câu sai</button>' : ""}`);
         afterDone(stage, q.right, q.deck.length);
         report(q, "quiz", q.right, q.deck.length);
@@ -808,18 +828,25 @@
       }
       const e = q.deck[q.k];
       if (!q.opts) q.opts = makeOpts(e);
+      if (!q.t0) { q.t0 = Date.now(); q.limit = q.deck.length * 3; }   // 3 giây mỗi từ: gói 30 từ có 90 giây
       const jv = S.quizDir === "jv";
       const prompt = jv ? `<div class="say" lang="zh">${jp(e.c || e.w)}</div>${S.romaji ? `<div class="romaji">${esc(e.c ? e.cr : e.r)}</div>` : ""}`
                         : `<div class="back__mean">${esc(meaningOf(e))}</div>`;
       stage.innerHTML = `<div class="card"><div class="quiz">
         <div class="card__top"><button class="icon-btn quiz__dir" type="button" data-dir>${jv ? "Trung → Việt" : "Việt → Trung"}</button>
-          <span class="card__num">${q.k + 1} <small>/ ${q.deck.length}</small></span></div>
+          <span class="quiz__timer" data-timer>⏱ --:--</span><span class="card__num">${q.k + 1} <small>/ ${q.deck.length}</small></span></div>
         <div class="quiz__q">${prompt}${jv ? `<button class="icon-btn" type="button" data-say="${esc(surf(e.c || e.w))}">${ICON_SPEAK} Nghe</button>` : ""}</div>
         <div class="opts">${q.opts.map((o, i) => `<button class="opt${jv ? "" : " jp-opt"}" type="button" data-o="${i}" ${jv ? "" : 'lang="zh"'}><span class="k">${i + 1}</span><span>${jv ? esc(meaningOf(o)) : jp(o.c || o.w, { hl: false })}</span></button>`).join("")}</div>
         <div class="feedback" aria-live="polite"></div>
         <div class="card__actions" data-next-wrap hidden><button class="btn btn--primary" type="button" data-next>Câu tiếp</button></div>
       </div></div>`;
       bindSpeak(stage);
+      const tick = () => {
+        const left = Math.max(0, q.limit - Math.ceil((Date.now() - q.t0) / 1000)), el = $("[data-timer]", stage);
+        if (el) { el.textContent = `⏱ ${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`; el.classList.toggle("is-low", left <= 15); }
+        if (left <= 0) { clearInterval(st.tm); st.tm = null; q.timeout = true; q.k = q.deck.length; paintQuiz(); }
+      };
+      tick(); st.tm = setInterval(tick, 250);
       $("[data-dir]", stage).onclick = () => { S.quizDir = jv ? "vj" : "jv"; saveS(); paintQuiz(); };
       $$("[data-o]", stage).forEach(b => b.addEventListener("click", () => answerQuiz(+b.dataset.o)));
       $("[data-next]", stage).onclick = nextQuiz;
@@ -853,6 +880,11 @@
 
     /* --- viết lại --- */
     function newWrite() { st.streak = 0; st.write = { deck: shuffle(items), k: 0, right: 0, checked: false, ok: false, hint: false, value: "" }; }
+    function hintPat(w, e) {
+      const s = plain(kana(e.w)).replace(/[^a-z]/g, "");
+      if (!w.hintPos) { const idx = s.split("").map((_, i) => i); const n = Math.min(2, Math.max(1, s.length - 1)); w.hintPos = shuffle(idx).slice(0, n); }
+      return esc(s.split("").map((c, i) => w.hintPos.includes(i) ? c : "_").join(" "));
+    }
     function paintWrite() {
       if (!st.write) newWrite();
       const w = st.write;
@@ -869,7 +901,7 @@
       stage.innerHTML = `<div class="card"><div class="quiz">
         <div class="card__top">${lvtag(e.lv)}<span>${esc(posName(e.p))}</span><span class="card__num">${w.k + 1} <small>/ ${w.deck.length}</small></span></div>
         <div class="quiz__q"><div class="back__mean">${esc(e.vi)}</div>${ctx}
-          ${w.hint ? `<div class="card__hint">${e.hv ? `Hán Việt <span class="hv">${esc(e.hv)}</span>, ` : ""}pinyin bắt đầu bằng 「${esc(kana(e.w)[0])}」, gồm ${surf(e.w).length} chữ Hán</div>` : ""}</div>
+          ${w.hint ? `<div class="card__hint">${e.hv ? `Hán Việt <span class="hv">${esc(e.hv)}</span>, ` : ""}pinyin: <b class="hintpat">${hintPat(w, e)}</b>, gồm ${surf(e.w).length} chữ Hán</div>` : ""}</div>
         <form class="write" autocomplete="off">
           <label class="sr" for="wr-in">Gõ từ tiếng Trung</label>
           <input id="wr-in" lang="zh" inputmode="text" autocapitalize="off" spellcheck="false" placeholder="Gõ chữ Hán hoặc pinyin" value="${esc(w.value)}" class="${w.checked ? (w.ok ? "ok" : "no") : ""}" ${w.checked ? "readonly" : ""}>
@@ -883,7 +915,7 @@
       input.addEventListener("input", () => { w.value = input.value; });
       form.addEventListener("submit", ev => {
         ev.preventDefault();
-        if (w.checked) { w.k++; w.checked = false; w.ok = false; w.hint = false; w.value = ""; return paintWrite(); }
+        if (w.checked) { w.k++; w.checked = false; w.ok = false; w.hint = false; w.hintPos = null; w.value = ""; return paintWrite(); }
         if (!input.value.trim()) return input.focus();
         w.value = input.value;
         settle(checkAnswer(input.value, e));
@@ -932,6 +964,7 @@
     function pick(t) {
       const m = st.match;
       const side = t.dataset.l ? "l" : "r", id = t.dataset.l || t.dataset.r;
+      if (side === "l") { const w = items.find(x => x.id === id) || all.find(x => x.id === id); if (w) speak(surf(w.w), null); }
       if (!m.sel || m.sel.side === side) {
         $$(".tile.is-sel", stage).forEach(x => x.classList.remove("is-sel"));
         m.sel = { side, id }; t.classList.add("is-sel"); return;
@@ -939,7 +972,7 @@
       const other = m.sel; m.sel = null;
       $$(".tile.is-sel", stage).forEach(x => x.classList.remove("is-sel"));
       if (other.id === id) {
-        m.done[id] = 1; m.pairs++; mark(id, "ok");
+        m.done[id] = 1; m.pairs++;
         const pair = $$(`[data-l="${id}"],[data-r="${id}"]`, stage);
         pair.forEach(x => { x.classList.add("is-hit"); celebrate(x); });
         setTimeout(() => pair.forEach(x => { x.classList.remove("is-hit"); x.disabled = true; x.classList.add("is-done"); }), 380);
@@ -950,8 +983,7 @@
         }
       } else {
         m.miss++;
-        const leftId = side === "l" ? id : other.id;
-        mark(leftId, "rv"); paintStats(); paintList();
+        
         const a = $(`[data-${other.side}="${other.id}"]`, stage);
         [t, a].forEach(x => { x.classList.add("is-wrong"); wobble(x); setTimeout(() => x.classList.remove("is-wrong"), 500); });
         buzz();

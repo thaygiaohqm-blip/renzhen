@@ -1,0 +1,250 @@
+没事|méishì|没事，你别担心。|Không sao, bạn đừng lo.
+哪个|nǎge|你喜欢哪个？|Bạn thích cái nào?
+那个|nàge|那个人是我的老师。|Người kia là thầy giáo của tôi.
+你好|nǐ hǎo|你好，很高兴认识你。|Xin chào, rất vui được làm quen.
+玩|wán|周末我们去公园玩。|Cuối tuần chúng tôi đi công viên chơi.
+一下|yíxià|请等一下。|Xin chờ một chút.
+这个|zhège|这个多少钱？|Cái này bao nhiêu tiền?
+点|diǎn|我点了一杯茶。|Tôi gọi một tách trà.
+没意思|méi yìsi|这个电影没意思。|Bộ phim này chán lắm.
+面|miàn|桌子上面有一本书。|Phía trên bàn có một quyển sách.
+冰激凌|bīngjīlíng|夏天我喜欢吃冰激凌。|Mùa hè tôi thích ăn kem.
+电子书|diànzǐshū|我在手机上看电子书。|Tôi đọc sách điện tử trên điện thoại.
+过节|guòjié|春节我们回家过节。|Tết chúng tôi về nhà ăn Tết.
+红绿灯|hóng-lǜdēng|前面有一个红绿灯。|Phía trước có một cột đèn giao thông.
+检票|jiǎnpiào|上车前要先检票。|Trước khi lên tàu phải soát vé.
+勺子|sháozi|请给我一个勺子。|Làm ơn cho tôi một cái thìa.
+数学|shùxué|我最喜欢上数学课。|Tôi thích học môn toán nhất.
+四季|sìjì|北京的四季很分明。|Bốn mùa ở Bắc Kinh rất rõ rệt.
+小区|xiǎoqū|我们小区里有一个小公园。|Khu dân cư của chúng tôi có một công viên nhỏ.
+查找|cházhǎo|我在网上查找资料。|Tôi tìm tài liệu trên mạng.
+车速|chēsù|开车时车速不能太快。|Lái xe không được chạy quá nhanh.
+车位|chēwèi|这里没有空车位了。|Ở đây hết chỗ đỗ xe rồi.
+窗|chuāng|请把窗打开。|Làm ơn mở cửa sổ ra.
+打招呼|dǎ zhāohu|他见到老师就打招呼。|Cậu ấy gặp thầy giáo là chào hỏi.
+袋子|dàizi|我买了一个新袋子。|Tôi mua một cái túi mới.
+登机|dēngjī|请到八号口登机。|Xin lên máy bay ở cửa số tám.
+低价|dījià|这家店的东西低价出售。|Cửa hàng này bán hàng giá thấp.
+动车|dòngchē|我坐动车去上海。|Tôi đi tàu động lực đến Thượng Hải.
+度假|dùjià|他们去海边度假了。|Họ đi nghỉ ở bờ biển rồi.
+烦恼|fánnǎo|他最近有很多烦恼。|Dạo này anh ấy có nhiều phiền muộn.
+感|gǎn|我对这个工作很有好感。|Tôi có cảm tình với công việc này.
+胳膊|gēbo|我的胳膊有点儿疼。|Cánh tay tôi hơi đau.
+害羞|hàixiū|她见到生人就害羞。|Cô ấy gặp người lạ là ngại ngùng.
+好笑|hǎoxiào|这个故事真好笑。|Câu chuyện này buồn cười thật.
+换乘|huànchéng|到下一站换乘地铁。|Đến ga sau thì đổi sang tàu điện ngầm.
+健身房|jiànshēnfáng|他每天晚上去健身房。|Tối nào anh ấy cũng đến phòng gym.
+结账|jiézhàng|服务员，请结账。|Phục vụ ơi, xin tính tiền.
+景区|jǐngqū|这个景区很大。|Khu du lịch này rất rộng.
+举例|jǔlì|请你举例说明。|Xin bạn nêu ví dụ để giải thích.
+剧院|jùyuàn|我们晚上去剧院看戏。|Tối nay chúng ta đến nhà hát xem kịch.
+聚餐|jùcān|周末同学们一起聚餐。|Cuối tuần các bạn học cùng tụ tập ăn uống.
+烤|kǎo|妈妈烤了一只鸡。|Mẹ nướng một con gà.
+咳嗽|késou|他感冒了，一直咳嗽。|Anh ấy bị cảm, ho suốt.
+老虎|lǎohǔ|动物园里有两只老虎。|Trong sở thú có hai con hổ.
+零花钱|línghuāqián|爸爸每个月给我零花钱。|Mỗi tháng bố cho tôi tiền tiêu vặt.
+零钱|língqián|你有零钱吗？|Bạn có tiền lẻ không?
+美景|měijǐng|山上的美景让人难忘。|Cảnh đẹp trên núi khiến người ta khó quên.
+目的地|mùdìdì|我们快到目的地了。|Chúng ta sắp đến nơi rồi.
+嗯|ǹg|嗯，我知道了。|Ừ, tôi biết rồi.
+乒乓球|pīngpāngqiú|他打乒乓球打得很好。|Anh ấy chơi bóng bàn rất giỏi.
+亲戚|qīnqi|春节时我们去看亲戚。|Dịp Tết chúng tôi đi thăm họ hàng.
+入住|rùzhù|我们下午三点可以入住。|Ba giờ chiều chúng tôi có thể nhận phòng.
+扫码|sǎomǎ|请扫码付款。|Xin quét mã để thanh toán.
+少见|shǎojiàn|这种花在这里很少见。|Loài hoa này rất hiếm thấy ở đây.
+少量|shǎoliàng|请放少量盐。|Xin cho một ít muối thôi.
+摄氏度|shèshìdù|今天最高气温三十摄氏度。|Hôm nay nhiệt độ cao nhất ba mươi độ C.
+身|shēn|他穿了一身新衣服。|Anh ấy mặc một bộ quần áo mới.
+十字路口|shízì lùkǒu|在前面的十字路口往左拐。|Đến ngã tư phía trước thì rẽ trái.
+时间表|shíjiānbiǎo|我做了一个学习时间表。|Tôi lập một thời gian biểu học tập.
+使馆|shǐguǎn|他在大使馆工作。|Anh ấy làm việc ở đại sứ quán.
+售票员|shòupiàoyuán|售票员在车上卖票。|Nhân viên bán vé bán vé trên xe.
+顺便|shùnbiàn|你去超市顺便买点儿水果。|Bạn đi siêu thị tiện thể mua ít trái cây.
+体温|tǐwēn|医生给我量了体温。|Bác sĩ đo thân nhiệt cho tôi.
+填写|tiánxiě|请填写你的姓名和电话。|Xin điền họ tên và số điện thoại của bạn.
+桶|tǒng|他提着一桶水走过来。|Anh ấy xách một xô nước đi tới.
+头痛|tóutòng|我今天头痛，想休息一下。|Hôm nay tôi đau đầu, muốn nghỉ một chút.
+网购|wǎnggòu|她喜欢在网上网购。|Cô ấy thích mua sắm trực tuyến.
+味|wèi|这道菜的味很好。|Món ăn này có vị rất ngon.
+细心|xìxīn|他做事很细心。|Anh ấy làm việc rất cẩn thận.
+线上|xiànshàng|这门课可以线上学习。|Môn học này có thể học trực tuyến.
+线下|xiànxià|我们下周有线下活动。|Tuần sau chúng tôi có hoạt động trực tiếp.
+羡慕|xiànmù|我很羡慕你的好成绩。|Tôi rất ngưỡng mộ thành tích tốt của bạn.
+牙膏|yágāo|我需要买一支牙膏。|Tôi cần mua một tuýp kem đánh răng.
+亚洲|Yàzhōu|中国在亚洲。|Trung Quốc ở châu Á.
+钥匙|yàoshi|我找不到我的钥匙了。|Tôi không tìm thấy chìa khóa của mình.
+夜晚|yèwǎn|夜晚的城市很漂亮。|Thành phố về đêm rất đẹp.
+应聘|yìngpìn|他去一家公司应聘。|Anh ấy đi ứng tuyển ở một công ty.
+友情|yǒuqíng|我们之间有很深的友情。|Giữa chúng tôi có tình bạn sâu sắc.
+之|zhī|这是我们学校的骄傲之一。|Đây là một trong những niềm tự hào của trường chúng tôi.
+纸巾|zhǐjīn|请给我一包纸巾。|Làm ơn cho tôi một gói khăn giấy.
+转发|zhuǎnfā|请把这条消息转发给大家。|Xin hãy chuyển tiếp tin này cho mọi người.
+转机|zhuǎnjī|事情终于有了转机。|Sự việc cuối cùng đã có bước chuyển biến tốt.
+自习|zìxí|晚上我们在教室自习。|Buổi tối chúng tôi tự học ở lớp.
+哎|āi|哎，你等等我！|Này, bạn chờ tôi với!
+哎呀|āiyā|哎呀，我忘带手机了！|Ôi trời, tôi quên mang điện thoại rồi!
+唉|ài|唉，这件事真难办。|Haizz, chuyện này thật khó giải quyết.
+安全带|ānquándài|开车时要系好安全带。|Khi lái xe phải thắt dây an toàn.
+熬夜|áoyè|熬夜对身体不好。|Thức khuya không tốt cho sức khỏe.
+保质期|bǎozhìqī|这瓶牛奶的保质期是一个月。|Sữa này có hạn sử dụng một tháng.
+比喻|bǐyù|老师用一个比喻解释了这个词。|Thầy dùng một phép so sánh để giải thích từ này.
+便利店|biànlìdiàn|小区门口有一家便利店。|Cổng khu dân cư có một cửa hàng tiện lợi.
+不符|bùfú|你说的话和事实不符。|Lời bạn nói không khớp với sự thật.
+产|chǎn|这个地方产茶叶。|Vùng này sản xuất trà.
+超速|chāosù|开车超速很危险。|Lái xe quá tốc độ rất nguy hiểm.
+车祸|chēhuò|他昨天遇到了一场车祸。|Hôm qua anh ấy gặp một vụ tai nạn xe.
+车库|chēkù|我家有一个小车库。|Nhà tôi có một ga-ra nhỏ.
+车厢|chēxiāng|我在第三节车厢。|Tôi ở toa số ba.
+称|chēng|大家都称他为“王老师”。|Mọi người đều gọi ông là "thầy Vương".
+成年|chéngnián|十八岁就算成年了。|Mười tám tuổi là tính trưởng thành.
+乘务员|chéngwùyuán|乘务员请大家坐好。|Tiếp viên đề nghị mọi người ngồi ổn định.
+橙子|chéngzi|这个橙子很甜。|Quả cam này rất ngọt.
+池|chí|公园里有一个小池。|Trong công viên có một cái ao nhỏ.
+翅膀|chìbǎng|小鸟张开了翅膀。|Chú chim nhỏ xòe cánh ra.
+充值|chōngzhí|我给手机充值了一百块钱。|Tôi nạp một trăm tệ vào điện thoại.
+出自|chūzì|这句话出自一首唐诗。|Câu này bắt nguồn từ một bài thơ Đường.
+处|chù|这是一处很安静的地方。|Đây là một nơi rất yên tĩnh.
+床单|chuángdān|妈妈给我换了新床单。|Mẹ thay ga giường mới cho tôi.
+催|cuī|别催我，我马上就好。|Đừng giục tôi, tôi xong ngay đây.
+存放|cúnfàng|行李可以存放在这里。|Hành lý có thể gửi ở đây.
+大厦|dàshà|他的公司在这座大厦里。|Công ty của anh ấy nằm trong tòa nhà này.
+地理|dìlǐ|我对中国地理很感兴趣。|Tôi rất quan tâm đến địa lý Trung Quốc.
+点心|diǎnxin|下午我们吃了一些点心。|Buổi chiều chúng tôi ăn một ít bánh điểm tâm.
+点赞|diǎnzàn|大家都给他的照片点赞。|Mọi người đều bấm thích ảnh của anh ấy.
+电商|diànshāng|现在电商越来越发达。|Hiện nay thương mại điện tử ngày càng phát triển.
+丢失|diūshī|我的钱包丢失了。|Ví của tôi bị mất rồi.
+豆浆|dòujiāng|我早上喜欢喝一杯豆浆。|Buổi sáng tôi thích uống một cốc sữa đậu nành.
+发音|fāyīn|他的发音很标准。|Phát âm của anh ấy rất chuẩn.
+非洲|Fēizhōu|他去过非洲旅行。|Anh ấy từng đi du lịch ở châu Phi.
+丰富多彩|fēngfù-duōcǎi|大学生活丰富多彩。|Cuộc sống đại học muôn màu muôn vẻ.
+改天|gǎitiān|今天我没空，改天再聊吧。|Hôm nay tôi không rảnh, hôm khác nói chuyện nhé.
+高效|gāoxiào|这种方法很高效。|Phương pháp này rất hiệu quả.
+各行各业|gèháng-gèyè|各行各业的人都来参加了。|Người đủ mọi ngành nghề đều đến tham gia.
+公寓|gōngyù|他租了一套小公寓。|Anh ấy thuê một căn chung cư nhỏ.
+恭喜|gōngxǐ|恭喜你考上了大学！|Chúc mừng bạn đỗ đại học!
+挂号|guàhào|我想挂一个内科的号。|Tôi muốn đăng ký khám khoa nội.
+贵姓|guìxìng|请问您贵姓？|Xin hỏi quý danh của ông là gì?
+国画|guóhuà|爷爷喜欢画国画。|Ông thích vẽ tranh quốc họa.
+过期|guòqī|这个面包已经过期了。|Chiếc bánh mì này đã hết hạn rồi.
+哈|hā|哈，你说得太好笑了！|Ha, bạn nói buồn cười quá!
+汗水|hànshuǐ|他的脸上都是汗水。|Trên mặt anh ấy toàn mồ hôi.
+好评|hǎopíng|这家饭店得到了很多好评。|Nhà hàng này nhận được nhiều đánh giá tốt.
+合影|héyǐng|我们在门口合影留念。|Chúng tôi chụp ảnh chung ở cổng để làm kỷ niệm.
+河流|héliú|这座城市有一条河流经过。|Có một dòng sông chảy qua thành phố này.
+猴子|hóuzi|猴子喜欢吃香蕉。|Khỉ thích ăn chuối.
+厚度|hòudù|这本书的厚度有五厘米。|Quyển sách này dày năm xăng-ti-mét.
+胡同|hútòng|老北京有很多胡同。|Bắc Kinh cũ có rất nhiều ngõ hẻm.
+蝴蝶|húdié|花园里飞来了一只蝴蝶。|Một con bướm bay đến khu vườn.
+化学|huàxué|他在大学学习化学。|Anh ấy học hóa học ở đại học.
+话费|huàfèi|我的话费快用完了。|Cước điện thoại của tôi sắp hết rồi.
+缓慢|huǎnmàn|火车缓慢地开动了。|Đoàn tàu chậm rãi chuyển bánh.
+灰|huī|桌子上有很多灰。|Trên bàn có nhiều bụi.
+挥|huī|他向我挥了挥手。|Anh ấy vẫy tay với tôi.
+火锅|huǒguō|冬天吃火锅最舒服。|Mùa đông ăn lẩu là dễ chịu nhất.
+货物|huòwù|这些货物明天就能送到。|Số hàng này ngày mai là giao đến.
+及|jí|请及时回复我。|Xin hãy trả lời tôi kịp thời.
+急需|jíxū|我们急需一个翻译。|Chúng tôi đang cần gấp một người phiên dịch.
+急诊|jízhěn|他生病了，被送去急诊。|Anh ấy bị bệnh nên được đưa đi cấp cứu.
+纪录片|jìlùpiàn|我昨晚看了一部纪录片。|Tối qua tôi xem một bộ phim tài liệu.
+纪念日|jìniànrì|今天是我们的结婚纪念日。|Hôm nay là ngày kỷ niệm cưới của chúng tôi.
+加深|jiāshēn|旅行加深了我们的友情。|Chuyến du lịch làm tình bạn của chúng tôi sâu đậm hơn.
+讲述|jiǎngshù|奶奶给我们讲述了她小时候的故事。|Bà kể cho chúng tôi nghe chuyện hồi nhỏ của bà.
+降水|jiàngshuǐ|这里夏天的降水很多。|Ở đây mùa hè lượng mưa rất nhiều.
+浇|jiāo|我每天早上给花浇水。|Sáng nào tôi cũng tưới nước cho hoa.
+谨慎|jǐnshèn|做决定时要谨慎。|Khi quyết định phải thận trọng.
+近年来|jìnnián lái|近年来这里的变化很大。|Những năm gần đây nơi này thay đổi rất lớn.
+久远|jiǔyuǎn|这是一个很久远的故事。|Đây là một câu chuyện rất xa xưa.
+救护车|jiùhùchē|救护车很快就到了。|Xe cứu thương đến rất nhanh.
+橘子|júzi|这些橘子又大又甜。|Những quả quýt này vừa to vừa ngọt.
+距|jù|学校距这里不远。|Trường cách đây không xa.
+客服|kèfú|有问题可以联系客服。|Có vấn đề có thể liên hệ bộ phận chăm sóc khách hàng.
+口味|kǒuwèi|这个菜的口味有点儿重。|Món này khẩu vị hơi đậm.
+昆虫|kūnchóng|夏天有很多昆虫。|Mùa hè có rất nhiều côn trùng.
+姥姥|lǎolao|姥姥住在乡下。|Bà ngoại sống ở quê.
+姥爷|lǎoye|姥爷每天早上去公园散步。|Ông ngoại sáng nào cũng đi dạo công viên.
+离职|lízhí|他上个月从公司离职了。|Tháng trước anh ấy đã nghỉ việc ở công ty.
+量|liàng|你可以先量一下房间的大小。|Bạn có thể đo kích thước căn phòng trước.
+领域|lǐngyù|他在医学领域很有名。|Ông ấy rất nổi tiếng trong lĩnh vực y học.
+浏览|liúlǎn|我喜欢在网上浏览新闻。|Tôi thích lướt xem tin tức trên mạng.
+路人|lùrén|一个路人帮我捡起了手机。|Một người qua đường nhặt giúp tôi chiếc điện thoại.
+忙碌|mánglù|她每天都很忙碌。|Ngày nào cô ấy cũng bận rộn.
+玫瑰|méigui|他送给她一束玫瑰。|Anh ấy tặng cô ấy một bó hoa hồng.
+美味|měiwèi|这道菜非常美味。|Món này ngon tuyệt.
+魅力|mèilì|这座城市很有魅力。|Thành phố này rất có sức hấp dẫn.
+迷路|mílù|我在这里迷路了。|Tôi bị lạc đường ở đây.
+名牌|míngpái|他喜欢穿名牌衣服。|Anh ấy thích mặc quần áo hàng hiệu.
+陌生|mòshēng|我对这个城市还很陌生。|Tôi vẫn còn lạ lẫm với thành phố này.
+年夜饭|niányèfàn|全家人一起吃年夜饭。|Cả nhà cùng ăn bữa cơm tất niên.
+哦|ò|哦，原来是这样。|Ồ, hóa ra là như vậy.
+欧洲|Ōuzhōu|他打算去欧洲旅行。|Anh ấy định đi du lịch châu Âu.
+派出所|pàichūsuǒ|我去派出所报了案。|Tôi đến đồn công an trình báo.
+跑道|pǎodào|同学们在跑道上跑步。|Các bạn học đang chạy bộ trên đường chạy.
+陪伴|péibàn|谢谢你一直陪伴我。|Cảm ơn bạn luôn ở bên tôi.
+配送|pèisòng|这家店提供免费配送。|Cửa hàng này giao hàng miễn phí.
+拼音|pīnyīn|学汉语要先学拼音。|Học tiếng Hán trước hết phải học pinyin.
+凭借|píngjiè|他凭借努力取得了成功。|Anh ấy dựa vào nỗ lực mà đạt được thành công.
+奇迹|qíjì|这真是一个奇迹。|Đây quả là một kỳ tích.
+亲朋好友|qīnpéng-hǎoyǒu|婚礼上来了很多亲朋好友。|Đám cưới có rất nhiều bạn bè thân thích đến dự.
+亲情|qīnqíng|家人之间的亲情最珍贵。|Tình thân giữa người nhà là quý giá nhất.
+轻重|qīngzhòng|你要分清事情的轻重。|Bạn phải phân biệt được việc nặng việc nhẹ.
+人际|rénjì|良好的人际关系很重要。|Quan hệ giữa người với người tốt rất quan trọng.
+人体|réntǐ|水占人体的大部分。|Nước chiếm phần lớn cơ thể người.
+日用品|rìyòngpǐn|这家超市卖各种日用品。|Siêu thị này bán đủ loại đồ dùng hằng ngày.
+删|shān|请把这张照片删了。|Xin hãy xóa tấm ảnh này đi.
+删除|shānchú|他不小心删除了文件。|Anh ấy vô ý xóa mất tệp.
+擅长|shàncháng|她擅长唱歌和跳舞。|Cô ấy giỏi ca hát và nhảy múa.
+商家|shāngjiā|商家正在做促销活动。|Cửa hàng đang có chương trình khuyến mãi.
+上传|shàngchuán|我把照片上传到了网上。|Tôi đã tải ảnh lên mạng.
+烧烤|shāokǎo|晚上我们去吃烧烤。|Tối nay chúng ta đi ăn đồ nướng.
+深远|shēnyuǎn|这件事的影响很深远。|Ảnh hưởng của việc này rất sâu xa.
+升温|shēngwēn|明天天气会明显升温。|Ngày mai thời tiết sẽ nóng lên rõ rệt.
+生物|shēngwù|海里有很多生物。|Dưới biển có rất nhiều sinh vật.
+生肖|shēngxiào|你的生肖是什么？|Con giáp của bạn là gì?
+省份|shěngfèn|中国有三十多个省份。|Trung Quốc có hơn ba mươi tỉnh.
+省会|shěnghuì|广州是广东省的省会。|Quảng Châu là thủ phủ của tỉnh Quảng Đông.
+失恋|shīliàn|他失恋了，心情不好。|Anh ấy thất tình, tâm trạng không tốt.
+失眠|shīmián|我最近常常失眠。|Gần đây tôi thường mất ngủ.
+时差|shíchā|我还没有倒过时差。|Tôi vẫn chưa quen với chênh lệch múi giờ.
+食用|shíyòng|这种蘑菇可以食用。|Loại nấm này ăn được.
+试用|shìyòng|这个软件可以免费试用。|Phần mềm này có thể dùng thử miễn phí.
+售价|shòujià|这件衣服的售价是两百元。|Giá bán của chiếc áo này là hai trăm tệ.
+数|shǔ|你数一数有多少人。|Bạn đếm xem có bao nhiêu người.
+树木|shùmù|山上有很多树木。|Trên núi có rất nhiều cây cối.
+他人|tārén|我们要学会帮助他人。|Chúng ta phải biết giúp đỡ người khác.
+特产|tèchǎn|这是我们家乡的特产。|Đây là đặc sản quê hương chúng tôi.
+甜品|tiánpǐn|她喜欢吃各种甜品。|Cô ấy thích ăn đủ loại món ngọt.
+兔子|tùzi|小孩子喜欢小兔子。|Trẻ con thích những chú thỏ nhỏ.
+推荐|tuījiàn|你能给我推荐一本书吗？|Bạn có thể giới thiệu cho tôi một cuốn sách không?
+退还|tuìhuán|商店退还了我的钱。|Cửa hàng đã hoàn tiền lại cho tôi.
+外公|wàigōng|外公给我讲了很多故事。|Ông ngoại kể cho tôi rất nhiều chuyện.
+外婆|wàipó|外婆做的菜特别好吃。|Món bà ngoại nấu ngon lắm.
+外形|wàixíng|这辆车的外形很漂亮。|Hình dáng chiếc xe này rất đẹp.
+往返|wǎngfǎn|往返机票多少钱？|Vé máy bay khứ hồi bao nhiêu tiền?
+问卷|wènjuàn|请填写这份问卷。|Xin điền vào bảng khảo sát này.
+物理|wùlǐ|他的物理成绩很好。|Điểm vật lý của cậu ấy rất tốt.
+雾|wù|今天早上有大雾。|Sáng nay có sương mù dày.
+现代化|xiàndàihuà|这座城市正在现代化。|Thành phố này đang hiện đại hóa.
+相对|xiāngduì|这两个房间相对而立。|Hai căn phòng này đối diện nhau.
+相册|xiàngcè|我给爷爷做了一本相册。|Tôi làm cho ông một cuốn album ảnh.
+橡皮|xiàngpí|我借你的橡皮用一下。|Tôi mượn cục tẩy của bạn dùng một chút.
+销量|xiāoliàng|这款手机的销量很高。|Doanh số của mẫu điện thoại này rất cao.
+行走|xíngzǒu|他行走不方便。|Việc đi lại của ông ấy không thuận tiện.
+需|xū|办手续需带身份证。|Làm thủ tục cần mang theo chứng minh thư.
+学历|xuélì|这个工作要求本科学历。|Công việc này yêu cầu trình độ đại học.
+雪糕|xuěgāo|孩子们在吃雪糕。|Bọn trẻ đang ăn kem que.
+压岁钱|yāsuìqián|过年时我收到了压岁钱。|Dịp Tết tôi nhận được tiền mừng tuổi.
+牙齿|yáchǐ|要每天刷牙保护牙齿。|Phải đánh răng mỗi ngày để bảo vệ răng.
+样式|yàngshì|这个包的样式很新。|Kiểu dáng của chiếc túi này rất mới.
+要不|yàobù|要不我们明天再去吧？|Hay là ngày mai chúng ta đi nhé?
+要不是|yàobúshì|要不是你帮忙，我就迟到了。|Nếu không nhờ bạn giúp thì tôi đã đến muộn.
+夜市|yèshì|晚上我们去夜市吃小吃。|Buổi tối chúng ta đi chợ đêm ăn vặt.
+以|yǐ|他以优异的成绩毕业。|Anh ấy tốt nghiệp với thành tích xuất sắc.
+迎|yíng|我们去机场迎接客人。|Chúng tôi ra sân bay đón khách.
+用力|yònglì|你再用力推一下。|Bạn đẩy mạnh thêm một chút.
+悠久|yōujiǔ|中国有悠久的历史。|Trung Quốc có lịch sử lâu đời.
+邮寄|yóujì|我想把这个包裹邮寄到北京。|Tôi muốn gửi bưu kiện này đến Bắc Kinh.
+油条|yóutiáo|早上我吃了一根油条。|Buổi sáng tôi ăn một cái quẩy.
+游览|yóulǎn|我们游览了很多名胜古迹。|Chúng tôi đã tham quan nhiều danh lam thắng cảnh.
+有益|yǒuyì|运动对身体有益。|Vận động có ích cho sức khỏe.
+有助于|yǒuzhùyú|多读书有助于提高写作水平。|Đọc nhiều sách giúp nâng cao trình độ viết.
+语气|yǔqì|他说话的语气很温和。|Giọng điệu nói chuyện của anh ấy rất ôn hòa.

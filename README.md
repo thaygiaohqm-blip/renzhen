@@ -1,12 +1,12 @@
 # Super Renzhen
 
-Bộ công cụ học tiếng Trung theo chuẩn HSK 3.0 (GF 0025—2021) của Minh Dokkai, dựng trên khung của Super Honki. Website tĩnh (HTML, CSS, JavaScript thuần), không cần build; chỉ chức năng tài khoản đồng bộ nhiều thiết bị và bảng xếp hạng cần thêm máy chủ nhỏ (Vercel Functions + Upstash Redis).
+Bộ công cụ học tiếng Trung theo Đại cương HSK 3.0 bản 2026 (ban hành 11/2025, hiệu lực 7/2026) của Minh Dokkai, dựng trên khung của Super Honki. Website tĩnh (HTML, CSS, JavaScript thuần), không cần build; chỉ chức năng tài khoản đồng bộ nhiều thiết bị và bảng xếp hạng cần thêm máy chủ nhỏ (Vercel Functions + Upstash Redis).
 
 ```
 index.html            trang chủ Super Renzhen
 shared/               logo, thanh chuyển app, đồng bộ tiến độ (rzsync.js), hộp ủng hộ, ảnh
-hanzi/                Super Hanzi: 3.000 chữ Hán; dữ liệu sinh bằng hanzi/tools/build.py
-cihui/                Super Cihui: 11.092 từ vựng HSK 1–7–9; dữ liệu sinh bằng cihui/tools/build_vocab.py
+hanzi/                Super Hanzi: 3.088 chữ Hán (bản 2026); dữ liệu sinh bằng hanzi/tools/build.py
+cihui/                Super Cihui: 11.000 từ vựng HSK 1–7–9 (bản 2026) + 1.315 từ mở rộng; dữ liệu sinh bằng cihui/tools/build26.py
 yufa/                 Super Yufa: 573 điểm ngữ pháp; dữ liệu sinh bằng yufa/tools/build_gram.py; có tab "Giáo trình" chờ nội dung
 kouyu/                Super Kouyu: luyện nói HSKK; nội dung ở kouyu/tools/c_*.py, sinh data bằng kouyu/tools/build.py
 youxi/                Super Youxi: 5 trò chơi; api/youxi.js lưu bảng xếp hạng và ghép trận bằng Redis
@@ -45,4 +45,4 @@ Mục "Ủng hộ" ở trang chủ lấy thông tin trong `index.html` (mã `ung
 
 ## Nguồn dữ liệu và giấy phép
 
-Đại cương HSK 3.0 (GF 0025—2021) cho danh mục chữ, từ và ngữ pháp; ivankra/hsk30 (MIT); CC-CEDICT (CC BY-SA); MakeMeAHanzi (nét chữ, Arphic Public License/LGPL); Unihan; pypinyin; jieba. Phần chữ Hán tiếng Việt, nguồn gốc chữ và lý thuyết lấy từ bộ sách của Minh Dokkai.
+Đại cương HSK 3.0 bản 2026 (中外语言交流合作中心) cho danh mục chữ, từ và ngữ pháp; ivankra/hsk30 (MIT); CC-CEDICT (CC BY-SA); MakeMeAHanzi (nét chữ, Arphic Public License/LGPL); Unihan; pypinyin; jieba. Phần chữ Hán tiếng Việt, nguồn gốc chữ và lý thuyết lấy từ bộ sách của Minh Dokkai.

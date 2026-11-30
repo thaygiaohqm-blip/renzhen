@@ -1,0 +1,221 @@
+没事|méishì|không sao; không có chuyện gì
+哪个|nǎge|cái nào; ai (hỏi lựa chọn)
+那个|nàge|cái kia; người kia; cái đó
+你好|nǐ hǎo|xin chào
+玩|wán|chơi; vui chơi
+一下|yíxià|một chút; một lát (sau động từ, làm nhẹ ngữ khí)
+这个|zhège|cái này; người này
+点|diǎn|chấm; điểm; gọi (món); gật (đầu)
+面|miàn|mặt; phía; bề mặt (hậu tố chỉ phương hướng)
+冰激凌|bīngjīlíng|kem
+电子书|diànzǐshū|sách điện tử
+红绿灯|hóng-lǜdēng|đèn giao thông
+检票|jiǎnpiào|soát vé
+勺子|sháozi|cái thìa; cái muỗng
+数学|shùxué|toán học
+窗|chuāng|cửa sổ
+袋子|dàizi|cái túi; bao
+动车|dòngchē|tàu động lực (tàu cao tốc loại D, C)
+换乘|huànchéng|chuyển tuyến; đổi phương tiện
+健身房|jiànshēnfáng|phòng tập gym
+结账|jiézhàng|thanh toán; tính tiền
+聚餐|jùcān|tụ tập ăn uống; liên hoan
+老虎|lǎohǔ|con hổ
+嗯|ǹg|ừm; à (thán từ)
+入住|rùzhù|nhận phòng (khách sạn); dọn vào ở
+扫码|sǎomǎ|quét mã (QR)
+身|shēn|thân; người; (lượng từ) bộ (quần áo)
+使馆|shǐguǎn|đại sứ quán; lãnh sự quán
+售票员|shòupiàoyuán|nhân viên bán vé
+头痛|tóutòng|đau đầu
+网购|wǎnggòu|mua sắm trực tuyến
+味|wèi|vị; mùi
+线上|xiànshàng|trực tuyến; online
+线下|xiànxià|ngoại tuyến; offline; ngoài đời
+亚洲|Yàzhōu|châu Á
+纸巾|zhǐjīn|khăn giấy
+转发|zhuǎnfā|chuyển tiếp; chia sẻ lại
+自习|zìxí|tự học (ngoài giờ lên lớp)
+安全带|ānquándài|dây an toàn
+不符|bùfú|không khớp; không phù hợp
+车库|chēkù|nhà để xe; ga-ra
+称|chēng|gọi là; xưng; cân; hợp
+乘务员|chéngwùyuán|tiếp viên (tàu, máy bay)
+橙子|chéngzi|quả cam
+池|chí|ao; hồ; bể
+充值|chōngzhí|nạp tiền
+处|chù|chỗ; nơi; sống ở
+床单|chuángdān|ga trải giường
+点赞|diǎnzàn|bấm thích; like
+电商|diànshāng|thương mại điện tử
+发音|fāyīn|phát âm
+非洲|Fēizhōu|châu Phi
+改天|gǎitiān|hôm khác; để hôm khác
+各行各业|gèháng-gèyè|đủ mọi ngành nghề
+贵姓|guìxìng|quý danh; xin hỏi họ gì (lịch sự)
+哈|hā|ha (tiếng cười, thán từ)
+猴子|hóuzi|con khỉ
+胡同|hútòng|ngõ hẻm (kiểu Bắc Kinh)
+蝴蝶|húdié|con bướm
+化学|huàxué|hóa học
+降水|jiàngshuǐ|lượng mưa; giáng thủy
+久远|jiǔyuǎn|xa xưa; lâu đời
+客服|kèfú|chăm sóc khách hàng
+量|liàng|lượng; đo lường
+名牌|míngpái|hàng hiệu; thương hiệu nổi tiếng
+欧洲|Ōuzhōu|châu Âu
+派出所|pàichūsuǒ|đồn công an (khu vực)
+拼音|pīnyīn|phiên âm; bính âm
+轻重|qīngzhòng|nặng nhẹ; mức độ nghiêm trọng
+人际|rénjì|giữa người với người
+日用品|rìyòngpǐn|đồ dùng hằng ngày
+商家|shāngjiā|nhà buôn; cửa hàng; doanh nghiệp
+上传|shàngchuán|tải lên
+生肖|shēngxiào|con giáp
+省份|shěngfèn|tỉnh
+省会|shěnghuì|tỉnh lỵ; thủ phủ của tỉnh
+时差|shíchā|chênh lệch múi giờ
+数|shǔ|đếm; tính; kể là
+甜品|tiánpǐn|món tráng miệng; đồ ngọt
+兔子|tùzi|con thỏ
+退还|tuìhuán|trả lại; hoàn lại
+物理|wùlǐ|vật lý
+现代化|xiàndàihuà|hiện đại hóa
+相册|xiàngcè|album ảnh
+雪糕|xuěgāo|kem que
+压岁钱|yāsuìqián|tiền mừng tuổi; lì xì
+样式|yàngshì|kiểu dáng; mẫu mã
+邮寄|yóujì|gửi qua bưu điện
+油条|yóutiáo|quẩy (bánh rán dài)
+语文|yǔwén|ngữ văn; môn tiếng Trung (ở trường)
+运费|yùnfèi|phí vận chuyển
+占线|zhànxiàn|máy bận; đường dây bận
+着凉|zháoliáng|bị cảm lạnh; nhiễm lạnh
+职场|zhíchǎng|nơi làm việc; môi trường công sở
+案例|ànlì|trường hợp; ca điển hình
+版本|bǎnběn|phiên bản; ấn bản
+北美洲|Běiměizhōu|châu Bắc Mỹ
+倍增|bèizēng|tăng gấp bội
+播种|bōzhǒng|gieo hạt
+不得|bùdé|không được; cấm
+材质|cáizhì|chất liệu
+插座|chāzuò|ổ cắm điện
+产出|chǎnchū|sản xuất ra; sản lượng
+场次|chǎngcì|suất chiếu; lượt diễn
+撤回|chèhuí|rút lại; thu hồi
+乘|chéng|đi (xe, tàu); nhân (toán)
+出力|chūlì|ra sức; dốc sức
+垂直|chuízhí|thẳng đứng; vuông góc
+存储|cúnchǔ|lưu trữ
+打卡|dǎkǎ|chấm công; check-in
+大幅|dàfú|lớn; mạnh (mức độ)
+大洋洲|Dàyángzhōu|châu Đại Dương
+点击|diǎnjī|nhấp; click
+店铺|diànpù|cửa hàng; gian hàng
+定制|dìngzhì|đặt làm riêng; may đo
+动漫|dòngmàn|hoạt hình và truyện tranh; anime manga
+对接|duìjiē|kết nối; ghép nối
+多才多艺|duōcái-duōyì|đa tài đa nghệ
+耳环|ěrhuán|khuyên tai; bông tai
+法定|fǎdìng|theo luật định; hợp pháp
+方位|fāngwèi|phương vị; phương hướng
+放飞|fàngfēi|thả bay; cho bay
+肺炎|fèiyán|viêm phổi
+分级|fēnjí|phân cấp
+分期|fēnqī|chia kỳ; trả góp
+高端|gāoduān|cao cấp
+稿件|gǎojiàn|bản thảo; bài gửi đăng
+固体|gùtǐ|chất rắn; thể rắn
+寒冬|hándōng|mùa đông giá rét
+好不|hǎobù|thật là; biết bao (nhấn mạnh)
+花朵|huāduǒ|đóa hoa; bông hoa
+滑行|huáxíng|trượt đi; lướt đi
+怀|huái|ngực; ôm ấp; nhớ nhung
+击败|jībài|đánh bại
+急切|jíqiè|nôn nóng; khẩn thiết
+季军|jìjūn|hạng ba; huy chương đồng
+加倍|jiābèi|gấp đôi; tăng gấp bội
+家常|jiācháng|chuyện nhà; kiểu gia đình
+家居|jiājū|đồ gia dụng; cuộc sống tại nhà
+较为|jiàowéi|tương đối; khá
+精准|jīngzhǔn|chính xác; chuẩn xác
+颈椎|jǐngzhuī|đốt sống cổ
+考古|kǎogǔ|khảo cổ
+空闲|kòngxián|rảnh rỗi; thời gian rảnh
+款|kuǎn|khoản; kiểu; mẫu (lượng từ)
+兰花|lánhuā|hoa lan
+老鼠|lǎoshǔ|con chuột
+乐于|lèyú|vui lòng; sẵn sàng
+雷|léi|sấm; mìn
+历年|lìnián|các năm qua
+链接|liànjiē|liên kết; đường dẫn
+两极|liǎngjí|hai cực (Bắc Nam); hai thái cực
+晾|liàng|phơi (cho khô); bỏ mặc
+录用|lùyòng|tuyển dụng; nhận (bài, người)
+蚂蚁|mǎyǐ|con kiến
+麦克风|màikèfēng|micro
+免税|miǎnshuì|miễn thuế
+民宿|mínsù|nhà dân cho thuê; homestay
+摩托车|mótuōchē|xe máy; mô tô
+母语|mǔyǔ|tiếng mẹ đẻ
+南极洲|Nánjízhōu|châu Nam Cực
+南美洲|Nánměizhōu|châu Nam Mỹ
+农田|nóngtián|ruộng đồng; đất nông nghiệp
+片刻|piànkè|chốc lát; giây lát
+扑灭|pūmiè|dập tắt; tiêu diệt
+清扫|qīngsǎo|quét dọn
+热度|rèdù|độ nóng; mức độ quan tâm; độ hot
+热议|rèyì|bàn luận sôi nổi
+人山人海|rénshān-rénhǎi|biển người; đông nghịt người
+赛事|sàishì|cuộc thi; sự kiện thi đấu
+上进|shàngjìn|cầu tiến; tiến bộ
+摄像头|shèxiàngtóu|camera; webcam
+升|shēng|thăng; lên; lít (lượng từ)
+生命力|shēngmìnglì|sức sống
+声调|shēngdiào|thanh điệu; giọng
+诗词|shīcí|thi từ; thơ ca
+实时|shíshí|thời gian thực
+书画|shūhuà|thư họa; thư pháp và hội họa
+数字化|shùzìhuà|số hóa
+水流|shuǐliú|dòng nước
+提取|tíqǔ|rút ra; lấy ra; trích xuất
+听觉|tīngjué|thính giác
+退税|tuìshuì|hoàn thuế
+托运|tuōyùn|gửi hành lý; ký gửi
+外甥|wàisheng|cháu ngoại (con của chị em gái); cháu trai bên vợ
+万物|wànwù|vạn vật
+微小|wēixiǎo|nhỏ bé; vi mô
+围棋|wéiqí|cờ vây
+味觉|wèijué|vị giác
+文档|wéndàng|tài liệu; văn bản
+乌龟|wūguī|con rùa
+洗漱|xǐshù|rửa mặt đánh răng
+下单|xiàdān|đặt hàng
+下线|xiàxiàn|ngắt kết nối; gỡ xuống; ngừng hoạt động
+现存|xiàncún|hiện còn; hiện có
+现货|xiànhuò|hàng có sẵn
+象棋|xiàngqí|cờ tướng
+心底|xīndǐ|đáy lòng
+新媒体|xīnméitǐ|truyền thông mới
+新能源|xīnnéngyuán|năng lượng mới
+胸|xiōng|ngực
+袖子|xiùzi|tay áo
+血型|xuèxíng|nhóm máu
+淹没|yānmò|nhấn chìm; ngập
+严寒|yánhán|giá rét
+易于|yìyú|dễ; dễ dàng
+有劲|yǒujìn|có sức; hăng hái; thú vị
+元宵|yuánxiāo|Tết Nguyên Tiêu; bánh trôi nguyên tiêu
+月光|yuèguāng|ánh trăng
+粘贴|zhāntiē|dán; paste
+占比|zhànbǐ|tỷ lệ; tỷ trọng
+阵雨|zhènyǔ|mưa rào
+侄子|zhízi|cháu trai (con của anh em)
+中|zhòng|trúng; bị; hợp (đọc zhòng)
+中暑|zhòngshǔ|say nắng; cảm nắng
+种地|zhòngdì|làm ruộng; trồng trọt
+州|zhōu|châu (đơn vị hành chính); bang
+主播|zhǔbō|người dẫn chương trình; streamer
+专科|zhuānkē|chuyên khoa; cao đẳng
+自律|zìlǜ|tự kỷ luật
+棕色|zōngsè|màu nâu

@@ -1,0 +1,289 @@
+0|Tiền tố: 小— gắn trước họ để gọi thân mật người ít tuổi hơn (小王, 小高); 第— gắn trước số để chỉ thứ tự (第一, 第二).
+1|Hậu tố: —们 đặt sau đại từ hoặc danh từ chỉ người để biểu thị số nhiều (我们, 朋友们); —边 tạo từ phương vị (上边, 前边).
+6|Từ ly hợp (离合词) là động từ có cấu trúc động–tân, có thể chen thành phần khác vào giữa: 看病 → 看了一次病, 睡觉 → 睡了八个小时的觉.
+13|Lượng từ chỉ thời gian: 日, 号 (ngày), 岁 (tuổi), 点 (giờ), 分 (phút), 年, 天. Dùng sau số từ: 三点, 二十岁, 五号.
+19|Phó từ phủ định 不 (phủ định thói quen, ý muốn, tính chất), 没(有) (phủ định hành động đã xảy ra, sở hữu), 不要 (đừng, khuyên ngăn).
+45|Câu trần thuật (陈述句): dùng để thuật lại sự việc hay nêu nhận định, cuối câu dùng dấu chấm: 我是学生。
+49|Câu cầu khiến (祈使句): dùng để yêu cầu, đề nghị, khuyên ngăn, thường rút gọn chủ ngữ: 请坐。别说话。
+50|Câu cảm thán (感叹句): bộc lộ cảm xúc, thường dùng 多/真/太…, cuối câu dùng dấu chấm than: 太好了！
+55|Câu liên động: hai động tác nối tiếp nhau, động tác sau là mục đích của động tác trước: 我去商店买东西 (đi cửa hàng để mua đồ).
+58|Câu phức không dùng từ nối (无关联词语的复句): các vế đặt cạnh nhau, ý nghĩa tự liên kết: 他不去，我去。
+67|Số thứ tự: 第 + số từ (+ lượng từ): 第一课, 第三个, 第二天.
+68|Cách nói năm, tháng, ngày, thứ: 2025年10月1日, 星期三; thứ tự từ lớn đến nhỏ.
+69|Cách nói giờ: 点 (giờ), 分 (phút), 刻 (15 phút), 半 (rưỡi), 差 (kém): 八点十分, 两点半, 差五分三点.
+70|Hậu tố 面 tạo từ phương vị: 前面, 后面, 里面, 外面, 上面, 下面.
+74|Từ ly hợp (离合词) thường gặp: 帮忙, 游泳, 跳舞, 跑步. Có thể tách ra: 帮他一个忙, 游一会儿泳.
+80|Danh lượng từ chuyên dụng: 条 (vật dài, mềm), 位 (người, lịch sự), 间 (phòng), 名 (người, trang trọng): 一条鱼, 三位老师.
+81|Danh lượng từ mượn: 包 (gói) dùng danh từ chỉ vật chứa/đóng gói làm lượng từ: 一包糖.
+85|Phó từ chỉ thời gian: 还 (vẫn, còn), 已经 (đã), 有时(候) (đôi khi), 快 / 快要 (sắp), 正 (đang): 他已经走了。快要下雨了。
+107|Cụm danh từ (名词性短语): có danh từ làm trung tâm, làm chủ ngữ hoặc tân ngữ: 我的书, 新同学.
+108|Cụm động từ (动词性短语): có động từ làm trung tâm, thường làm vị ngữ: 看电影, 去北京.
+109|Cụm tính từ (形容词性短语): có tính từ làm trung tâm: 很漂亮, 非常高兴.
+111|Cấu trúc 还是……吧: đưa ra đề nghị sau khi cân nhắc, nghĩa “hay là… đi”: 我们还是坐地铁去吧。
+113|Cấu trúc 都……了: nhấn mạnh sự việc đã đến mức nào đó rồi (thường ngụ ý bất ngờ): 都十点了，快起床！
+117|Bổ ngữ kết quả: động từ + 错/懂/好/会/完 để chỉ kết quả: 写错, 听懂, 做完.
+125|Câu hỏi lựa chọn dùng 还是 (hay là): A 还是 B?: 你喝茶还是喝咖啡？
+128|Câu chữ 有 chỉ mức đạt tới: A 有 + số lượng/mức độ: 他有一米八高。
+132|Câu so sánh A 有/没有 B (+这么/那么) + tính từ: 我没有他高。她有姐姐那么漂亮。
+135|Câu kiêm ngữ biểu thị sai khiến: chủ ngữ + 请/叫/让 + tân ngữ 1 + động từ + tân ngữ 2: 老师让我们回家。
+141|Động từ + 着: biểu thị trạng thái tiếp diễn: 门开着。墙上挂着一张画。
+145|Số ước lượng với 几: dùng 几 thay cho số cụ thể, khoảng dưới mười: 来了几个人。
+146|Số ước lượng: số từ + 多 + lượng từ (số từ chẵn chục, trăm…): 三十多个人, 一百多块.
+147|Số ước lượng: số từ + lượng từ + 多 (khi lượng từ là đơn vị đo có thể chia nhỏ): 三斤多, 五米多.
+148|Tiền tố 老— đặt trước họ hoặc số thứ tự để gọi thân mật hoặc chỉ vai vế: 老王, 老大, 老师.
+149|Hậu tố: —家 (người chuyên về lĩnh vực: 作家), —子 (hậu tố danh từ: 桌子), —员 (người làm nghề: 服务员).
+150|Từ phương vị: 东, 南, 西, 北, 北方, 东方, 南方, 西方, 中间 — chỉ phương hướng và vị trí giữa.
+155|Cách dùng không nghi vấn của đại từ nghi vấn (chỉ bất kỳ): ①疑问代词+都/也…: 谁都知道。②hai đại từ cùng loại hô ứng: 你想吃什么就吃什么。
+160|Danh lượng từ mượn: 碗, 盘 dùng đồ chứa làm đơn vị: 一碗饭, 两盘菜.
+162|Lượng từ lặp (量词重叠): 个个, 张张 nghĩa “từng cái một, cái nào cũng”: 个个都很高兴。
+165|Phó từ chỉ thời gian: 才 (mới, chỉ vừa), 马上 (lập tức), 先 (trước), 一会儿 (lát nữa), 刚 / 刚刚 (vừa mới), 一直 (suốt, liên tục).
+170|Phó từ phủ định 不必, 不用 nghĩa “không cần”: 你不用来了。
+177|Liên từ nối vế câu: 只有……才, 只要……就, 不但……而且, 如果……就, 可/可是 (nhưng), 然后 (sau đó).
+181|Lặp số lượng: số từ + lượng từ + số từ + lượng từ (一个一个, 一本一本), biểu thị “từng cái một”.
+185|Cụm 在……看来: “theo quan điểm của…”: 在我看来，这个办法很好。
+192|Cấu trúc 从……起: chỉ điểm bắt đầu về thời gian/nơi chốn: 从明天起，我每天早起。
+193|Cấu trúc 对……来说: “đối với…”, nêu quan điểm của một đối tượng: 对我来说，汉字最难。
+194|Cấu trúc 一……也/都+不/没……: nhấn mạnh phủ định hoàn toàn: 他一口水也没喝。
+196|Cấu trúc 越……越……: “càng… càng…”: 越学越有意思。
+199|Cấu trúc 该……了: “đến lúc phải… rồi”: 该走了。该吃饭了。
+204|Bổ ngữ kết quả: động từ + 到/住/走/上: 找到 (tìm thấy), 记住 (nhớ kỹ), 拿走 (mang đi), 关上 (đóng lại).
+211|Bổ ngữ số lượng chỉ khoảng thời gian từ khi động tác kết thúc đến một mốc: 他离开北京三年了。
+212|Câu hỏi đặc biệt 怎样 + động từ: hỏi cách thức: 这个字怎样写？
+217|Câu bị động với 被: chủ ngữ + 被 + tân ngữ (người gây ra) + động từ + thành phần khác: 杯子被他打破了。
+219|Câu liên động với 着: động từ 1 + 着 + động từ 2, 着 biểu thị động tác kèm theo: 他笑着说。
+242|Số ước lượng với 大概: 大概 + số lượng nghĩa “khoảng”: 大概三百人。
+243|Số ước lượng bằng hai số liền kề: 三四个, 七八天, 十五六岁.
+248|Động lượng từ: 场 (trận, buổi), 顿 (bữa), 趟 (chuyến): 去一趟, 吃一顿, 看一场电影.
+277|Cấu trúc 在……方面: “về mặt…”: 在学习方面，他很努力。
+278|Cấu trúc 够……的: nhấn mạnh mức độ khá cao (thường ngụ ý chê, hoặc cảm thán): 这件事够麻烦的。
+279|Cấu trúc 拿……来说: “lấy… làm ví dụ”: 拿我来说，我就喜欢安静。
+283|Cấu trúc động từ + 一X是一X: “được đến đâu hay đến đó, cứ làm đã”: 过一天是一天。
+289|Cấu trúc 你X你的吧: “bạn cứ X việc của bạn đi”, ý không cần để ý đến người khác: 你走你的吧。
+296|Câu hỏi tu từ 难道……吗？: “chẳng lẽ… sao?”, dùng để phản vấn mạnh: 难道你不知道吗？
+302|Câu bị động khẩu ngữ: chủ ngữ + 叫/让 + tân ngữ + động từ + thành phần khác: 我的手机叫他拿走了。
+305|Câu kiêm ngữ biểu thị gây khiến: chủ ngữ + 使/让 + đại từ nhân xưng + cụm động từ: 这件事使我很感动。
+307|Cấu trúc so sánh 跟……相比: “so với…”: 跟去年相比，今年冷多了。
+337|Số ước lượng bằng 大约, 左右, 前后: 大约二十人, 三点左右, 五月前后.
+338|Cách đọc số thập phân, phân số, phần trăm và bội số: 0.5 (零点五), 三分之一, 百分之二十, 两倍.
+339|Hậu tố —头: tạo danh từ chỉ nơi chốn/phương vị hoặc trừu tượng: 里头, 前头, 想头, 看头.
+341|Danh lượng từ: 册 (quyển), 朵 (đóa), 届 (khóa, kỳ), 颗 (hạt, viên), 匹 (con ngựa), 行 (hàng), 架 (chiếc máy bay), 群 (đàn), 支 (cây, chiếc), 根 (sợi, cây), 批 (đợt), 束 (bó), 副 (bộ), 集 (tập), 周 (tuần).
+345|Phó từ chỉ tần suất: 老是 (cứ mãi), 通常 (thường), 时常 (luôn luôn): 他老是迟到。
+365|Cụm cố định 从……来看: “nhìn từ… thì…”, đưa ra căn cứ phán đoán: 从结果来看，这个办法有效。
+368|Cụm cố định 由……组成: “được tạo thành từ…”: 这个队由五个人组成。
+376|Cấu trúc 什么X不X（的）: “X gì mà X”, ý coi nhẹ, không quan trọng: 什么累不累的，干吧！
+377|Cấu trúc 不X白不X: “không X thì phí”, ý nên tận dụng cơ hội: 不吃白不吃。
+409|Tiền tố loại (类前缀): 超— (siêu), 多— (đa), 反— (phản), 无— (vô), 亚— (á), 准— (chuẩn): 超大, 多功能, 无风险.
+410|Hậu tố loại (类后缀): —化 (hóa), —式 (kiểu), —型 (loại hình), —性 (tính): 现代化, 中式, 大型, 积极性.
+437|Cụm cố định 到……为止: “cho đến… là hết/dừng”: 到今天为止，我们已经学了十课。
+439|Cấu trúc 不X不……，一X……: biểu thị hễ làm X thì kết quả liền đến: 不说不知道，一说吓一跳。
+443|Cấu trúc 放着X不Y: “có X sẵn mà không Y”, ý chê trách: 放着好日子不过。
+459|Tiền tố loại 后— (hậu), 亲— (thân): 后现代, 亲民.
+463|Đại từ chỉ định văn ngôn/khẩu ngữ: 彼 (kia), 这么着 (như thế này), 兹 (nay, này).
+465|Đại từ số lượng 若干: “một số, vài, bao nhiêu đó” (trang trọng): 若干问题.
+466|Danh lượng từ hiếm: 重 (lớp), 截 (đoạn), 缕 (sợi, làn), 码 (việc), 枚 (chiếc, đồng), 摊 (vũng, đống), 丸 (viên), 则 (mẩu, điều), 幢 (tòa), 宗 (vụ, món).
+467|Động lượng từ 通: chỉ một đợt, lượt hành động kéo dài: 说了一通, 打了一通电话.
+486|Cấu trúc 不A而B: A và B là hai ý đối lập hoặc nhân quả, “không A mà B”: 不谋而合, 不期而遇.
+491|Cấu trúc 可A可B: “vừa có thể A, vừa có thể B”: 可大可小, 可有可无.
+493|Cấu trúc 七A八B: A và B là hai chữ cùng loại, biểu thị lộn xộn, nhiều: 七上八下, 七嘴八舌.
+495|Cấu trúc 无A不B: “không có A nào mà không B”: 无所不包, 无微不至.
+496|Cấu trúc 无A可B: “không có gì để B”: 无话可说, 无计可施.
+498|Lời rào đón 不瞒你说: “nói thật với bạn”, dùng để thổ lộ điều thành thật.
+500|Lời rào đón 不是我说你: “không phải tôi muốn trách bạn đâu nhưng…”, mở đầu lời phê bình nhẹ.
+502|Lời dẫn 概括来说: “nói tóm lại”, mở đầu phần tổng kết.
+504|Lời dẫn 话是这么说: “nói thì nói vậy”, thường theo sau là chuyển ý 但是…
+505|Lời dẫn 话（又）说回来: “nhưng nói đi thì cũng phải nói lại”, chuyển sang mặt khác của vấn đề.
+506|Lời dẫn 换句话说: “nói cách khác”, diễn đạt lại ý theo cách khác.
+508|Đáp lời 可不（是嘛）: “đúng thế đấy”, tán đồng mạnh mẽ.
+509|Lời dẫn 老实说: “nói thật”, thổ lộ ý kiến chân thành.
+510|Lời dẫn （你）还别说: “bạn đừng nói, thật đấy”, thừa nhận điều bất ngờ là đúng.
+511|Lời trách 你看你: “nhìn bạn xem”, có ý trách móc hoặc bất đắc dĩ thân mật.
+513|Lời dẫn 说真的: “nói thật mà”, nhấn mạnh sự chân thành.
+514|Lời dẫn 退一步说: “lùi một bước mà nói”, nêu giả định nhượng bộ.
+516|Lời dẫn 要（让）我说: “nếu hỏi tôi thì…”, đưa ra ý kiến cá nhân.
+517|Cách nói 这不: “đấy, đây này”, chỉ ra bằng chứng vừa xảy ra: 这不，他来了！
+519|Lời than 真是的: biểu thị bực bội, phàn nàn nhẹ.
+523|Cấu trúc X到这个地步/份上: “đến nước này/mức này”: 事情都到这个地步了。
+525|Cấu trúc X都不/没X: “ngay cả X cũng không/chưa X”, nhấn mạnh phủ định: 想都不想, 看都没看.
+530|Cấu trúc 不亚于……: “không kém gì…”: 他的水平不亚于专业选手。
+531|Cấu trúc 不知X是/才好: “không biết nên X thế nào”: 不知说什么才好。
+534|Cấu trúc động từ + 个X: khẩu ngữ, chỉ hành động làm cho trọn vẹn hoặc ở mức độ nào đó: 玩个痛快, 睡个好觉.
+536|Cấu trúc 何至于……: “đến nỗi nào…”, phản vấn nghĩa không đến mức: 何至于这么生气？
+539|Cấu trúc 没什么+động từ+头儿: “chẳng có gì đáng để…”: 没什么看头儿。
+540|Cấu trúc 没什么好+động từ+的: “chẳng có gì hay để…”: 没什么好说的。
+541|Cấu trúc 莫过于……: “không gì bằng…”: 最大的幸福莫过于健康。
+542|Cấu trúc 你说你一个X，……: lời trách móc, nhấn mạnh thân phận: 你说你一个大人，怎么还哭？
+543|Cấu trúc 什么A的B的: khẩu ngữ, liệt kê qua loa, “A gì B gì”: 什么吃的喝的，都准备好了。
+544|Cấu trúc 视……而定: “tùy thuộc vào…”: 价格视质量而定。
+545|Cấu trúc 谈何……: “nói gì đến…”, phản vấn nghĩa là khó lắm: 谈何容易！
+548|Cấu trúc 向……致以……: “gửi tới… lời…” (trang trọng): 向大家致以诚挚的问候。
+551|Cấu trúc 有何X: “có X gì”, phản vấn trang trọng: 有何不可？
+552|Cấu trúc 有什么+động từ+头儿: “có gì đáng để…”: 有什么好看头儿。
+556|Câu phức song song 一来……，二来……，三来……: liệt kê từng lý do hoặc từng mặt.
+557|Câu phức song song 一则……，二则……，三则……: văn viết trang trọng của 一来…二来…
+563|Câu phức chuyển ngoặt 别看……，……: “đừng thấy… mà…”, biểu thị thực tế khác với vẻ ngoài: 别看他年纪小，懂得可不少。
+567|Câu phức giả thiết 假若/假使……，……: “giả sử… thì…”: 假若明天下雨，我们就不去了。
+579|Câu rút gọn 非得……才……: “nhất định phải… mới…”: 非得去才行。
+580|Câu rút gọn 任……也……: “mặc cho… cũng…”: 任你怎么说，他也不听。
+581|Câu phức nhiều tầng kiểu song song: ít nhất hai tầng quan hệ, tầng lớn là song song, tầng nhỏ có thể là quan hệ khác.
+582|Câu phức nhiều tầng kiểu chuyển ngoặt: tầng lớn là chuyển ngoặt, bên trong chứa các vế có quan hệ khác.
+583|Câu phức nhiều tầng kiểu giả thiết: tầng lớn là giả thiết–kết quả, bên trong có thêm các quan hệ.
+585|Câu phức nhiều tầng kiểu tăng tiến: tầng lớn là tăng tiến, bên trong có thêm các quan hệ khác.
+586|Liên kết đoạn theo thứ tự thời gian: các câu sắp xếp theo trình tự trước sau (首先, 然后, 最后).
+587|Liên kết đoạn theo thứ tự không gian: các câu miêu tả theo vị trí (左边, 中间, 右边).
+588|Liên kết đoạn theo thứ tự logic: các câu liên kết theo quan hệ lý lẽ (原因, 结果, 总结).
+589|Mở rộng chủ đề: câu sau tiếp tục phát triển chủ đề của câu trước.
+590|Chuyển chủ đề: câu sau chuyển sang chủ đề khác, thường dùng 另外, 说到…
+591|Lược bỏ thừa kế ở phía trước (承前省略): thành phần đã xuất hiện ở câu trước được bỏ ở câu sau.
+592|Lược bỏ hướng về sau (蒙后省略): thành phần ở câu trước được lược vì câu sau sẽ nêu rõ.
+12|Danh lượng từ mượn: 杯 (cốc, ly) dùng vật chứa làm đơn vị đo: 一杯水, 两杯茶.
+15|Phó từ phạm vi 都 (đều, tất cả): đứng trước động từ/tính từ, tổng kết số nhiều ở phía trước: 我们都是学生。
+16|Phó từ thời gian: 在 (đang) và 正在 (đang) đặt trước động từ chỉ hành động đang diễn ra: 他在看书。他们正在开会。
+59|Câu phức song song dùng 也: “…, cũng…”, hai vế cùng loại: 他会说英语，也会说汉语。
+65|Thể tiến hành: câu có 呢 ở cuối biểu thị hành động đang diễn ra, thường kèm 在/正在: 他看书呢。
+71|Từ phương vị 左 (trái) và 右 (phải): 左边, 右边, 向左转.
+75|Đại từ nghi vấn 为什么 hỏi lý do: 你为什么不去？
+76|Đại từ nhân xưng phản thân 自己: “bản thân, tự mình”: 自己的事自己做。
+82|Động lượng từ 次 chỉ số lần: 去过两次, 看了三次.
+84|Phó từ phạm vi 一起 (cùng nhau): 我们一起去吧。
+86|Phó từ tần suất 常 và 经常 (thường): 他常去图书馆。我经常跑步。
+87|Phó từ phủ định 别 (đừng), dùng trong câu cầu khiến: 别说话！别忘了带钥匙。
+96|Giới từ 因为 nêu nguyên nhân: 因为下雨，所以我们不去了。
+138|Câu phức chuyển ngoặt 虽然……，但是……: “tuy… nhưng…”: 虽然很累，但是很开心。
+152|Từ ly hợp kiểu động–tân (动宾式离合词): 放假, 见面, 结婚, 洗澡; có thể chen thành phần vào giữa: 见了一面, 洗个澡.
+154|Đại từ nghi vấn 怎样 hỏi cách thức/tính chất: 你觉得怎样？
+157|Đại từ nhân xưng: 别人 (người khác), 咱们 (chúng ta, gồm cả người nghe): 别人怎么想，我不管。
+158|Đại từ chỉ định 别的 (cái khác) và 其他 (những… khác): 还有别的吗？其他人呢？
+161|Động lượng từ: 口 (ngụm, miếng), 回 (lần), 遍 (lượt trọn vẹn), 声 (tiếng): 喝一口, 去一回, 读两遍.
+167|Phó từ liên kết 一边: “vừa… vừa…”, hai động tác diễn ra song song: 他一边走一边听音乐。
+235|Câu phức chuyển ngoặt 虽然……，可是……: “tuy… nhưng…”: 虽然天冷，可是他穿得很少。
+247|Danh lượng từ mượn: 脸, 手, 盒, 屋子, 桌子 dùng bộ phận cơ thể hoặc đồ chứa làm đơn vị: 一脸汗, 一桌菜.
+266|Thán từ 啊 (a, ồ) và 嗯 (ừ, ờ), biểu thị cảm xúc hoặc lời đáp: 啊，是你！嗯，我知道了。
+322|Câu phức chuyển ngoặt …，不过……: “…, có điều…”, chuyển ý nhẹ: 他很聪明，不过有点儿懒。
+342|Động lượng từ 眼: “một cái nhìn”: 看了一眼.
+357|Liên từ nối vế câu: 从而 (do đó), 可见 (có thể thấy), 假如 (nếu), 总之 (tóm lại).
+412|Danh lượng từ: 串 (chuỗi), 滴 (giọt), 枝 (cành, cây), 扇 (cánh cửa), 卷 (cuộn, quyển): 一串钥匙, 一滴水.
+413|Động lượng từ 番: chỉ lượt, đợt hành động công phu: 思考一番, 解释了一番.
+420|Phó từ ngữ khí: 恰好 (vừa đúng lúc), 倒是 (ngược lại), 干脆 (dứt khoát), 明明 (rõ ràng là), 总算 (cuối cùng cũng).
+425|Liên từ 不料: “không ngờ”, dẫn ra kết quả trái dự đoán: 本想早到，不料迟到了。
+462|Đại từ nhân xưng 我 ở cấp cao: dùng trong các cách nói đặc biệt như 要(让)我说, 我说你….
+468|Lượng từ phức hợp 人次: đơn vị tính lượt người: 参观人次.
+477|Giới từ 打 (từ, kể từ) khẩu ngữ: 打小 (từ nhỏ), 打这儿走.
+572|Câu phức tăng tiến 别说……，都/也……: “đừng nói… (ngay cả… cũng…)”: 别说一天，一小时也坚持不了。
+53|Câu tồn hiện kiểu 1: 所处 + 是 + danh từ — nơi chốn + 是 + vật, nêu cái gì ở đó: 前面是一个公园。
+64|Thể tiến hành: …… 在/正在 + động từ …… + 呢, thêm 呢 cuối câu để nhấn mạnh đang diễn ra: 他在看书呢。
+79|Số từ: 万 (vạn, mười nghìn), 好多 (rất nhiều), 多 (nhiều): 三万, 好多人.
+83|Phó từ chỉ mức độ: 多 (biết bao), 好 (thật là), 最 (nhất): 今天多冷啊！好漂亮！最大的城市.
+112|Cấu trúc 要/快要/就要……了: “sắp… rồi”: 他要走了。快要放假了。就要考试了。
+119|Bổ ngữ xu hướng đơn: động từ + 上/下/进/出/过/回 (+ 来/去): 走进教室, 拿出书, 跑回家.
+121|Bổ ngữ trạng thái: động từ + 得 + cụm tính từ, miêu tả mức độ hoặc kết quả của hành động: 她唱得很好听。
+126|Câu cầu khiến dùng 别: “đừng…”: 别忘了带伞！
+131|Câu so sánh 比: A 比 B + tính từ + bổ ngữ số lượng/mức độ: 他比我高一点儿。他比我高多了。
+133|Câu so sánh 比 với động từ: A + động từ + 得 + 比 + B + tính từ / A 比 B + động từ + 得 + tính từ: 他跑得比我快。
+159|Danh lượng từ chuyên dụng: 把 (cái có cán), 双 (đôi), 张 (tờ, tấm), 种 (loại), 层 (tầng, lớp), 封 (lá thư), 页 (trang), 辆 (chiếc xe), 节 (tiết), 所 (ngôi), 班 (lớp, chuyến), 段 (đoạn), 头 (con vật lớn), 句 (câu); đơn vị đo: 公斤, 斤, 角, 毛, 刻, 米.
+163|Phó từ chỉ mức độ: 比较 (khá), 还 (còn… hơn), 更 (hơn nữa), 特别 (đặc biệt), 挺 (khá, rất), 有些 (hơi), 越 (càng), 极 (cực).
+169|Phó từ ngữ khí: 当然 (đương nhiên), 其实 (thật ra), 终于 (cuối cùng), 才 (mới, tận), 就 (liền, ngay): 他终于来了。
+191|Cấu trúc 除了……（以外），……还/也/都……: “ngoài… ra, còn/đều…”: 除了英语，他还会说法语。
+197|Cấu trúc （在）……以前/以后/前/后: chỉ thời điểm trước/sau một mốc: 吃饭以前要洗手。
+200|Cấu trúc 在……上/下/中: chỉ phạm vi, điều kiện, hoàn cảnh: 在学习上, 在朋友的帮助下, 在比赛中.
+205|Nghĩa mở rộng của bổ ngữ xu hướng: động từ + 出/起/下 biểu thị kết quả: 想出办法, 记下电话号码, 买得起.
+209|Bổ ngữ mức độ: tính từ + 得很: “rất…”: 今天热得很。
+210|Bổ ngữ mức độ: tính từ/động từ + 极了/坏了: “vô cùng, cực kỳ”: 好吃极了, 累坏了.
+251|Phó từ thời gian: 按时 (đúng giờ), 从来 (từ trước đến nay), 赶紧/赶快 (nhanh lên), 已 (đã), 忽然 (đột nhiên), 将/将要 (sắp), 从 (từ trước), 本来 (vốn dĩ).
+256|Phó từ ngữ khí: 才, 就, 并 (hề), 还, 竟然 (không ngờ), 究竟 (rốt cuộc), 正好 (vừa vặn), 到底, 难道 (chẳng lẽ), 千万 (nhất thiết), 确实 (quả thật), 只好 (đành), 差（一）点儿 (suýt).
+286|Cấu trúc X也得X，不X也得X: “dù muốn hay không cũng phải X”: 去也得去，不去也得去。
+290|Cấu trúc 让/叫你X你就X: “bảo bạn X thì bạn cứ X”: 让你吃你就吃。
+292|Cấu trúc X就X（点儿）吧: “X thì X (một chút) đi”, ý chấp nhận, không bận tâm: 累就累点儿吧。
+294|Bổ ngữ mức độ: tính từ/động từ tâm lý + 死了/厉害: “chết đi được, kinh khủng”: 热死了, 疼得厉害.
+297|Câu hỏi tu từ dùng đại từ nghi vấn: 谁知道？ = không ai biết: 这么简单，谁不会？
+304|Câu kiêm ngữ biểu thị xưng hô hoặc xác nhận: chủ ngữ + 收/选 + tân ngữ 1 + 做/当/为 + tân ngữ 2: 大家选他当班长。
+343|Phó từ chỉ mức độ: 过于 (quá), 相当 (khá), 较 (tương đối), 可 (thật là), 格外 (đặc biệt), 极其 (vô cùng).
+344|Phó từ thời gian: 时刻 (luôn luôn), 曾经 (từng), 立刻 (lập tức), 连忙 (vội vàng), 始终 (từ đầu đến cuối), 早已 (đã từ lâu), 即将 (sắp), 急忙 (vội), 渐渐 (dần dần), 尽快 (càng sớm càng tốt), 早晚 (sớm muộn).
+349|Phó từ ngữ khí: 毕竟 (suy cho cùng), 居然 (không ngờ), 反正 (dù sao), 根本 (hoàn toàn), 果然 (quả nhiên), 简直 (thật là), 绝对 (tuyệt đối), 的确 (quả thật), 反而 (ngược lại), 白 (uổng công), 刚好 (vừa vặn), 可 (nhấn mạnh).
+367|Cụm cố định （自）……以来: “từ… đến nay”: 自去年以来，天气一直很干。
+379|Cấu trúc động từ + 什么（就）是什么: “muốn gì thì có đó, cứ thế mà…”: 给什么吃什么。
+383|Nghĩa mở rộng của bổ ngữ xu hướng chỉ trạng thái: 下来 (dần dần ổn định), 下去 (tiếp tục), 起来 (bắt đầu), 过来/过去 (trở lại/qua đi): 安静下来, 坚持下去.
+438|Cấu trúc X到Y头上来了: “X đến cả đầu Y rồi”, ý bực bội vì bị lấn tới: 欺负到我头上来了。
+442|Cấu trúc 看/瞧+把+tân ngữ (chủ thể)+X得: cảm thán “nhìn xem… đến mức…”: 看把他乐得！
+444|Cấu trúc X了就X了，（没）有……: “X rồi thì cứ X, có/không có… cũng được”, thái độ buông xuôi: 丢了就丢了，没什么大不了。
+448|Bổ ngữ mức độ: động từ/tính từ + 透 + 了: “thấu, cực độ”: 恨透了, 看透了.
+460|Hậu tố loại: —观 (quan điểm), —鬼 (kẻ, quỷ), —界 (giới), —然 (…nhiên), —坛 (đàn), —为 (hành vi), —制 (chế độ).
+480|Liên từ nối vế: 鉴于 (xét thấy), 况且 (hơn nữa), 免得 (kẻo), 若 (nếu), 倘若 (nếu như), 以防 (đề phòng).
+501|Lời dẫn 反过来（说）: “ngược lại mà nói”, chuyển sang mặt đối lập.
+507|Lời dẫn 简（而）言之: “nói gọn lại”, tổng kết ngắn gọn.
+512|Cách nói 说到哪儿去了: “nói đi đâu thế”, phản ứng khiêm tốn hoặc phủ nhận lời khen/trách.
+524|Cấu trúc X得要命/要死: “X đến chết đi được”: 累得要命, 饿得要死.
+526|Cấu trúc X就X个Y: khẩu ngữ, “muốn X thì X cho đã”: 要吃就吃个够。
+527|Cấu trúc X了Y，Y了X: lặp lại hai chiều, biểu thị mệt mỏi/bực bội do tiếp diễn: 说了又说，劝了又劝 / 吵了好几回，好了又吵。
+528|Cấu trúc X也好，Y也罢: “dù là X hay Y”: 成功也好，失败也罢，都要尽力。
+529|Cấu trúc 别提（有）多+tính từ+了: “khỏi nói là… đến mức nào”: 别提有多高兴了。
+532|Cấu trúc 动不动就……: “hơi tí là…”: 他动不动就生气。
+533|Cấu trúc động từ + 得个……: “… cho được cái…”, nhấn mạnh kết quả: 玩得个痛快。
+535|Cấu trúc 该X（就）X，该Y（就）Y: “cái gì cần X thì X, cần Y thì Y”: 该吃就吃，该睡就睡。
+537|Cấu trúc 仅次于X: “chỉ đứng sau X”: 面积仅次于俄罗斯。
+538|Cấu trúc 看在X的面子上: “nể mặt X”: 看在你的面子上，我就原谅他。
+546|Cấu trúc 无非/不过/只是……罢了/而已: “chẳng qua chỉ là…”: 他无非是想帮你罢了。
+547|Cấu trúc 想X之所想，急X之所急: “nghĩ điều X nghĩ, lo điều X lo”: 想群众之所想，急群众之所急。
+553|Cấu trúc （在）……之余: “ngoài… ra, trong lúc rảnh…”: 工作之余，他喜欢画画。
+554|Cấu trúc 值此……之际，……: “nhân dịp…”, văn viết trang trọng: 值此新年之际，祝大家快乐。
+555|Câu so sánh văn viết: A + tính từ + 于/过 + B: “A … hơn B”: 青出于蓝而胜于蓝。
+562|Câu phức chuyển ngoặt X（倒）是X（了），……: “X thì có X, nhưng…”: 好是好，就是太贵了。
+566|Câu phức điều kiện 凡……（者），均（可）……: “hễ… thì đều…”, văn viết: 凡年满十八岁者，均可参加。
+568|Câu phức giả thiết 幸亏/幸好……，不然/否则……: “may mà…, nếu không thì…”: 幸亏你提醒我，不然我就忘了。
+571|Câu phức nhân quả ……，以至（于）……: “…, đến nỗi…”: 他太累了，以至于一躺下就睡着了。
+574|Câu phức tăng tiến 连……都……，更不用说……了: “đến… còn…, huống chi…”: 连老师都不会，更不用说学生了。
+575|Câu phức tăng tiến ……尚且……，（更）何况……: “… còn…, huống hồ…”: 大人尚且做不到，何况孩子。
+576|Câu phức tăng tiến ……，更不用说……了: “…, chưa nói đến… nữa”: 他会说英语，更不用说汉语了。
+577|Câu phức mục đích 为（了）……起见，……: “vì… nên…”: 为了安全起见，请系好安全带。
+584|Câu phức nhiều tầng kiểu nhân quả: tầng lớn là nhân–quả, bên trong có thêm các quan hệ khác.
+11|Danh lượng từ chuyên dụng: 本 (quyển), 个 (cái, người), 家 (nhà, cửa hàng), 口 (người trong nhà, miệng), 块 (miếng, tệ), 件 (món, việc), 只 (con vật nhỏ), 元 (tệ): 一本书, 三个人, 两件衣服.
+21|Giới từ chỉ đối tượng: 和 (cùng với) và 对 (đối với, với): 我和他一起去。他对我很好。
+88|Phó từ liên kết: 再 (rồi, lại) chỉ hành động tiếp theo, 就 (liền, thì) nối hai sự việc kế tiếp: 吃完饭再走。他一来我就走。
+98|Liên từ nối vế câu: 但, 但是 (nhưng), 那 (vậy thì), 虽然 (tuy), 还是 (hay là), 因为 (vì), 所以 (cho nên): 虽然很贵，但是很好。
+99|Trợ từ kết cấu 得 (nối động từ với bổ ngữ) và 地 (nối trạng ngữ với động từ): 跑得快, 高兴地说.
+116|Định ngữ: cụm động từ hoặc cụm chủ–vị làm định ngữ, thường dùng 的: 我昨天买的书, 他写的信.
+144|Số thứ tự kiểu 2: số từ + lượng từ (một cái thứ mấy), như 三号, 四楼: 我住五楼。
+151|Động từ năng nguyện: 需要 (cần), 该 / 应该 (nên), 愿意 (sẵn lòng), 得 (phải): 你应该早点儿睡。我得走了。
+164|Phó từ phạm vi: 就 (chỉ), 一块儿 (cùng nhau), 一共 (tổng cộng), 只 (chỉ), 到处 (khắp nơi), 只是 (chỉ là): 一共多少钱？
+166|Phó từ tần suất: 总 / 总是 (luôn luôn), 又 (lại), 常常 (thường): 他总是迟到。他又来了。
+168|Phó từ tình thái: 大概 (có lẽ), 必须 (nhất định phải), 差不多 (gần như), 一定 (nhất định), 好像 (hình như), 几乎 (hầu như): 他好像生病了。
+171|Giới từ chỉ đối tượng: 为 (cho), 向 (hướng về, với), 关于 (về): 向老师问好。关于这件事…
+173|Giới từ chỉ mục đích, nguyên nhân: 为了 (để, vì) và 为 (vì): 为了健康，他每天跑步。
+246|Danh lượng từ chuyên dụng: 打 (tá), 袋 (túi, bịch), 棵 (cây), 台 (chiếc máy), 幅 (bức tranh, tấm vải): 一棵树, 一台电脑.
+249|Phó từ chỉ mức độ: 十分 (rất), 更加 (càng thêm), 稍 / 稍微 (hơi, một chút), 尤其 (đặc biệt là), 多么 (biết bao): 他十分努力。
+252|Phó từ tần suất: 重新 (làm lại), 往往 (thường), 偶尔 (thỉnh thoảng), 再次 (một lần nữa), 老 (luôn, mãi): 他往往最后一个到。
+255|Phó từ tình thái: 也许 (có lẽ), 恐怕 (e rằng): 明天也许会下雨。
+257|Giới từ chỉ thời gian, nơi chốn: 自 (từ), 当 (khi), 由 (từ), 随着 (cùng với), 等 (đến khi): 自古以来, 当我到的时候.
+258|Giới từ dẫn tác nhân/đối tượng chịu tác động: 将 (đem, văn viết), 由 (do), 叫 / 让 (bị): 请将书放在桌上。这件事由他负责。
+260|Giới từ chỉ đối tượng: 对于 (đối với), 与 (cùng với, văn viết): 对于这个问题，大家有不同看法。
+265|Trợ từ khác: 等 (vân vân, v.v.), 者 (người), 之 (của, trợ từ văn ngôn), 就是 (chính là): 北京、上海等大城市.
+285|Cấu trúc X是X，Y是Y: “X là X, Y là Y”, tách bạch hai việc: 公是公，私是私。
+318|Câu phức tăng tiến 连……也/都……，……更……: “đến… cũng…, huống chi…”: 连大人也做不到，孩子更不行。
+330|Câu phức nhân quả （由于）……，因此……: “do… nên…”: 由于下雨，因此比赛推迟了。
+333|Câu phức nhượng bộ 就是……，也……: “dù cho… cũng…”: 就是下雨，我们也要去。
+347|Phó từ liên kết: 便 (liền, văn viết), 一旦 (một khi): 一旦决定，就不要改变。
+348|Phó từ tình thái: 似乎 / 仿佛 (dường như): 他似乎不太高兴。
+352|Giới từ chỉ đối tượng: 替 (thay cho), 同 (cùng với), 较 (so với, văn viết): 我替你拿吧。
+356|Liên từ nối từ hoặc cụm từ: 以及 (cũng như, và), 同 (với, và): 苹果、香蕉以及橘子.
+369|Cấu trúc X也不是，Y也不是: “làm X cũng không phải, làm Y cũng không phải”, thế khó xử: 去也不是，不去也不是。
+441|Cấu trúc 早（也）不X，晚（也）不X: “sớm không X, muộn không X”, trách thời điểm trùng hợp không may: 早不来晚不来，偏偏这时候来。
+445|Cấu trúc 这/那也不X，那/这也不Y: “cái này cũng không X, cái kia cũng không Y”, chê trách khó chiều: 这也不好，那也不对。
+457|Câu phức nhượng bộ 就算……，也……: “cho dù… cũng…”: 就算失败了，也不要放弃。
+461|Động từ văn viết: 巴不得 (mong sao), 并非 (không phải là), 除外 (ngoại trừ), 犯不着 (không đáng), 恨不得 (muốn ngay), 可否 (có thể hay không), 可谓 (có thể nói là), 免不了 (khó tránh), 所谓 (cái gọi là), 有所 (có phần), 予以 (cho, đưa ra).
+464|Đại từ nghi vấn: 何 (gì, nào — văn ngôn), 怎么着 (thế nào, làm sao).
+469|Phó từ chỉ mức độ cấp cao: 大为 (rất), 分外 (đặc biệt), 何等 (biết bao), 极度, 极力 (hết sức), 略 / 略微 (hơi), 颇 (khá), 稍稍, 万分 (vạn phần), 微, 尤为 (càng là), 愈加, 越发 (càng thêm).
+470|Phó từ chỉ phạm vi cấp cao: 大体 (đại thể), 概 (đều), 皆 (đều), 尽 (hết), 均 (đều), 通通 / 统统 (tất cả), 唯 / 唯独 / 唯有 (chỉ có), 无非 (chẳng qua), 一概 (nhất loạt).
+471|Phó từ thời gian cấp cao: 姑且 (tạm), 即 (liền), 即时, 届时 (đến lúc đó), 尽早, 就此 (từ đó), 历来 (xưa nay), 尚 (còn), 随即 (liền sau đó), 向来 (từ trước đến nay), 一经 (một khi), 暂且 (tạm thời), 早日 (sớm).
+472|Phó từ tần suất cấp cao: 连连 (liên tục), 屡次 / 屡屡 (nhiều lần), 频 (thường xuyên), 时而 (lúc thì), 时时 (luôn luôn), 相继 (nối tiếp), 一个劲（儿）(cứ một mạch), 一连 (liền), 再度 (lần nữa).
+473|Phó từ cách thức cấp cao: 按理 / 按说 (theo lẽ), 百般 (trăm cách), 不由得 (không kìm được), 趁机 / 趁早 (nhân cơ hội / sớm), 大肆 (tha hồ), 断然 (dứt khoát), 公然 (công khai), 火速 (hỏa tốc), 截然 (hoàn toàn khác), 竭力 (hết sức), 尽情 (thỏa thích), 就近 (gần), 刻意 (cố ý), 拼命 (liều mạng), 强行 (cưỡng chế), 任意 (tùy ý), 日趋 (ngày càng), 如期 (đúng kỳ hạn), 擅自 / 私自 (tự ý), 特此 (nay xin), 瞎 (bừa), 一并 (gộp), 一举 (một lần), 一手 (một tay).
+474|Phó từ phủ định cấp cao: 不见得 (chưa chắc), 绝不 (tuyệt đối không), 无从 (không có cách nào), 无须 (không cần), 无可 (không thể), 勿 (đừng).
+475|Phó từ ngữ khí cấp cao: 必定, 必将 (nhất định sẽ), 不妨 (cứ việc), 不免 (khó tránh), 反倒 (ngược lại), 非得 (nhất định phải), 分明 (rõ ràng), 怪不得, 果真 (quả thật), 好在 (may mà), 何必 (cần gì), 竟 (lại), 愣 (cứ khăng khăng), 莫非 (chẳng lẽ), 难怪, 宁可 / 宁愿 (thà), 碰巧 / 恰巧 (vừa khéo), 偏偏 (cứ nhất định), 势必 (tất sẽ), 索性 (dứt khoát), 万万 (tuyệt đối), 未免 (hơi quá), 务必 (nhất thiết) …
+478|Giới từ chỉ đối tượng: 当着 (trước mặt), 就 (về, đối với): 当着大家的面说清楚。就这个问题进行讨论。
+479|Giới từ chỉ căn cứ: 本着 (dựa theo), 基于 (dựa trên), 鉴于 (xét thấy), 经 (qua), 依 (theo): 基于这个原因, 经过讨论.
+481|Liên từ cấp cao: 加之 (thêm vào đó), 乃至 (thậm chí), 且 (hơn nữa): 他聪明且努力。
+482|Trợ từ ngữ khí văn viết: 罢了 (thôi, mà thôi), 也罢 (cũng được), 矣 (rồi — văn ngôn).
+558|Câu phức giải thích 所谓……，就是……: “cái gọi là… chính là…”: 所谓朋友，就是互相帮助的人。
+561|Câu phức lựa chọn 与其……，宁愿/宁可……: “thà… còn hơn…”: 与其等待，宁可主动去做。
+564|Câu phức chuyển ngoặt 虽说……，但/可……: “tuy nói là… nhưng…”: 虽说天冷，但他还是出去跑步了。
+565|Câu phức điều kiện 无论……与否，都……: “dù có… hay không, đều…”: 无论成功与否，都要尽力。
+569|Câu phức giả thiết nhượng bộ 纵然/纵使……，也……: “dù cho… cũng…”, văn viết: 纵使困难再多，我们也不放弃。
+573|Câu phức tăng tiến ……不说，还……: “… chưa kể, lại còn…”: 他迟到不说，还一脸不高兴。

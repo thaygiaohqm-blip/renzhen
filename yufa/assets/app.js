@@ -5,8 +5,8 @@
   const esc = t => String(t == null ? "" : t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const main = $("#main");
   const PATS = YF.pats, G = YF.meta.groups, CV = YF.meta.cv;
-  const LVN = { 1: "HSK 1", 2: "HSK 2", 3: "HSK 3", 4: "HSK 4", 5: "HSK 5", 6: "HSK 6", 7: "HSK 7–9" };
-  const LVD = { 1: "Câu cơ bản, từ loại thường dùng, hỏi đáp và thời gian", 2: "Bổ ngữ, so sánh, thể động tác và liên từ đầu tiên", 3: "Câu phức, bổ ngữ xu hướng, bị động và nhấn mạnh", 4: "Cấu trúc trung cấp, câu phức nhiều tầng", 5: "Ngữ pháp trang trọng và văn viết", 6: "Cấu trúc cố định, văn phong báo chí", 7: "Cao cấp: văn học, học thuật, cấu trúc hiếm" };
+  const LVN = { 1: "HSK 1", 2: "HSK 2", 3: "HSK 3", 4: "HSK 4", 5: "HSK 5", 6: "HSK 6", 7: "HSK 7–9", 8: "Mở rộng" };
+  const LVD = { 1: "Câu cơ bản, từ loại thường dùng, hỏi đáp và thời gian", 2: "Bổ ngữ, so sánh, thể động tác và liên từ đầu tiên", 3: "Câu phức, bổ ngữ xu hướng, bị động và nhấn mạnh", 4: "Cấu trúc trung cấp, câu phức nhiều tầng", 5: "Ngữ pháp trang trọng và văn viết", 6: "Cấu trúc cố định, văn phong báo chí", 7: "Cao cấp: văn học, học thuật, cấu trúc hiếm", 8: "Điểm ngữ pháp và khẩu ngữ của bản 2021 không còn trong đại cương 2026 nhưng vẫn hay gặp" };
   const byId = {}; PATS.forEach(p => { byId[p.id] = p; });
   const byLv = l => PATS.filter(p => p.lv === l);
   const gName = g => (G.find(x => x.id === g) || { vi: g }).vi;
@@ -48,12 +48,12 @@
 
   /* ---------- trang chủ: theo cấp độ ---------- */
   function home() {
-    const cards = [1, 2, 3, 4, 5, 6, 7].map(l => {
+    const cards = [1, 2, 3, 4, 5, 6, 7, 8].map(l => {
       const L = byLv(l), k = knownIn(L), withEx = L.filter(p => p.ex.length).length;
       return `<a class="card card--lv" data-lv="${l}" href="#/cap-do/${l}"><div class="card__top"><span class="big">${LVN[l]}</span><span class="pill">${L.length} điểm</span></div><p>${LVD[l]}</p>${bar(k, L.length)}<p>Đã thuộc ${k}/${L.length} · ${withEx} điểm có ví dụ</p></a>`;
     });
-    main.innerHTML = hero("Ngữ pháp HSK 3.0 theo cấp độ", "Mỗi điểm ngữ pháp lấy từ phụ lục A của chuẩn HSK 3.0 (GF 0025—2021): có mẫu, nhóm phân loại, ví dụ kèm pinyin, nghe đọc và bài luyện.", pill("Tổng số điểm", PATS.length) + pill("Đã thuộc", knownIn(PATS))) +
-      `<div class="wrap lvgrid"><div class="lvrow">${cards[0]}${cards[1]}</div><div class="lvrow">${cards[2]}${cards[3]}</div><div class="lvrow">${cards[4]}${cards[5]}</div><div class="lvrow lvrow--1">${cards[6]}</div></div>`;
+    main.innerHTML = hero("Ngữ pháp HSK 3.0 theo cấp độ", "Mỗi điểm ngữ pháp lấy từ phần 语法大纲 của Đại cương HSK 3.0 bản 2026 (kèm cấp “Mở rộng” giữ lại các điểm của bản 2021): có mẫu, nhóm phân loại, ví dụ kèm pinyin, nghe đọc và bài luyện.", pill("Tổng số điểm", PATS.length) + pill("Đã thuộc", knownIn(PATS))) +
+      `<div class="wrap lvgrid"><div class="lvrow">${cards[0]}${cards[1]}</div><div class="lvrow">${cards[2]}${cards[3]}</div><div class="lvrow">${cards[4]}${cards[5]}</div><div class="lvrow lvrow--1">${cards[6]}</div><div class="lvrow lvrow--1">${cards[7]}</div></div>`;
   }
 
   /* ---------- danh sách điểm ngữ pháp ---------- */
@@ -84,7 +84,7 @@
     const p = byId[id]; if (!p) return home();
     const i = PATS.indexOf(p), prev = PATS[i - 1], next = PATS[i + 1];
     const sent = p.ex.map(e => `<div class="yf-sent"><div><div class="jp ${SHOW_PY ? "" : "yf-hide"}" lang="zh">${rubyHL(e.zh, markers(p))}</div>${e.vi ? `<div class="yf-vi">${esc(e.vi)}</div>` : ""}</div>${SPK.replace("data-say", `data-say="${esc(plain(e.zh))}"`)}</div>`).join("");
-    main.innerHTML = hero(`<span lang="zh" style="font-size:${p.p.length > 30 ? 22 : p.p.length > 14 ? 30 : 48}px;display:block;line-height:1.9" class="${SHOW_PY ? "" : "yf-hide"}">${ruby(p.pr || p.p)}</span>`, `${esc(gName(p.g))} · ${esc(cName(p.c))}${p.d ? " · " + esc(p.d) : ""}`, pill("Cấp", LVN[p.lv]) + pill("Số", String(p.n).padStart(3, "0"))) +
+    main.innerHTML = hero(`<span lang="zh" style="font-size:${p.p.length > 30 ? 22 : p.p.length > 14 ? 30 : 48}px;display:block;line-height:1.9" class="${SHOW_PY ? "" : "yf-hide"}">${ruby(p.pr || p.p)}</span>`, `${esc(gName(p.g))} · ${esc(cName(p.c))}${p.d ? " · " + esc(p.d) : ""}`, pill("Cấp", LVN[p.lv]) + (p.old ? pill("Cấp cũ (2021)", p.old) : "") + pill("Số", String(p.n).padStart(3, "0"))) +
       `<div class="wrap"><a class="crumb" href="#/cap-do/${p.lv}">← ${LVN[p.lv]}</a>
       <div class="yf-tools"><button class="btn ${known(p.id) ? "btn--ghost" : "btn--primary"}" data-known>${known(p.id) ? "✓ Đã thuộc (bỏ đánh dấu)" : "Đánh dấu đã thuộc"}</button><button class="btn btn--ghost" data-py>${SHOW_PY ? "Ẩn pinyin" : "Hiện pinyin"}</button><button class="btn btn--ghost" data-say="${esc(plain(p.p).replace(/[^㐀-鿿]/g, ""))}">Nghe mẫu</button></div>
       <h2 class="yf-sec">Giải thích</h2>

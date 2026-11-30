@@ -162,7 +162,7 @@
   }
 
   /* ---------- từ vựng nối từ Super Cihui ---------- */
-  const GL = ["h1", "h2", "h3", "h4", "h5", "h6", "h7"], GN = { h1: "HSK 1", h2: "HSK 2", h3: "HSK 3", h4: "HSK 4", h5: "HSK 5", h6: "HSK 6", h7: "HSK 7–9" };
+  const GL = ["h1", "h2", "h3", "h4", "h5", "h6", "h7", "hx"], GN = { h1: "HSK 1", h2: "HSK 2", h3: "HSK 3", h4: "HSK 4", h5: "HSK 5", h6: "HSK 6", h7: "HSK 7–9", hx: "Mở rộng" };
   const WD = { rows: null, idx: null, p: null };
   function loadWords() {
     if (WD.p) return WD.p;
@@ -330,8 +330,8 @@
   function getScope(tab, id) {
     const S = { tab, id, key: tab + "/" + id, list: [], title: "", sub: "", back: TABS[tab].hash, groups: null };
     if (tab === "hsk") {
-      if (id === "all") { S.title = "Toàn bộ 3.000 chữ HSK 3.0"; S.list = A.all; S.groups = LEVELS.map(l => ({ title: LVN[l], list: A.lv[l] })); }
-      else { const l = +id.slice(1); if (!A.lv[l]) return null; S.title = LVN[l]; S.list = A.lv[l]; S.sub = "Các chữ Hán thuộc cấp " + LVN[l] + " trong Bảng chữ Hán HSK 3.0 (GF 0025—2021)."; }
+      if (id === "all") { S.title = "Toàn bộ 3.088 chữ HSK 3.0 (bản 2026)"; S.list = A.all; S.groups = LEVELS.map(l => ({ title: LVN[l], list: A.lv[l] })); }
+      else { const l = +id.slice(1); if (!A.lv[l]) return null; S.title = LVN[l]; S.list = A.lv[l]; S.sub = "Các chữ Hán thuộc cấp " + LVN[l] + " trong Bảng chữ Hán của Đại cương HSK 3.0 bản 2026."; }
     } else if (tab === "gia-dinh") {
       if (id.startsWith("f~")) { const f = A.famBy[id.slice(2)]; if (!f) return null; S.fam = f; S.title = "Gia đình “" + f.h + "”"; S.sub = "Các chữ có chung thành phần " + f.h + (f.hv ? " (" + f.hv + ")" : "") + ": hình giống nhau, rất dễ nhầm."; S.list = f.recs; }
       else { const lv = id.startsWith("all~") ? +id.slice(5) : 0; S.title = lv ? "Mọi gia đình chữ · " + LVN[lv] : "Mọi gia đình chữ"; S.sub = "Luyện toàn bộ các chữ nằm trong nhóm gia đình."; const fs = A.fams.filter(f => !lv || f.recs.some(r => r.l === lv)); S.list = uniq(fs.flatMap(f => f.recs)).filter(r => !lv || r.l === lv); S.groups = LEVELS.map(l => ({ title: LVN[l], list: S.list.filter(r => r.l === l) })); }
@@ -360,14 +360,14 @@
   function setNav(tab) { $$("[data-nav]").forEach(a => { if (a.dataset.nav === tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); }); }
 
   /* ---------- trang đầu mỗi tab ---------- */
-  const LVDESC = { 1: "300 chữ cơ bản đầu tiên", 2: "Mở rộng đời sống hằng ngày", 3: "Hoàn thiện sơ cấp", 4: "Bước vào trung cấp", 5: "Trung cấp vững", 6: "Hoàn thiện trung cấp", 7: "Cao cấp: 1.200 chữ khó" };
+  const LVDESC = { 1: "246 chữ cơ bản đầu tiên", 2: "Mở rộng đời sống hằng ngày", 3: "Hoàn thiện sơ cấp", 4: "Bước vào trung cấp", 5: "Trung cấp vững", 6: "Hoàn thiện trung cấp", 7: "Cao cấp: 1.148 chữ khó" };
   function vJlpt() {
     const one = l => {
       const ls = A.lv[l], kn = knownCount(ls), b = bestOf("hsk/" + hid(l));
       return '<a class="card card--lv" data-lv="' + l + '" href="#/hsk/' + hid(l) + '"><div class="card__top"><span class="big">' + LVN[l] + '</span><span class="pill">' + ls.length + ' chữ</span></div><p>' + LVDESC[l] + '</p><div class="card__glyphs" lang="zh">' + ls.slice(0, 8).map(r => r.k).join("") + "</div>" + bar(kn, ls.length) + "<p>Đã thuộc " + kn + "/" + ls.length + (b != null ? " · Test tốt nhất " + b + "/20" : "") + "</p></a>";
     };
     const all = '<a class="card card--lv card--all" href="#/hsk/all"><div class="card__top"><span class="big" lang="zh">全</span><span class="pill">' + A.all.length + ' chữ</span></div><h3>Toàn bộ 7 cấp</h3><p>Luyện và thi thử cả HSK 1 đến HSK 7–9 trong một bộ lớn.</p><div class="card__glyphs" lang="zh">' + A.all.slice(0, 14).map(r => r.k).join("") + "</div>" + bar(knownCount(A.all), A.all.length) + "<p>Đã thuộc " + knownCount(A.all) + "/" + A.all.length + "</p></a>";
-    main.innerHTML = hero("Chữ Hán theo cấp HSK 3.0", "Chọn một cấp để xem danh sách chữ, luyện bằng flashcard, trắc nghiệm, ghép cặp và làm bài test 20 câu. Chuẩn mới có 3.000 chữ: 300 chữ cho mỗi cấp 1–6 và 1.200 chữ cho cấp 7–9.", pill("Tổng số chữ", A.all.length) + pill("Đã thuộc", knownCount(A.all))) +
+    main.innerHTML = hero("Chữ Hán theo cấp HSK 3.0", "Chọn một cấp để xem danh sách chữ, luyện bằng flashcard, trắc nghiệm, ghép cặp và làm bài test 20 câu. Đại cương 2026 có 3.088 chữ cần nhận biết (246, 125, 284, 441, 431, 413 chữ cho cấp 1–6 và 1.148 chữ cho cấp 7–9), trong đó 1.200 chữ cần viết được.", pill("Tổng số chữ", A.all.length) + pill("Đã thuộc", knownCount(A.all))) +
       '<div class="wrap lvgrid"><div class="lvrow">' + one(1) + one(2) + '</div><div class="lvrow">' + one(3) + one(4) + '</div><div class="lvrow">' + one(5) + one(6) + '</div><div class="lvrow lvrow--1">' + one(7) + '</div><div class="lvrow lvrow--1">' + all + '</div></div>';
   }
   /* ---------- test đầu vào ---------- */

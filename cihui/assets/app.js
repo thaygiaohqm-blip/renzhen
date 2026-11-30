@@ -221,7 +221,7 @@
     window.scrollTo(0, 0);
     try {
       if (!parts.length || parts[0] === "top") { setNav("hsk"); return await home(); }
-      if (/^h[1-7]$/.test(parts[0])) { setNav("hsk"); return parts[1] ? await topicStudy(parts[0], parts[1]) : await level(parts[0]); }
+      if (/^(h[1-7]|hx)$/.test(parts[0])) { setNav("hsk"); return parts[1] ? await topicStudy(parts[0], parts[1]) : await level(parts[0]); }
       if (parts[0] === "tu-loai") { setNav("pos"); return parts[1] ? (parts[2] === "hoc" ? await posStudy(parts[1], q) : await posDetail(parts[1], q)) : await posList(); }
       if (parts[0] === "on-tap") { setNav("rev"); return parts[1] === "hoc" ? await reviewStudy() : await review(); }
       if (parts[0] === "test") { setNav("test"); return await placement(); }
@@ -239,7 +239,7 @@
   /* ------------------------------------------------------------ trang chủ */
   async function home() {
     await loadAll();
-    const steps = C.levels.map((l, i) => {
+    const steps = C.levels.filter(l => !l.extra).map((l, i) => {
       const items = LV[l.id] ? LV[l.id].topics.flatMap(t => t.items) : [];
       const st = l.ready ? (items.length ? `Đã học ${fmt(learnedIn(items))}/${fmt(items.length)}` : "Sẵn sàng") : "Đang biên soạn";
       return `<a class="step" data-lv="${l.id}" href="#/${l.id}">
@@ -252,7 +252,7 @@
     <section class="hero"><div class="wrap hero__in">
       <div class="hero__copy">
         <h1><span class="jp" lang="zh">${jp("词[cí]汇[huì]，一[yī]点[diǎn]一[yī]点[diǎn]积[jī]累[lěi]。", { hl: false })}</span>Nhớ từ tiếng Trung theo chuẩn HSK 3.0 mới.</h1>
-        <p>${fmt(C.total)} mục từ chia theo bảy cấp của chuẩn HSK 3.0 (GF 0025—2021), mỗi cấp tách thành từng gói nhỏ. Mỗi từ có pinyin trên từng chữ, âm Hán Việt và nghĩa; bật tắt Hán tự hoặc pinyin tùy trình độ.</p>
+        <p>${fmt(C.total)} mục từ chia theo bảy cấp của Đại cương HSK 3.0 bản 2026 (có hiệu lực từ tháng 7/2026), mỗi cấp tách thành từng gói nhỏ; thêm tab “Mở rộng” với ${fmt(C.extra)} từ cũ vẫn hay dùng ngoài đại cương. Mỗi từ có pinyin trên từng chữ, âm Hán Việt và nghĩa; bật tắt Hán tự hoặc pinyin tùy trình độ.</p>
         <div class="hero__actions"><a class="btn btn--primary" href="#/test">Test trình độ đầu vào</a><a class="btn btn--ghost" href="#/h1">Bắt đầu với HSK 1</a><button class="btn btn--coral btn--levels" type="button" data-to-levels>Chọn gói theo cấp độ <span aria-hidden="true">↓</span></button></div>
         ${placeChip()}
         <div class="quick" role="group" aria-label="Chọn cách học">
@@ -599,7 +599,7 @@
         <dt>Từ</dt><dd class="jp" lang="zh">${jp(e.w, { hl: false })}${S.romaji ? ` <span class="romaji">${esc(e.r)}</span>` : ""}</dd>
         <dt>Nghĩa</dt><dd>${esc(e.vi)}</dd>
         ${e.en && !e.enOnly ? `<dt>English</dt><dd class="en-gloss">${esc(e.en)}</dd>` : ""}
-        ${e.hv ? `<dt>Hán Việt</dt><dd class="hv">${esc(e.hv)}</dd>` : ""}
+        ${e.hv ? `<dt>Hán Việt</dt><dd class="hv">${esc(e.hv)}</dd>` : ""}${e.old ? `<dt>Cấp cũ (2021)</dt><dd>${esc(e.old)}</dd>` : ""}
         <dt>Từ loại</dt><dd>${esc(posName(e.p))}</dd>
       </dl>
       ${e.e ? `<div class="ex"><div class="ex__ja" lang="zh">${jp(e.e, { hl: false })}</div><div class="ex__vi">${esc(e.ev)}</div></div>` : ""}
@@ -1000,7 +1000,7 @@
   /* ------------------------------------------------------------ từ loại */
   const posGroup = id => C.pos.find(p => p.id === id);
   const inGroup = (g, e) => e.p.split(",").some(p => (g.codes || [g.id]).includes(p));
-  const LVCOL = { h1: "var(--mint)", h2: "var(--step-4)", h3: "var(--step-3)", h4: "var(--green)", h5: "var(--green-deep)", h6: "var(--coral)", h7: "var(--ink)" };
+  const LVCOL = { h1: "var(--mint)", h2: "var(--step-4)", h3: "var(--step-3)", h4: "var(--green)", h5: "var(--green-deep)", h6: "var(--coral)", h7: "var(--ink)", hx: "var(--muted)" };
   async function posList() {
     await loadAll();
     const all = allItems();

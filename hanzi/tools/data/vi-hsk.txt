@@ -1271,3 +1271,146 @@
 兹|TƯ|Nay; này; (兹)
 粽|TỔNG|Bánh chưng, bánh ú (粽子)
 揍|—|Đánh; nện
+# --- bổ sung theo HSK 3.0 bản 2026 (143 chữ mới) ---
+嗯|—|Ừ; ờ (thán từ đồng ý, đáp lời)
+蝶|ĐIỆP|Con bướm (蝴蝶)
+蝴|HỒ|Bướm (dùng trong 蝴蝶)
+晾|LƯỢNG|Phơi; hong khô
+蚂|MÃ|Kiến (dùng trong 蚂蚁)
+甥|SINH|Cháu (con của chị em gái); 外甥 cháu ngoại
+漱|THẤU|Súc miệng; rửa (漱口, 洗漱)
+蚁|NGHĨ|Con kiến
+侄|ĐIỆT|Cháu (con của anh em trai)
+椎|CHÙY|Đốt sống (颈椎); cái dùi
+棕|TÔNG|Cây cọ; màu nâu
+暧|ÁI|Mờ; không rõ ràng; mờ ám (暧昧)
+疤|BA|Vết sẹo
+绊|BÁN|Vấp; cản trở; làm vướng chân
+褒|BAO|Khen ngợi; tán dương
+雹|BẠC|Mưa đá (冰雹)
+焙|BỐI|Rang; sấy; nướng khô (烘焙)
+迸|BÍNH|Bắn tóe; vọt ra; nứt ra
+庇|TÝ|Che chở; bao che
+濒|TẦN|Gần; sát; kề (濒临)
+簸|BẢ|Sảy; xóc nảy (颠簸)
+璨|XÁN|Ngọc sáng; rực rỡ (璀璨)
+嘈|TÀO|Ồn ào; om sòm (嘈杂)
+澈|TRIỆT|Trong suốt (清澈)
+憧|XUNG|Khao khát; ngưỡng vọng (憧憬)
+锄|SỪ|Cái cuốc; cuốc cỏ; diệt trừ
+矗|SÚC|Đứng sừng sững (矗立)
+淳|THUẦN|Chất phác; thuần hậu (淳朴)
+疵|TÌ|Khuyết điểm; tì vết (瑕疵)
+雌|THƯ|Cái; giống cái
+璀|THÔI|Sáng chói (璀璨)
+悴|TỤY|Tiều tụy; hốc hác (憔悴)
+瘩|ĐÁP|Mụn cục; nốt sần (疙瘩)
+惮|ĐẢN|Sợ; kiêng dè (肆无忌惮)
+嘀|ĐÍCH|Thì thầm; tí tách (嘀咕)
+凋|ĐIÊU|Héo tàn; tàn lụi (凋谢)
+钝|ĐỘN|Cùn; chậm chạp; đần
+噩|ÁC|Dữ; xấu; điềm gở (噩梦)
+坊|PHƯỜNG|Phố phường; xưởng nhỏ (作坊); phố xá
+疙|NGẬT|Cục; mụn (疙瘩)
+骼|CÁCH|Xương (骨骼)
+哽|NGẠNH|Nghẹn lời; nghẹn ngào (哽咽)
+苟|CẨU|Cẩu thả; tạm bợ (一丝不苟)
+咕|CÔ|Lẩm bẩm; tiếng ục ục (嘀咕, 咕噜)
+诡|QUỶ|Quỷ quyệt; kỳ lạ (诡异)
+憨|—|Ngây ngô; thật thà (憨厚)
+瀚|HÃN|Mênh mông (浩瀚)
+夯|—|Đầm nện (đất); (khẩu ngữ) rất hot
+狐|HỒ|Con cáo; hồ ly
+荤|HUÂN|Món mặn; thịt cá (荤菜)
+汲|CẤP|Múc nước; tiếp thu (汲取)
+暨|KÝ|Và; cùng với (用于机构名称)
+侥|KIỂU|May mắn (侥幸)
+鲸|KÌNH|Cá voi
+憬|CẢNH|Tỉnh ngộ; hướng tới (憧憬)
+咀|TƯ|Nhai; ngậm nghĩ (咀嚼)
+抉|QUYẾT|Chọn; moi ra (抉择)
+坎|KHẢM|Hố; ngưỡng; quẻ Khảm; trắc trở (坎坷)
+坷|KHA|Gồ ghề; trắc trở (坎坷)
+眶|KHUÔNG|Hốc mắt (眼眶)
+睐|LẠI|Liếc nhìn; để mắt tới (青睐)
+酪|LẠC|Sữa đông; phô mai (奶酪)
+狸|LY|Cáo; cầy (狸猫)
+鲤|LÝ|Cá chép
+莉|LỴ|Hoa nhài (茉莉)
+莅|LỴ|Đến; có mặt (莅临)
+麟|LÂN|Kỳ lân (麒麟)
+吝|LẬN|Keo kiệt; tiếc (吝啬)
+聆|LINH|Lắng nghe (聆听)
+啰|LA|Lải nhải (啰嗦)
+寐|MỊ|Ngủ (梦寐以求)
+眯|MI|Nheo mắt; híp lại
+腼|MIỄN|Thẹn thùng (腼腆)
+藐|MIỂU|Coi thường (藐视)
+茉|MẠT|Hoa nhài (茉莉)
+拇|MẪU|Ngón cái (拇指)
+溺|NỊCH|Chết đuối; chìm đắm; nuông chiều (溺爱)
+撵|—|Đuổi đi; xua đi
+泞|NINH|Bùn lầy (泥泞)
+钮|NỮU|Nút; núm (按钮)
+湃|PHÁI|Sóng cuộn (澎湃)
+螃|BÀNG|Dùng trong 螃蟹 (con cua)
+澎|BÀNH|Sóng vỗ; bắn tóe (澎湃)
+屁|THÍ|Cái rắm; mông; (từ chửi nhẹ) "chẳng ra gì"
+粕|PHÁCH|Bã; cặn (糟粕)
+蹊|KHÊ|Lối mòn (蹊跷)
+崎|KỲ|Gập ghềnh (崎岖)
+跷|KHIÊU|Nhón chân; cà kheo (蹊跷)
+憔|TIỀU|Tiều tụy (憔悴)
+峭|TIỄU|Dốc đứng; hiểm trở (陡峭)
+惬|KHIẾP|Vừa lòng; thoải mái (惬意)
+锲|KHẾ|Khắc; chạm (锲而不舍)
+岖|KHU|Gập ghềnh (崎岖)
+诠|THUYÊN|Giải thích (诠释)
+瘸|—|Què; đi cà nhắc
+饪|NHÂM|Nấu nướng (烹饪)
+涩|SÁP|Chát; rít; khó đọc (晦涩)
+啬|SẮC|Keo kiệt (吝啬)
+裳|THƯỜNG|Xiêm; quần áo (衣裳)
+呻|THÂN|Rên rỉ (呻吟)
+屎|THỈ|Phân; cứt
+怂|TÚNG|Xúi giục (怂恿); nhát gan (khẩu ngữ)
+邃|TOẠI|Sâu thẳm (深邃)
+唆|SOA|Xúi giục (教唆)
+梭|SOA|Con thoi (dệt); đi lại như con thoi (穿梭)
+琐|TỎA|Vụn vặt (琐碎)
+蹋|ĐẠP|Giẫm; chà đạp (糟蹋)
+嚏|ĐẾ|Hắt hơi (喷嚏)
+腆|THIẾN|Ưỡn ra; (腼腆) bẽn lẽn
+眺|THIẾU|Nhìn ra xa (远眺)
+豚|ĐỒN|Lợn con; cá heo (海豚)
+臀|ĐỒN|Mông (臀部)
+椭|ĐỎA|Hình bầu dục (椭圆)
+帷|VI|Màn; rèm (帷幕)
+蔚|ÚY|Um tùm; rực rỡ (蔚蓝)
+幄|ỐC|Lều; màn trướng (运筹帷幄)
+诬|VU|Vu khống; vu oan
+兀|NGỘT|Cao chót vót; trơ trọi (突兀)
+奚|HÊ|Sao; gì (văn ngôn); 奚落 chế nhạo
+犀|TÊ|Tê giác; sắc bén (犀利)
+徙|TỈ|Dời đi; di cư (迁徙)
+瑕|HÀ|Vết ngọc; khuyết điểm (瑕疵)
+嚣|HIÊU|Ồn ào; ngông cuồng (嚣张)
+蟹|GIẢI|Con cua
+暄|HUYÊN|Ấm áp (寒暄)
+揠|YẾT|Nhổ lên; kéo lên (揠苗助长)
+檐|DIÊM|Mái hiên; vành mũ
+肴|HÀO|Món ăn có thịt cá (佳肴)
+恿|DŨNG|Xúi giục (怂恿)
+淤|Ứ|Bùn lắng; tắc nghẽn (淤泥)
+辕|VIÊN|Càng xe; (南辕北辙)
+耘|VÂN|Làm cỏ (耕耘)
+熨|ÚY|Là ủi (熨斗); ủi phẳng
+辗|TRIỂN|Lăn; trăn trở (辗转)
+湛|TRẠM|Sâu; trong; tinh thông (精湛)
+斟|CHÂM|Rót (trà, rượu); cân nhắc (斟酌)
+掷|TRỊCH|Ném; quăng (投掷)
+帚|TRỬU|Cái chổi (扫帚)
+蛀|CHÚ|Mọt; đục khoét (蛀牙)
+赘|CHUẾ|Thừa; dư (累赘)
+茁|TRUẤT|Nảy mầm; mọc khỏe (茁壮)
+籽|TỬ|Hạt (hạt giống)

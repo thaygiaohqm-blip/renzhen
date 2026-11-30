@@ -1,5 +1,5 @@
 :root{--teal:#0b3b3b;--teal2:#004646;--mint:#27c4b5;--red:#ed3838;--redk:#c62828;--cream:#f7f4ed;--ink:#12201f;--muted:#5d6b6a;--line:#e3dccb;--jp:"Noto Serif SC","Songti SC","Noto Serif CJK SC",serif;--ui:"Be Vietnam Pro",system-ui,sans-serif;--wrapw:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}
 body{margin:0;font:400 16px/1.6 var(--ui);color:var(--ink);background:var(--cream);-webkit-text-size-adjust:100%}
 a{color:inherit}img{max-width:100%}
 .wrap{max-width:var(--wrapw);margin:0 auto;padding:0 16px}
@@ -203,3 +203,11 @@ html[data-theme="yoru"] #cong-cu .card__ja { color: rgba(255,255,255,.16); }
 #cong-cu .card--gt{grid-column:10 / span 6}
 #cong-cu .card--gemu{grid-column:16 / span 6;justify-self:stretch}
 @media (max-width:1180px){#cong-cu .cards{grid-template-columns:repeat(2,1fr)}#cong-cu .card,#cong-cu .card--tc,#cong-cu .card--gt,#cong-cu .card--gemu{grid-column:auto}}
+
+.hero__search{display:flex;align-items:center;gap:8px;max-width:680px;margin:0 0 22px;padding:7px 7px 7px 18px;background:#fff;border:2.5px solid var(--teal,#0b3b3b);border-radius:999px;box-shadow:5px 5px 0 var(--teal,#0b3b3b)}
+.hero__search:focus-within{outline:3px solid var(--coral,#ed3838);outline-offset:2px}
+.hero__search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:600 16px/1.2 inherit;font-family:inherit;color:#0b3b3b;padding:10px 4px}
+.hero__search input::placeholder{color:#7a8a89;font-weight:500}
+.hero__search .btn{flex:none;border-radius:999px}
+@media (max-width:560px){.hero__search{padding-left:14px}.hero__search input{font-size:15px}.hero__search-ic{display:none}}
+.hero__search .btn{background:var(--coral,#ed3838);color:#fff;border:0;padding:12px 22px;font:800 15px/1 inherit;font-family:inherit;cursor:pointer}.hero__search .btn:hover{filter:brightness(1.08)}

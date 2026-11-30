@@ -186,7 +186,7 @@
       const nextRound = () => {
         ended = true; sel = -1; drawTiles(); $("#gf").hidden = true; const last = round + 1 >= ROUNDS;
         $("#nxw").innerHTML = '<div class="gsent" lang="zh">' + esc(S.t) + '</div><p class="gnote" style="text-align:center">Hãy xem lại các ô, câu hỏi và đáp án bên dưới. Sẵn sàng thì bấm tiếp tục.</p><div class="act" style="justify-content:center"><button class="btn btn--primary btn--lg" type="button" id="nx">' + (last ? "Xem kết quả →" : "Câu tiếp theo →") + "</button></div>";
-        const b = $("#nx"); b.onclick = () => { round++; startRound(); }; KEYS = e => { if (e.key === "Enter") b.click(); }; $("#nxw").scrollIntoView({ block: "nearest", behavior: "smooth" });
+        const b = $("#nx"); b.onclick = () => { round++; startRound(); }; KEYS = e => { if (e.key === "Enter") b.click(); };
       };
       const guess = v => {
         if (ended || !norm(v)) return;
@@ -266,7 +266,7 @@
         const l = $(".dg__l"); l.classList.remove("got"); void l.offsetWidth; l.classList.add("got");
         const act = $(".act", res); if (act) act.insertAdjacentHTML("beforebegin", '<div class="hintget' + (up ? " up" : "") + '">' + html + "</div>");
         btn.disabled = true; btn.textContent = "✓ Đã nhận gợi ý #" + got;
-        const ph = $(".hint.fresh", $("#hints")); if (ph) ph.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        const ph = $(".hint.fresh", $("#hints"));
       };
       const loadQ = () => {
         if (locked) return;

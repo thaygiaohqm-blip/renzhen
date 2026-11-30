@@ -197,3 +197,56 @@ ruby { ruby-align: center; margin: 0 .07em; } rt { letter-spacing: 0; white-spac
 
 .hk-switch{grid-template-columns:repeat(4,1fr)}
 @media (max-width:420px){.hk-switch{font-size:13px}}
+
+/* ---------- điện thoại: các tab con nằm trên đầu trang, mỗi tab gồm biểu tượng + tên ---------- */
+.tabbar .tb-l{display:none}
+@media (max-width:760px){
+  body > nav.tabbar{position:sticky !important;top:var(--hk-h,0px);bottom:auto !important;left:auto;right:auto;z-index:70;display:flex !important;gap:0;overflow-x:auto;scrollbar-width:none;border-top:0 !important;border-bottom:1px solid var(--line,#e5e0d4);background:var(--surface,#fff);padding:0 !important;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  body > nav.tabbar::-webkit-scrollbar{display:none}
+  body > nav.tabbar a{flex:1 0 auto !important;min-width:56px;display:flex !important;flex-direction:column;align-items:center;justify-content:center;gap:3px !important;padding:8px 6px 7px !important;font-size:10.5px !important;font-weight:700;line-height:1.15;white-space:nowrap;color:var(--ink-3,#5d6b6a);border-bottom:3px solid transparent}
+  body > nav.tabbar a svg{width:21px !important;height:21px !important;flex:none}
+  body > nav.tabbar a span:not(.tb-l){font-size:0}
+  body > nav.tabbar .tb-l{display:block;font-style:normal;font-size:10.5px;font-weight:700}
+  body > nav.tabbar a[aria-current="page"]{color:var(--brand-ink,#0b3b3b);border-bottom-color:var(--coral,#ed3838)}
+  body > nav.tabbar a[aria-current="page"] svg{color:var(--coral,#ed3838)}
+  body{padding-bottom:0 !important}
+  .toast{bottom:20px !important}
+  body[data-renzhen] .aside{bottom:0 !important}
+  body[data-renzhen] .hk-fab{bottom:calc(14px + env(safe-area-inset-bottom)) !important}
+  .tabbar{padding-bottom:0 !important}
+}
+
+/* thanh trên cùng: nhóm liên kết co giãn/cuộn ngang, không bao giờ đè lên cụm công cụ bên phải */
+.hk-strip__in{min-width:0}
+.hk-strip__brand{flex:none}
+.hk-strip__nav{flex:1 1 0;min-width:0;overflow-x:auto;scrollbar-width:none}
+.hk-strip__nav::-webkit-scrollbar{display:none}
+.hk-strip__tools{flex:none}
+@media (min-width:761px) and (max-width:1380px){
+  .hk-strip__nav a{padding:9px 10px;font-size:13px}
+  .hk-strip__nav{gap:2px}
+  .hk-strip__tools .hk-btn span,.hk-strip__tools .acct-btn>:not(.acct-av){display:none}
+}
+
+.hk-strip__in{max-width:1560px}
+.hk-strip__grow{flex:0 0 0;min-width:0}
+
+/* công tắc bấm-để-lật của flashcard */
+.rzflip{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:0 0 10px}
+.rzflip__tg,.rzflip__now{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--line,#d9d3c4);background:var(--surface,#fff);color:var(--ink,#0b3b3b);border-radius:999px;padding:7px 14px;font:700 13px/1 inherit;font-family:inherit;cursor:pointer}
+.rzflip__tg:hover,.rzflip__now:hover{border-color:var(--coral,#ed3838)}
+.rzflip__sw{position:relative;width:30px;height:18px;border-radius:999px;background:#c9c3b3;flex:none;transition:background .15s}
+.rzflip__sw::after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .15s}
+.rzflip__tg[aria-pressed="true"] .rzflip__sw{background:var(--mint,#27c4b5)}
+.rzflip__tg[aria-pressed="true"] .rzflip__sw::after{transform:translateX(12px)}
+.rzflip__now{display:none;background:var(--coral,#ed3838);border-color:var(--coral,#ed3838);color:#fff}
+html[data-clickflip="0"] .rzflip__now{display:inline-flex}
+html[data-clickflip="0"] [data-flip]:not(button),html[data-clickflip="0"] .card__face.back,html[data-clickflip="0"] .yf-q[data-flip]{cursor:auto !important;-webkit-user-select:text;user-select:text}
+@media (max-width:520px){
+  .hk-strip__brand{margin-right:0}
+  .hk-strip__brand>:not(img){display:none}
+  .hk-strip__in{gap:8px;padding-left:10px;padding-right:10px}
+  .hk-strip__tools{flex:1 1 0;min-width:0;overflow-x:auto;scrollbar-width:none;justify-content:flex-end}
+  .hk-strip__tools::-webkit-scrollbar{display:none}
+  .hk-strip__tools>*{flex:none}
+}

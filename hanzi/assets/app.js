@@ -754,19 +754,20 @@
         $("[data-again]").onclick = init; afterDone(main, ok, seen || 1); return;
       }
       const r = queue[i], st = P.known[r.k] ? '<span class="state state--ok">Đã thuộc</span>' : P.wrong[r.k] ? '<span class="state state--rv">Cần ôn</span>' : "";
-      main.innerHTML = '<div class="stage stage--wide">' + toolbar() + '<div class="sbar"><a class="x" href="' + href(S) + '">✕ Thoát</a><div class="bar"><i style="width:' + Math.round(100 * i / queue.length) + '%"></i></div><span class="cnt">' + (i + 1) + "/" + queue.length + "</span></div>" +
+      main.innerHTML = '<div class="stage stage--wide">' + toolbar() + (window.RZFlip ? RZFlip.bar() : "") + '<div class="sbar"><a class="x" href="' + href(S) + '">✕ Thoát</a><div class="bar"><i style="width:' + Math.round(100 * i / queue.length) + '%"></i></div><span class="cnt">' + (i + 1) + "/" + queue.length + "</span></div>" +
         '<div class="flip' + (flipped ? " is-flipped" : "") + (dir ? " deal-" + dir : "") + '"><div class="flip__inner">' +
         '<div class="kcard"><div class="card__face front" data-flip tabindex="0" role="button" aria-label="Lật thẻ"><div class="card__top"><span class="tag tag--lv">' + LVN[r.l] + "</span>" + st + '<span class="card__num">' + String(i + 1).padStart(3, "0") + " <small>/ " + queue.length + '</small></span></div><div class="card__main"><div class="fglyph" lang="zh">' + r.k + '</div></div><div class="card__actions"><button class="icon-btn" type="button" data-flip>' + ICON_FLIP + " Lật thẻ</button></div></div></div>" +
         '<div class="kcard"><div class="card__face back" tabindex="-1">' + detailHTML(r, true) + '<p class="back-hint">Chạm vào chỗ trống để lật lại · vuốt trái/phải để đổi thẻ</p></div></div></div></div>' +
         '<div class="ctl"><button class="btn btn--coral" type="button" data-act="no">↺ Chưa thuộc</button><button class="nav-btn" type="button" data-act="prev" aria-label="Thẻ trước">‹</button><button class="nav-btn" type="button" data-act="next" aria-label="Thẻ sau">›</button><button class="btn btn--primary" type="button" data-act="ok">✓ Đã thuộc</button></div>' +
         '<p class="kbd-hint"><kbd>Space</kbd> lật thẻ · <kbd>←</kbd><kbd>→</kbd> chuyển thẻ · <kbd>1</kbd> chưa thuộc · <kbd>2</kbd> đã thuộc</p><p class="swipe-hint" aria-hidden="true"><span>‹</span> Vuốt phải: thẻ trước · Vuốt trái: thẻ sau <span>›</span></p></div>';
       $$("[data-opt]").forEach(b => b.onclick = () => { const v = b.dataset.opt; if (v === "shuffle") opt.shuffle = true; else if (v === "order") opt.shuffle = false; else opt.onlyNew = v === "new"; init(); });
-      $$("[data-flip]").forEach(el => el.addEventListener("click", ev => { ev.stopPropagation(); if (performance.now() - swipedAt < 400) return; turn(); }));
+      $$("[data-flip]").forEach(el => el.addEventListener("click", ev => { ev.stopPropagation(); if (performance.now() - swipedAt < 400) return; if (window.RZFlip && !RZFlip.on()) return; turn(); }));
+      if (window.RZFlip) RZFlip.wire(main, turn);
       $$("[data-act]").forEach(b => b.onclick = () => act(b.dataset.act));
       const back = $(".card__face.back"); fillStrokes(back); fillWords(back);
       const loc = back.querySelector(".kd__loc");
-      if (loc) loc.onclick = ev => { ev.stopPropagation(); const more = back.querySelector(".kd__more"), open = more.hidden; more.hidden = !open; loc.setAttribute("aria-expanded", open); loc.classList.toggle("is-open", open); if (open) setTimeout(() => more.scrollIntoView({ block: "nearest", behavior: calm() ? "auto" : "smooth" }), 30); };
-      back.addEventListener("click", ev => { if (ev.target.closest("button,a,input,[data-k],[data-comp],[data-say],.part,.kd__more table,.kd__loc")) return; if (performance.now() - swipedAt < 400) return; turn(); });
+      if (loc) loc.onclick = ev => { ev.stopPropagation(); const more = back.querySelector(".kd__more"), open = more.hidden; more.hidden = !open; loc.setAttribute("aria-expanded", open); loc.classList.toggle("is-open", open); };
+      back.addEventListener("click", ev => { if (ev.target.closest("button,a,input,[data-k],[data-comp],[data-say],.part,.kd__more table,.kd__loc")) return; if (performance.now() - swipedAt < 400) return; if (window.RZFlip && !RZFlip.on()) return; turn(); });
       bindSwipe();
     }
     const turn = () => { flipped = !flipped; const f = $(".flip"); f.classList.remove("deal-next", "deal-prev"); f.classList.toggle("is-flipped", flipped); const b = $(".card__face.back"); if (b) b.scrollTop = 0; };
@@ -885,8 +886,8 @@
         if (open) html += "</ol></li>";
         $(".th__toc-slot").outerHTML = '<nav class="th__toc" id="th-toc" aria-label="Mục lục"><b>Mục lục</b><ol class="th__tl">' + html + "</ol></nav>";
         const toTop = $(".th__top"), nav = $("#th-toc");
-        $$("[data-to]").forEach(l => l.onclick = ev => { ev.preventDefault(); const t = document.getElementById(l.dataset.to); if (t) { t.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" }); t.classList.remove("flash"); void t.offsetWidth; t.classList.add("flash"); } });
-        toTop.onclick = () => nav.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" });
+        $$("[data-to]").forEach(l => l.onclick = ev => { ev.preventDefault(); const t = document.getElementById(l.dataset.to); if (t) { t.scrollIntoView({ behavior: "auto", block: "start" }); t.classList.remove("flash"); void t.offsetWidth; t.classList.add("flash"); } });
+        toTop.onclick = () => nav.scrollIntoView({ behavior: "auto", block: "start" });
         const onS = () => { if (!nav.isConnected) { window.removeEventListener("scroll", onS); return; } toTop.hidden = nav.getBoundingClientRect().bottom > 0; };
         window.addEventListener("scroll", onS, { passive: true }); onS();
       }

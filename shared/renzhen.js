@@ -6,6 +6,23 @@
   const root = base.replace(/shared\/$/, "");
   const PRODUCTS = [];
   window.RENZHEN = { products: PRODUCTS, root };
+  /* công tắc "bấm vào thẻ để lật" dùng chung cho mọi flashcard: tắt đi thì bôi đen/copy chữ trên thẻ mà không bị lật */
+  const FLIPKEY = "renzhen:clickflip";
+  const flipOn = () => { try { return localStorage.getItem(FLIPKEY) !== "0"; } catch (e) { return true; } };
+  const flipSync = () => {
+    const on = flipOn(); document.documentElement.dataset.clickflip = on ? "1" : "0";
+    document.querySelectorAll(".rzflip__tg").forEach(b => { b.setAttribute("aria-pressed", on); const t = b.querySelector("b"); if (t) t.textContent = on ? "Bật" : "Tắt"; });
+  };
+  window.RZFlip = {
+    on: flipOn,
+    bar: () => '<div class="rzflip"><button type="button" class="rzflip__tg" data-rzf-tg aria-pressed="true" title="Bật: bấm vào thẻ là lật. Tắt: bấm vào thẻ không lật, để bôi đen và sao chép chữ."><span class="rzflip__sw"></span>Bấm vào thẻ để lật: <b>Bật</b></button><button type="button" class="rzflip__now" data-rzf-now>↻ Lật thẻ</button></div>',
+    wire: (root, flipFn) => {
+      root.querySelectorAll("[data-rzf-tg]").forEach(b => b.addEventListener("click", () => { try { localStorage.setItem(FLIPKEY, flipOn() ? "0" : "1"); } catch (e) { /* bỏ qua */ } flipSync(); }));
+      root.querySelectorAll("[data-rzf-now]").forEach(b => b.addEventListener("click", () => flipFn()));
+      flipSync();
+    }
+  };
+  flipSync();
 
   const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
@@ -38,6 +55,12 @@
     sw.innerHTML = link("hanzi", "<i>Super </i>Hanzi") + link("cihui", "<i>Super </i>Cihui") + link("yufa", "<i>Super </i>Yufa") + link("youxi", "<i>Super </i>Youxi") + link("kouyu", "<i>Super </i>Kouyu") + link("giaotrinh", "Giáo trình") + link("tracuu", "Tra cứu");
     document.body.insertBefore(sw, document.body.firstChild);
     document.body.insertBefore(s, document.body.firstChild);
+    // thanh tab con: đưa lên đầu trang, mỗi tab có biểu tượng + tên
+    ready(() => {
+      const tb = document.querySelector("nav.tabbar"); if (!tb) return;
+      tb.querySelectorAll("a").forEach((x) => { if (x.querySelector(".tb-l")) return; const t = x.getAttribute("aria-label") || x.title || ""; const em = document.createElement("em"); em.className = "tb-l"; em.textContent = t; x.appendChild(em); });
+      sw.after(tb);
+    });
     const setH = () => document.documentElement.style.setProperty("--hk-h", s.offsetHeight + "px");
     setH(); window.addEventListener("resize", setH); if (window.ResizeObserver) new ResizeObserver(setH).observe(s);
     // màu giao diện và tài khoản của từng app được chuyển lên thanh chung (giữ nguyên nút để mã của app vẫn hoạt động)
@@ -51,7 +74,7 @@
   }
 
   /* ---------- Trang chủ: màu giao diện, tài khoản, hộp thoại đăng nhập ngay tại chỗ ---------- */
-  if (page === "home" || page === "hanzi" || page === "youxi" || page === "kouyu" || page === "giaotrinh" || page === "tracuu") ready(() => {
+  if (page === "home" || page === "hanzi" || page === "yufa" || page === "youxi" || page === "kouyu" || page === "giaotrinh" || page === "tracuu") ready(() => {
     const tools = document.querySelector("[data-hk-tools]");
     const applyTheme = id => { if (!id || id === "reu") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = id; };
     applyTheme(get("renzhen:theme"));

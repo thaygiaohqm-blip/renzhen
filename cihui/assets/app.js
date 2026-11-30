@@ -243,8 +243,8 @@
       const items = LV[l.id] ? LV[l.id].topics.flatMap(t => t.items) : [];
       const st = l.ready ? (items.length ? `Đã học ${fmt(learnedIn(items))}/${fmt(items.length)}` : "Sẵn sàng") : "Đang biên soạn";
       return `<a class="step" data-lv="${l.id}" href="#/${l.id}">
-        <span class="step__lv">${l.name}</span><span class="step__n">${fmt(l.target)} mục từ</span>
-        <span class="step__st">${st}</span><span class="step__ja" aria-hidden="true">${"一二三四五六七"[i]}</span></a>`;
+        <span class="step__lv"><small>HSK</small><b>${l.name.replace(/^HSK\s*/, "")}</b></span><span class="step__n"><b>${fmt(l.target)}</b><small>mục từ</small></span>
+        <span class="step__st">${st.replace(/^Đã học (.+)$/, "<small>Đã học</small><b>$1</b>")}</span><span class="step__ja" aria-hidden="true">${"一二三四五六七"[i]}</span></a>`;
     }).join("");
     const pool = allItems().filter(e => e.e && /[一-龯]/.test(e.e));
     const demoItem = pool.length ? pool[Math.floor(Math.random() * pool.length)] : allItems().filter(e => e.vi && /[一-龯]/.test(e.w))[Math.floor(Math.random() * 400)] || null;
@@ -288,7 +288,7 @@
     if (toLv) toLv.onclick = () => {
       const w = main.querySelector("#goi-levels"); if (!w) return;
       const top = w.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--hk-h")) || 0) - 70;
-      scrollTo({ top, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      scrollTo({ top, behavior: "auto" });
       w.classList.remove("is-hint"); void w.offsetWidth; w.classList.add("is-hint");
     };
     if (demoItem) {
@@ -441,7 +441,6 @@
       </div></section>`;
       $$("[data-o]").forEach(b => b.addEventListener("click", () => answer(+b.dataset.o, b)));
       $("[data-skip]").onclick = () => answer(-1);
-      window.scrollTo(0, 0);
     }
     let locked = false;
     function answer(i, btn) {
@@ -684,7 +683,7 @@
     /* --- học thẻ --- */
     function paintCard(dir) {
       const e = items[st.i];
-      stage.innerHTML = `<div class="flip${st.flip ? " is-flipped" : ""}${dir ? " deal-" + dir : ""}"><div class="flip__inner">${cardFrontHTML(e, st.i, items.length)}${cardBackHTML(e)}</div></div>` +
+      stage.innerHTML = (window.RZFlip ? RZFlip.bar() : "") + `<div class="flip${st.flip ? " is-flipped" : ""}${dir ? " deal-" + dir : ""}"><div class="flip__inner">${cardFrontHTML(e, st.i, items.length)}${cardBackHTML(e)}</div></div>` +
         `<div class="ctl"><button class="btn btn--coral" type="button" data-act="rv">↺ Chưa thuộc</button>
           <button class="nav-btn prev" type="button" data-act="prev" aria-label="Mục trước">‹</button>
           <button class="nav-btn" type="button" data-act="next" aria-label="Mục sau">›</button>
@@ -697,8 +696,10 @@
         ev.stopPropagation();
         if (ev.target.closest("[data-say]")) return;
         if (performance.now() - swipedAt < 400) return;   // vừa vuốt xong thì không tính là chạm để lật
+        if (window.RZFlip && !RZFlip.on() && !ev.currentTarget.matches("button")) return;   // đã tắt "bấm thẻ để lật"
         turn();
       }));
+      if (window.RZFlip) RZFlip.wire(stage, turn);
       $$("[data-act]", stage).forEach(b => b.addEventListener("click", () => act(b.dataset.act)));
       bindSwipe();
     }
@@ -777,8 +778,6 @@
         st.i = (st.i + 1) % items.length; st.flip = false;
       }
       paint(dir);
-      const cur = $('[aria-current="true"]', wl);
-      if (cur) { const top = cur.offsetTop - wl.offsetTop, h = wl.clientHeight; if (top < wl.scrollTop || top > wl.scrollTop + h - cur.offsetHeight) wl.scrollTop = top - h / 3; }
     }
 
     /* --- trắc nghiệm --- */

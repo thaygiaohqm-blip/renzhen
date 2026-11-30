@@ -205,10 +205,10 @@
       if (i >= q.length) { main.innerHTML = `<div class="stage"><div class="res"><div class="res__score">${q.length}<small> thẻ</small></div><p>Bạn đã xem hết bộ thẻ.</p><div class="act" style="justify-content:center"><a class="btn btn--ghost" href="${back}">Thoát</a><button class="btn btn--primary" data-again>Học lại</button></div></div></div>`; $("[data-again]").onclick = () => { q = shuffle(L); i = 0; flip = false; render(); }; return; }
       const p = q[i], e = p.ex[0];
       main.innerHTML = `<div class="stage"><div class="sbar"><a class="x" href="${back}">✕ Thoát</a>${bar(i, q.length)}<span class="cnt">${i + 1}/${q.length}</span></div>
-        <div class="q yf-q" data-flip tabindex="0" style="cursor:pointer;min-height:260px"><p class="q__ask">${LVN[p.lv]} · ${esc(gName(p.g))} · ${esc(cName(p.c))}</p><div class="q__big" lang="zh">${esc(p.p)}</div>
+        ${window.RZFlip ? RZFlip.bar() : ""}<div class="q yf-q" data-flip tabindex="0" style="cursor:pointer;min-height:260px"><p class="q__ask">${LVN[p.lv]} · ${esc(gName(p.g))} · ${esc(cName(p.c))}</p><div class="q__big" lang="zh">${esc(p.p)}</div>
         ${flip ? `<div class="yf-box" style="margin-top:12px">${p.vi ? esc(p.vi) : "Chưa có giải thích tiếng Việt; xem mẫu và ví dụ theo chuẩn."}</div>${e ? `<div class="yf-sent"><div class="jp ${SHOW_PY ? "" : "yf-hide"}" lang="zh">${ruby(e.zh)}</div></div>` : ""}` : `<p class="q__vi" style="margin-top:16px">Bấm để lật thẻ</p>`}</div>
         <div class="act"><button class="btn btn--coral" data-no>↺ Chưa thuộc</button><button class="btn btn--ghost" data-flipb>Lật thẻ</button><button class="btn btn--primary" data-yes>✓ Đã thuộc</button></div></div>`;
-      $("[data-flip]").onclick = () => { flip = !flip; render(); }; $("[data-flipb]").onclick = () => { flip = !flip; render(); };
+      $("[data-flip]").onclick = () => { if (window.RZFlip && !RZFlip.on()) return; flip = !flip; render(); }; if (window.RZFlip) RZFlip.wire(main, () => { flip = !flip; render(); }); $("[data-flipb]").onclick = () => { flip = !flip; render(); };
       $("[data-yes]").onclick = () => { setKnown(p.id, true); i++; flip = false; render(); }; $("[data-no]").onclick = () => { setKnown(p.id, false); i++; flip = false; render(); };
       KEYS = ev => { if (ev.key === " ") { ev.preventDefault(); flip = !flip; render(); } else if (ev.key === "1") $("[data-no]").click(); else if (ev.key === "2") $("[data-yes]").click(); };
     };

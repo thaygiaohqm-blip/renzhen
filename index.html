@@ -53,12 +53,16 @@
       <p class="eyebrow"><span class="dot"></span>认真 · rènzhēn · nghiêm túc học thật để tới đích cuối cùng</p>
       <h1>Học tiếng Trung <em>bằng cả quyết tâm.</em></h1>
       <p class="lead">Chữ Hán, từ vựng, ngữ pháp và luyện nói theo chuẩn HSK 3.0 mới nhất, trong cùng một bộ công cụ. Chỉ cần bạn nghiêm túc và kỉ luật.</p>
+      <form class="hero__search" action="tracuu/" method="get" role="search" onsubmit="event.preventDefault();var q=this.q.value.trim();location.href='tracuu/'+(q?'#/?q='+encodeURIComponent(q):'')">
+        <span class="hero__search-ic" aria-hidden="true">🔎</span>
+        <input type="search" name="q" placeholder="Tra cứu từ vựng, chữ Hán, ngữ pháp… (gõ chữ Hán, pinyin hoặc tiếng Việt)" aria-label="Tra cứu" autocomplete="off">
+        <button class="btn btn--red" type="submit">Tra cứu</button>
+      </form>
       <div class="hero__cta">
         <a class="btn btn--red btn--lg" href="hanzi/">Học chữ Hán với Super Hanzi</a>
         <a class="btn btn--ghost btn--lg" href="cihui/">Học từ vựng với Super Cihui</a>
         <a class="btn btn--ghost btn--lg" href="yufa/">Học ngữ pháp với Super Yufa</a>
         <a class="btn btn--ghost btn--lg" href="kouyu/">Luyện nói HSKK với Super Kouyu</a>
-        <a class="btn btn--ghost btn--lg" href="tracuu/">🔎 Tra cứu từ vựng, chữ Hán, ngữ pháp</a>
         <a class="btn btn--game btn--lg" href="youxi/">🎮 Chơi game với Super Youxi</a>
       </div>
       <dl class="stats">

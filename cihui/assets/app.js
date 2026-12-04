@@ -42,7 +42,7 @@
     get(k, d) { try { const v = localStorage.getItem("rz:cihui:" + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
     set(k, v) { try { localStorage.setItem("rz:cihui:" + k, JSON.stringify(v)); } catch (e) { /* bỏ qua */ } }
   };
-  const S = Object.assign({ kanji: true, romaji: false, furi: true, quizDir: "jv" }, store.get("settings", {})); S.romaji = false; /* chỉ giữ pinyin trên chữ */
+  const S = Object.assign({ kanji: true, romaji: false, furi: true, quizDir: "jv", packBy: "abc", packSize: 25 }, store.get("settings", {})); S.romaji = false; /* chỉ giữ pinyin trên chữ */
   const P = Object.assign({ ok: {}, rv: {}, gt: {}, clr: 0 }, store.get("progress", {}));
   try { const th = localStorage.getItem("renzhen:theme"); if (th) S.theme = th; } catch (e) { /* bỏ qua */ }     // màu giao diện dùng chung cả Super Renzhen
   const saveS = () => { store.set("settings", S); try { if (S.theme) localStorage.setItem("renzhen:theme", S.theme); } catch (e) { /* bỏ qua */ } };
@@ -175,7 +175,28 @@
   function afterDone(root, right, total) {
     const fg = root.querySelector(".score-ring .fg");
     if (fg) requestAnimationFrame(() => requestAnimationFrame(() => { fg.style.strokeDashoffset = fg.dataset.off; }));
-    if (total && right / total >= .7) setTimeout(() => celebrate(root.querySelector(".score-ring"), true), 650);
+    if (total && right / total >= .7) fireworks(root.querySelector(".score-ring"));
+  }
+  /* đúng 3 phát pháo hoa rồi dừng; chống gọi lặp khi màn hình vẽ lại */
+  let fwAt = 0;
+  function fireworks(el) {
+    if (!el || calm() || Date.now() - fwAt < 4000) return;
+    fwAt = Date.now();
+    const r = el.getBoundingClientRect(), cs = getComputedStyle(document.documentElement);
+    const cols = ["--mint", "--coral", "--green", "--brand-ink"].map(v => cs.getPropertyValue(v).trim()).filter(Boolean).concat(["#f5b800", "#ed3838", "#27c4b5"]);
+    [[-0.9, -0.6, 500], [0.9, -0.9, 1050], [0, -1.3, 1600]].forEach(([fx, fy, delay]) => setTimeout(() => {
+      const x0 = r.left + r.width / 2 + fx * r.width * .7, y0 = r.top + r.height / 2 + fy * r.height * .6, n = 42, col = cols[Math.floor(Math.random() * cols.length)];
+      for (let i = 0; i < n; i++) {
+        const d = document.createElement("i"); d.className = "confetto spark";
+        d.style.cssText = `left:${x0}px;top:${y0}px;background:${i % 4 ? col : cols[(i + 2) % cols.length]};width:7px;height:7px;border-radius:50%;`;
+        document.body.appendChild(d);
+        const ang = (i / n) * Math.PI * 2 + Math.random() * .3, dist = 90 + Math.random() * 80;
+        d.animate([{ transform: "translate(-50%,-50%) scale(1)", opacity: 1 },
+          { transform: `translate(calc(-50% + ${Math.cos(ang) * dist}px), calc(-50% + ${Math.sin(ang) * dist}px)) scale(1)`, opacity: 1, offset: .6 },
+          { transform: `translate(calc(-50% + ${Math.cos(ang) * dist * 1.1}px), calc(-50% + ${Math.sin(ang) * dist * 1.1 + 40}px)) scale(.3)`, opacity: 0 }],
+          { duration: 1100, easing: "cubic-bezier(.15,.7,.3,1)" }).onfinish = () => d.remove();
+      }
+    }, delay));
   }
 
   /* ------------------------------------------------------------ tiện ích */
@@ -528,6 +549,23 @@
   }
 
   /* ------------------------------------------------------------ cấp độ */
+  /* chia gói: theo bảng chữ cái (mặc định, 30 từ) hoặc theo chủ đề (15 hoặc 25 từ mỗi gói) */
+  function packsFor(lv, D) {
+    if (S.packBy !== "topic" || !window.MD_TOPICS || !MD_TOPICS.map[lv]) return D.topics;
+    const flat = D.topics.flatMap(t => t.items), codes = MD_TOPICS.map[lv].split(" ");
+    if (codes.length !== flat.length) return D.topics;
+    const size = S.packSize === 15 ? 15 : 25, by = {};
+    flat.forEach((e, i) => (by[codes[i]] = by[codes[i]] || []).push(e));
+    const out = [];
+    MD_TOPICS.order.forEach(c => {
+      const list = by[c]; if (!list) return;
+      const chunks = [];
+      for (let i = 0; i < list.length; i += size) chunks.push(list.slice(i, i + size));
+      if (chunks.length > 1 && chunks[chunks.length - 1].length < size / 3) chunks[chunks.length - 2] = chunks[chunks.length - 2].concat(chunks.pop());
+      chunks.forEach((items, k) => out.push({ id: `c${size}-${c}-${k + 1}`, ja: MD_TOPICS.ja[c], vi: MD_TOPICS.names[c] + (chunks.length > 1 ? ` · phần ${k + 1}/${chunks.length}` : ""), desc: "", items }));
+    });
+    return out;
+  }
   async function level(lv) {
     const L = levelOf(lv);
     if (!L) return notFound();
@@ -547,24 +585,34 @@
     }
     const D = await load(lv);
     const items = D.topics.flatMap(t => t.items);
+    const packs = packsFor(lv, D), byTopic = packs !== D.topics;
     const ok = learnedIn(items);
+    const chooser = `<div class="packby" role="group" aria-label="Cách chia gói">
+        <span class="packby__l">Chia gói theo</span>
+        <button type="button" data-packby="abc" aria-pressed="${!byTopic}">Bảng chữ cái <small>30 từ/gói</small></button>
+        <button type="button" data-packby="topic" aria-pressed="${byTopic}">Chủ đề</button>
+        ${byTopic ? `<span class="packby__l">Mỗi gói</span><button type="button" data-packsize="15" aria-pressed="${S.packSize === 15}">15 từ</button><button type="button" data-packsize="25" aria-pressed="${S.packSize !== 15}">25 từ</button>` : ""}</div>`;
     main.innerHTML = band({ big: L.name, title: `Từ vựng ${L.name}`, text: esc(L.blurb), extra: tabs,
       meta: `<b>${fmt(ok)} / ${fmt(items.length)}</b><span>mục đã học</span>${meter(ok, items.length)}` }) +
       `<section class="sec"><div class="wrap">
-        <div class="sec__head"><h2>${D.topics.length} gói chủ đề</h2><p class="sec__lead">Mỗi gói có đủ bốn chế độ luyện và tải được về Anki, Quizlet hoặc Excel.</p></div>
-        <ul class="rows">${D.topics.map(t => {
+        <div class="sec__head"><h2>${packs.length} gói ${byTopic ? "theo chủ đề" : "theo bảng chữ cái"}</h2><p class="sec__lead">Mỗi gói có đủ bốn chế độ luyện và tải được về Anki, Quizlet hoặc Excel.</p></div>
+        ${chooser}
+        <ul class="rows">${packs.map(t => {
           const k = learnedIn(t.items);
           return `<li class="row"><a href="#/${lv}/${t.id}">
             <span><span class="row__ja" lang="zh">${jp(t.ja, { hl: false })}</span><br><span class="row__vi">${esc(t.vi)}</span></span>
             <span class="row__side"><b>${t.items.length}</b> mục<br>${k ? `đã học ${k}` : "chưa học"}${meter(k, t.items.length)}</span></a></li>`;
         }).join("")}</ul>
       </div></section>`;
+    $$("[data-packby]").forEach(b => b.addEventListener("click", () => { S.packBy = b.dataset.packby; saveS(); level(lv); }));
+    $$("[data-packsize]").forEach(b => b.addEventListener("click", () => { S.packSize = +b.dataset.packsize; saveS(); level(lv); }));
     current = { refresh: () => level(lv) };
   }
 
   async function topicStudy(lv, tid) {
     const D = await load(lv);
-    const T = D.topics.find(t => t.id === tid);
+    let T = D.topics.find(t => t.id === tid);
+    if (!T && /^c(15|25)-/.test(tid)) { const keep = [S.packBy, S.packSize]; S.packBy = "topic"; S.packSize = +tid.slice(1, 3); T = packsFor(lv, D).find(t => t.id === tid); [S.packBy, S.packSize] = keep; }
     if (!T) return notFound();
     const L = levelOf(lv);
     study({ title: `${L.name} · ${T.vi}`, titleJa: T.ja, sub: T.desc, crumb: `Các chủ đề ${L.name}`, crumbHref: `#/${lv}`,
@@ -800,7 +848,11 @@
     }
 
     /* --- trắc nghiệm --- */
-    function newQuiz() { st.streak = 0; st.quiz = { deck: shuffle(items), k: 0, right: 0, wrong: [], answered: null, opts: null }; }
+    function newQuiz(dir, deck) {
+      st.streak = 0; clearInterval(st.tm); st.tm = null;
+      const d = deck || shuffle(all);   // luôn làm đủ các câu của cả gói, không chỉ từ cần ôn
+      st.quiz = { deck: d, dir, dirs: d.map(() => dir === "both" ? (Math.random() < .5 ? "jv" : "vj") : dir), k: 0, right: 0, wrong: [], answered: null, opts: null, t0: Date.now(), limit: d.length * 3 };
+    }
     function makeOpts(e) {
       /* chọn đáp án nhiễu giống đáp án đúng cả ở mặt chữ Nhật lẫn nghĩa tiếng Việt, cùng từ loại → không lộ đáp án qua hình thức */
       const mE = HKD.shape(meaningOf(e), "vi");
@@ -814,7 +866,21 @@
       return shuffle([e, ...picks]);
     }
     function paintQuiz() {
-      if (!st.quiz) newQuiz();
+      clearInterval(st.tm); st.tm = null;
+      if (!st.quiz) {
+        const n = all.length, last = S.quizDir;
+        stage.innerHTML = `<div class="card"><div class="quiz quiz--setup">
+          <div class="card__top"><span>Trắc nghiệm</span><span class="card__num">${n} <small>câu</small></span></div>
+          <div class="quiz__q"><div class="back__mean">Chọn chế độ làm bài</div>
+            <div class="card__hint">Làm đủ ${n} câu của gói trong ${n * 3} giây (3 giây mỗi câu). Đồng hồ chỉ bắt đầu chạy sau khi bạn chọn.</div></div>
+          <div class="qmodes">
+            <button class="btn btn--primary btn--lg" type="button" data-qm="jv">Trung → Việt<small>Xem chữ Hán, chọn nghĩa</small></button>
+            <button class="btn btn--primary btn--lg" type="button" data-qm="vj">Việt → Trung<small>Xem nghĩa, chọn chữ Hán</small></button>
+            <button class="btn btn--primary btn--lg" type="button" data-qm="both">Cả hai<small>Xen kẽ ngẫu nhiên</small></button>
+          </div></div></div>`;
+        $$("[data-qm]", stage).forEach(b => { if (b.dataset.qm === last) b.classList.add("is-last"); b.onclick = () => { S.quizDir = b.dataset.qm; saveS(); newQuiz(b.dataset.qm); paintQuiz(); }; });
+        return;
+      }
       const q = st.quiz;
       if (q.k >= q.deck.length) {
         clearInterval(st.tm); st.tm = null;
@@ -822,18 +888,17 @@
           `<button class="btn btn--primary" type="button" data-again>Làm lại</button>${q.wrong.length ? '<button class="btn btn--ghost" type="button" data-wrong>Chỉ làm lại câu sai</button>' : ""}`);
         afterDone(stage, q.right, q.deck.length);
         report(q, "quiz", q.right, q.deck.length);
-        $("[data-again]", stage).onclick = () => { newQuiz(); paintQuiz(); };
-        const w = $("[data-wrong]", stage); if (w) w.onclick = () => { const d = shuffle(q.wrong); newQuiz(); st.quiz.deck = d; st.quiz.reported = true; paintQuiz(); };
+        $("[data-again]", stage).onclick = () => { st.quiz = null; paintQuiz(); };
+        const w = $("[data-wrong]", stage); if (w) w.onclick = () => { newQuiz(q.dir, shuffle(q.wrong)); st.quiz.reported = true; paintQuiz(); };
         return;
       }
       const e = q.deck[q.k];
       if (!q.opts) q.opts = makeOpts(e);
-      if (!q.t0) { q.t0 = Date.now(); q.limit = q.deck.length * 3; }   // 3 giây mỗi từ: gói 30 từ có 90 giây
-      const jv = S.quizDir === "jv";
+      const jv = q.dirs[q.k] === "jv";
       const prompt = jv ? `<div class="say" lang="zh">${jp(e.c || e.w)}</div>${S.romaji ? `<div class="romaji">${esc(e.c ? e.cr : e.r)}</div>` : ""}`
                         : `<div class="back__mean">${esc(meaningOf(e))}</div>`;
       stage.innerHTML = `<div class="card"><div class="quiz">
-        <div class="card__top"><button class="icon-btn quiz__dir" type="button" data-dir>${jv ? "Trung → Việt" : "Việt → Trung"}</button>
+        <div class="card__top"><span class="quiz__dir">${jv ? "Trung → Việt" : "Việt → Trung"}</span>
           <span class="quiz__timer" data-timer>⏱ --:--</span><span class="card__num">${q.k + 1} <small>/ ${q.deck.length}</small></span></div>
         <div class="quiz__q">${prompt}${jv ? `<button class="icon-btn" type="button" data-say="${esc(surf(e.c || e.w))}">${ICON_SPEAK} Nghe</button>` : ""}</div>
         <div class="opts">${q.opts.map((o, i) => `<button class="opt${jv ? "" : " jp-opt"}" type="button" data-o="${i}" ${jv ? "" : 'lang="zh"'}><span class="k">${i + 1}</span><span>${jv ? esc(meaningOf(o)) : jp(o.c || o.w, { hl: false })}</span></button>`).join("")}</div>
@@ -841,13 +906,14 @@
         <div class="card__actions" data-next-wrap hidden><button class="btn btn--primary" type="button" data-next>Câu tiếp</button></div>
       </div></div>`;
       bindSpeak(stage);
+      const tickId = st.tm = setInterval(() => tick(), 250);
       const tick = () => {
+        if (st.quiz !== q || st.mode !== "quiz" || !stage.isConnected) { clearInterval(tickId); return; }
         const left = Math.max(0, q.limit - Math.ceil((Date.now() - q.t0) / 1000)), el = $("[data-timer]", stage);
         if (el) { el.textContent = `⏱ ${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`; el.classList.toggle("is-low", left <= 15); }
-        if (left <= 0) { clearInterval(st.tm); st.tm = null; q.timeout = true; q.k = q.deck.length; paintQuiz(); }
+        if (left <= 0) { clearInterval(tickId); st.tm = null; q.timeout = true; q.k = q.deck.length; paintQuiz(); }
       };
-      tick(); st.tm = setInterval(tick, 250);
-      $("[data-dir]", stage).onclick = () => { S.quizDir = jv ? "vj" : "jv"; saveS(); paintQuiz(); };
+      tick();
       $$("[data-o]", stage).forEach(b => b.addEventListener("click", () => answerQuiz(+b.dataset.o)));
       $("[data-next]", stage).onclick = nextQuiz;
       if (q.answered != null) answerQuiz(q.answered, true);
@@ -1008,7 +1074,7 @@
     document.addEventListener("keydown", onKey);
     current = {
       refresh: paint,
-      destroy() { document.removeEventListener("keydown", onKey); document.removeEventListener("click", closeMenu); if (scrim) scrim.remove(); }
+      destroy() { clearInterval(st.tm); st.tm = null; st.quiz = null; document.removeEventListener("keydown", onKey); document.removeEventListener("click", closeMenu); if (scrim) scrim.remove(); }
     };
     paint();
   }

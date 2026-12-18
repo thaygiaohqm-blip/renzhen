@@ -189,7 +189,7 @@
     }
     return out;
   }
-  const wordRow = (r, k) => '<button type="button" class="wrow" data-wid="' + esc(r[0]) + '"><span class="wrow__w" lang="zh">' + jpHTML(r[1], k) + '</span><span class="wrow__m">' + esc(r[2]) + "</span></button>";
+  const wordRow = (r, k) => '<div class="wrowx"><button type="button" class="wrow" data-wid="' + esc(r[0]) + '"><span class="wrow__w" lang="zh">' + jpHTML(r[1], k) + '</span><span class="wrow__m">' + esc(r[2]) + '</span></button><button type="button" class="wrowx__say" data-say="' + esc(surfOf(r[1])) + '" aria-label="Nghe từ" title="Nghe từ">🔊</button></div>';
   async function fillWords(root) {
     for (const el of $$("[data-words]", root)) {
       el.innerHTML = '<p class="note">Đang tải từ vựng từ Super Cihui…</p>';
@@ -234,7 +234,7 @@
       '<dl class="wd__dl"><dt>Nghĩa</dt><dd><b>' + esc(e.vi) + "</b></dd>" + (e.hv ? "<dt>Hán Việt</dt><dd class=\"hvv\">" + esc(e.hv) + "</dd>" : "") + "</dl>" +
       (e.c ? '<div class="wd__ph" lang="zh">' + jpHTML(e.c, "", true) + "</div><div class=\"wd__vi\">" + esc(e.cv) + "</div>" : "") +
       (e.e ? '<div class="ex"><div class="ex__ja" lang="zh">' + jpHTML(e.e, "", false) + '</div><div class="ex__vi">' + esc(e.ev) + "</div></div>" : "") +
-      '<div class="kd__acts"><button class="btn btn--ghost btn--sm" type="button" data-say="' + esc(plain(e.e || e.w).replace(/[^\u3400-\u9fff，。！？]/g, "") || surfOf(e.w)) + '">🔊 Nghe</button><a class="btn btn--primary btn--sm" href="' + link + '" target="_blank" rel="noopener">Mở trong Super Cihui ↗</a></div></div>';
+      '<div class="kd__acts"><button class="btn btn--ghost btn--sm" type="button" data-say="' + esc(surfOf(e.w)) + '">🔊 Nghe từ</button>' + (e.e ? '<button class="btn btn--ghost btn--sm" type="button" data-say="' + esc(surfOf(e.e)) + '">🔊 Nghe câu ví dụ</button>' : "") + '<a class="btn btn--primary btn--sm" href="' + link + '" target="_blank" rel="noopener">Mở trong Super Cihui ↗</a></div></div>';
   }
   document.addEventListener("click", e => {
     const w = e.target.closest("[data-wid]"); if (w) { openWord(w.dataset.wid); return; }

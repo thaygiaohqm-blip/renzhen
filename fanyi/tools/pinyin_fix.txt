@@ -1,0 +1,185 @@
+# cụm chữ  pinyin từng chữ (cách nhau dấu cách). Sửa ở đây khi máy đọc sai âm.
+妻子 qī zi
+谁 shéi
+还给您备 hái gěi nín bèi
+我还给他留 wǒ hái gěi tā liú
+写得清清楚楚 xiě de qīng qīng chǔ chǔ
+翻得 fān de
+拍得 pāi de
+小得 xiǎo de
+留得 liú de
+华晟 huá shèng
+覃 qín
+嗯 ǹg
+尽一尽 jìn yi jìn
+尽地主 jìn dì zhǔ
+尽一切 jìn yí qiè
+下一场 xià yì chǎng
+运转得 yùn zhuǎn de
+框 kuàng
+肚子 dù zi
+挨了 ái le
+挨罚 ái fá
+天哪 tiān na
+开门哪 kāi mén na
+拧 nǐng
+白切 bái qiē
+切粽子 qiē zòng zi
+切开 qiē kāi
+他倒把 tā dào bǎ
+珩 héng
+似甘蔗 sì gān zhe
+磨叽 mò ji
+模糊 mó hu
+一晃 yí huàng
+仔仔细细 zǐ zǐ xì xì
+成对地 chéng duì de
+挣了 zhèng le
+# 为 = là, làm
+为准  wéi -
+人为损  - wéi -
+货物为  - - wéi
+本品为  - - wéi
+期限为  - - wéi
+许可为  - - wéi
+方为合  - wéi -
+视为  - wéi
+更为  - wéi
+依次为  - - wéi
+信息为  - - wéi
+仅为  - wéi
+录用为  - - wéi
+工资为  - - wéi
+期为三  - wéi -
+实际为  - - wéi
+时间为  - - wéi
+发电量为  - - - wéi
+实物为  - - wéi
+# 得 = phải (děi)
+事得马  - děi -
+一定得请  - - děi -
+表得往  - děi -
+谁得先  - děi -
+病情得  - - děi
+我们就得  - - - děi
+我得  - děi
+更得留  - děi -
+我就得  - - děi
+就得赔  - děi -
+得等明天  děi - - -
+就得下架  - děi - -
+得先  děi -
+公司就得  - - - děi
+本身就得  - - - děi
+您得录  - děi -
+标得写  - děi -
+您得保  - děi -
+圈就得  - - děi
+预测得改  - - děi -
+生意就得  - - - děi
+还得送  - děi -
+妈们也得  - - - děi
+问题得解  - - děi -
+虾苗得是  - - děi -
+准得乐  - děi -
+# 得 bổ ngữ (de)
+疼得  - de
+想得周  - de -
+信得过  - de -
+完得早  - de -
+养得  - de
+说得对  - de -
+说得有  - de -
+受得了  - de -
+配合得  - - de
+问得  - de
+印得  - de
+吃得起  - de -
+尝得出  - de -
+烘得  - de
+卖得  - de
+看得很  - de -
+潮得  - de
+好得多  - de -
+画得  - de
+对得上  - de -
+害得  - de
+怪不得  - - de
+# khác
+孙女婿  - - xu
+亲戚们  - qi -
+万模次  - mú -
+模时  mú -
+货没收  - méi -
+客人没收  - - méi -
+研究  yán jiū
+研究研究  yán jiu yán jiu
+甘蔗  gān zhe
+亲自调的  - - tiáo -
+慢慢调  - - tiáo
+上调  - tiáo
+还给他看  hái - - -
+重来  chóng -
+千重  - chóng
+万重  - chóng
+不重翻  - chóng -
+口感弹  - - tán
+只弹  - tán
+地弹  - tán
+扎肉  zā ròu
+炸豆腐  zhá - -
+教教  jiāo jiāo
+教我  jiāo -
+教了  jiāo -
+教大家  jiāo - -
+你教  - jiāo
+教你  jiāo -
+又冲  - chòng
+不冲  - chòng
+冲着  chòng -
+冲你  chòng -
+冲您  chòng -
+雨也冲不  - - chōng -
+属相  - xiang
+外壳  - ké
+还得  - děi
+我也得  - - děi
+侠也得  - - děi
+鹿也得  - - děi
+您得穿  - děi -
+您得说  - děi -
+据得齐  - děi -
+得花钱  děi - -
+得进口  děi - -
+解得请  - děi -
+她得走  - děi -
+料得用  - děi -
+边得能  - děi -
+续也得  - - děi
+也得注  - děi -
+余韵长  - - cháng
+余韵很长  - - - cháng
+悠长  - cháng
+长粒  cháng -
+长头发  cháng - -
+米长  - cháng
+太长  - cháng
+最长六  - cháng -
+时间长  - - cháng
+时长  - cháng
+桥很长  - - cháng
+页长  - cháng
+三相  - xiàng
+相的接线  xiàng - - -
+不得了  - dé liǎo
+背了一夜  bēi - - -
+难处  - chu
+铺在水  pū - -
+还给我压岁  hái gěi - - -
+怎么还给我  - - hái - -
+闻得到  - de -
+对咯  - lo
+不够咯  - - lo
+圩  xū
+意思  yì si
+一氧化碳  yī yǎng huà tàn

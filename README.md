@@ -10,6 +10,7 @@ cihui/                Super Cihui: 11.000 từ vựng HSK 1–7–9 (bản 2026)
 yufa/                 Super Yufa: 593 điểm ngữ pháp (bản 2026) + 239 điểm mở rộng; dữ liệu sinh bằng yufa/tools/build26.py; có tab "Giáo trình" chờ nội dung
 tracuu/               Super Chaxun: tra cứu từ vựng, chữ Hán, ngữ pháp, câu ví dụ; không có dữ liệu riêng, đọc thẳng data của cihui, hanzi, yufa
 kouyu/                Super Kouyu: luyện nói HSKK; nội dung ở kouyu/tools/c_*.py, sinh data bằng kouyu/tools/build.py
+fanyi/                Super Fanyi: sách "Nhịp cầu Việt – Trung" 50 bài luyện biên phiên dịch; nội dung ở fanyi/tools/src/*.md, sinh data bằng fanyi/tools/build.py
 youxi/                Super Youxi: 5 trò chơi; api/youxi.js lưu bảng xếp hạng và ghép trận bằng Redis
 api/                  đăng ký, đăng nhập, lưu tiến độ, ủng hộ (Vercel Functions)
 package.json, vercel.json, .env.example
@@ -34,6 +35,7 @@ Một tài khoản dùng chung cho cả năm app. Tiến độ mỗi app lưu ri
 - Ngữ pháp: giải thích tiếng Việt ở `yufa/tools/data/vi-gram.txt` (đã có cho 129 điểm HSK 1–2), rồi chạy `python3 yufa/tools/build_gram.py`.
 - Chữ Hán: `hanzi/tools/data/`, rồi chạy `python3 hanzi/tools/build.py`.
 - Luyện nói: sửa các file `kouyu/tools/c_chu.py`, `c_zhong.py`, `c_gao.py`, rồi chạy `python3 kouyu/tools/build.py` (cần `pip install pypinyin`).
+- Phiên dịch: sửa lời ở `fanyi/tools/src/b01.md` … `b50.md`, rồi chạy `python3 fanyi/tools/build.py` (cần `pip install pypinyin jieba`). Chữ nào máy đọc sai pinyin thì thêm một dòng vào `fanyi/tools/pinyin_fix.txt`. Tranh ở `fanyi/img/`. Dấu "đã học" và lựa chọn hiện/ẩn pinyin lưu trên máy người học (khoá `renzhen:fy:*`).
 - Giáo trình ngữ pháp: khi có giáo trình, cấu hình danh sách bài trong tab "Giáo trình" của `yufa/assets/app.js` (hàm `giaotrinh`).
 
 ## Màu giao diện và tài khoản dùng chung

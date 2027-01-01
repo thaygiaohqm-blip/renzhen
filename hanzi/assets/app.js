@@ -103,10 +103,132 @@
       el.innerHTML = strokeSvg(r.k) + (K.S[r.k] ? '<button class="btn btn--ghost btn--sm" type="button" data-play>▶ Xem thứ tự nét</button>' : "<span>Chưa có dữ liệu nét.</span>");
     }
   }
+  document.addEventListener("click", async e => {
+    const vo = e.target.closest("[data-vopen]");
+    if (vo) {
+      const r = A.by[vo.dataset.vopen], box = vo.closest("[data-viet]"); if (!r || !box) return;
+      await loadS(r.l); if (!K.S[r.k]) { box.innerHTML = '<span class="viet__n">Chữ này chưa có dữ liệu nét để luyện viết.</span>'; return; }
+      mountPad(box, r, {}); return;
+    }
+  });
   document.addEventListener("click", e => {
     const b = e.target.closest("[data-play]"); if (!b) return;
     const box = b.closest(".strokes"); box.classList.remove("play"); void box.offsetWidth; box.classList.add("play");
   });
+
+
+  /* ---------- luyện viết tay theo nét mờ ---------- */
+  const VIET_KEY = "renzhen:hanzi:viet";
+  let VIET = {}; try { VIET = JSON.parse(localStorage.getItem(VIET_KEY) || "{}") || {}; } catch (e) { VIET = {}; }
+  const saveViet = () => { try { localStorage.setItem(VIET_KEY, JSON.stringify(VIET)); } catch (e) { /* bỏ qua */ } };
+  const NS = "http://www.w3.org/2000/svg";
+  /* nhận dạng nét: so đường viết với hình dạng (outline) của nét mẫu bằng mặt nạ canvas */
+  const CS = 4, CW = 109 * CS, maskCache = {};
+  const mkCv = () => { const c = document.createElement("canvas"); c.width = c.height = CW; return c; };
+  function strokeMask(k, i, d, anchor) {
+    const key = k + "#" + i; if (maskCache[key]) return maskCache[key];
+    const c = mkCv(), x = c.getContext("2d", { willReadFrequently: true }); x.scale(CS, CS);
+    const P = new Path2D(d); x.fillStyle = "#000"; x.fill(P);
+    const base = x.getImageData(0, 0, CW, CW).data;
+    x.strokeStyle = "#000"; x.lineWidth = 17; x.lineJoin = "round"; x.stroke(P);
+    const wide = x.getImageData(0, 0, CW, CW).data, core = new Uint8Array(CW * CW), ok = new Uint8Array(CW * CW);
+    let n = 0, far = [0, 0], fd = -1; const ax = anchor[0] * CS, ay = anchor[1] * CS;
+    for (let p = 0; p < CW * CW; p++) {
+      if (wide[p * 4 + 3] > 40) ok[p] = 1;
+      if (base[p * 4 + 3] > 127) { core[p] = 1; n++; const px = p % CW, py = (p / CW) | 0, dd = Math.hypot(px - ax, py - ay); if (dd > fd) { fd = dd; far = [px / CS, py / CS]; } }
+    }
+    return (maskCache[key] = { core, ok, n, far, ext: fd / CS, path: P });
+  }
+  function strokeScore(user, m, anchor) {
+    const pts = [user[0]]; for (let i = 1; i < user.length; i++) { const l = pts[pts.length - 1]; if (Math.hypot(user[i][0] - l[0], user[i][1] - l[1]) >= 1.2) pts.push(user[i]); }
+    const last = user[user.length - 1]; if (pts[pts.length - 1] !== last) pts.push(last);
+    let inside = 0; for (const p of pts) { const px = Math.round(p[0] * CS), py = Math.round(p[1] * CS); if (px >= 0 && py >= 0 && px < CW && py < CW && m.ok[py * CW + px]) inside++; }
+    const prec = inside / pts.length;
+    const c = mkCv(), x = c.getContext("2d", { willReadFrequently: true }); x.scale(CS, CS); x.lineCap = x.lineJoin = "round"; x.lineWidth = 15; x.strokeStyle = "#000";
+    x.beginPath(); x.moveTo(pts[0][0], pts[0][1]); if (pts.length === 1) x.lineTo(pts[0][0] + .1, pts[0][1]); for (let i = 1; i < pts.length; i++) x.lineTo(pts[i][0], pts[i][1]); x.stroke();
+    const dr = x.getImageData(0, 0, CW, CW).data; let cov = 0; for (let p = 0; p < CW * CW; p++) if (m.core[p] && dr[p * 4 + 3] > 40) cov++;
+    const coverage = cov / Math.max(1, m.n), sd = Math.hypot(pts[0][0] - anchor[0], pts[0][1] - anchor[1]);
+    const ed = Math.hypot(last[0] - m.far[0], last[1] - m.far[1]), ea = Math.hypot(last[0] - anchor[0], last[1] - anchor[1]);
+    const dot = m.ext < 14;
+    const ok = prec > .8 && coverage > (dot ? .35 : .55) && sd < 26 && (dot || ed < ea);
+    return { ok, prec, coverage, sd };
+  }
+  const padHTML = () => '<div class="pad"><div class="pad__board"><svg class="pad__svg" viewBox="0 0 109 109" aria-label="Ô viết chữ Hán"><g class="pad__grid"><path d="M0 0L109 109M109 0L0 109M54.5 0V109M0 54.5H109"/></g><g class="pad__guide"></g><g class="pad__hint"></g><g class="pad__done"></g><path class="pad__live" d=""/></svg></div>' +
+    '<div class="pad__side"><div class="pad__msg" role="status" aria-live="polite"></div><div class="pad__prog"><i></i></div><div class="pad__cnt"></div>' +
+    '<div class="pad__btns"><button type="button" class="btn btn--ghost btn--sm" data-p="hint">💡 Gợi ý nét</button><button type="button" class="btn btn--ghost btn--sm" data-p="demo">▶ Xem mẫu</button><button type="button" class="btn btn--ghost btn--sm" data-p="reset">↺ Viết lại</button></div>' +
+    '<label class="pad__tg"><input type="checkbox" data-p="guide" checked> Hiện nét mờ</label></div></div>';
+  function mountPad(box, r, opt) {
+    opt = opt || {};
+    box.innerHTML = padHTML();
+    const svg = $(".pad__svg", box), gG = $(".pad__guide", box), gH = $(".pad__hint", box), gD = $(".pad__done", box), live = $(".pad__live", box);
+    const msg = $(".pad__msg", box), prog = $(".pad__prog i", box), cnt = $(".pad__cnt", box);
+    const S = K.S[r.k]; if (!S) { box.innerHTML = '<p class="note">Chữ này chưa có dữ liệu nét để luyện viết.</p>'; return { destroy() { } }; }
+    const D = S[0], LAB = S[1], n = D.length;
+    let cur = 0, fails = 0, drawing = false, pts = [], busy = false, guide = true, mistakes = 0, alive = true, timer = 0;
+    const mk = (d, cls, w) => { const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); p.setAttribute("class", cls); if (w) p.style.strokeWidth = w; return p; };
+    const say = (t, cls) => { msg.textContent = t; msg.className = "pad__msg" + (cls ? " is-" + cls : ""); };
+    const refresh = () => {
+      gG.innerHTML = ""; gH.innerHTML = "";
+      if (guide) D.forEach((d, i) => { if (i >= cur) gG.appendChild(mk(d, "g" + (i === cur ? " g--cur" : ""))); });
+      if (guide && cur < n) {
+        const s = LAB[cur] || [54, 54], c = document.createElementNS(NS, "circle");
+        c.setAttribute("cx", s[0]); c.setAttribute("cy", s[1]); c.setAttribute("r", 3.2); c.setAttribute("class", "pad__start"); gH.appendChild(c);
+        const t = document.createElementNS(NS, "text"); t.setAttribute("x", s[0]); t.setAttribute("y", s[1] + 1.3); t.setAttribute("class", "pad__no"); t.textContent = cur + 1; gH.appendChild(t);
+      }
+      prog.style.width = Math.round(100 * cur / n) + "%"; cnt.textContent = cur < n ? "Nét " + (cur + 1) + " / " + n : "Đủ " + n + " nét";
+    };
+    const finish = () => {
+      VIET[r.k] = (VIET[r.k] || 0) + 1; saveViet();
+      say(mistakes ? "Hoàn thành! Chữ đã đủ nét." : "Tuyệt vời! Viết đúng cả " + n + " nét, không sai nét nào.", "ok");
+      box.classList.add("is-done"); if (!calm()) { const b = $(".pad__board", box); b.animate([{ boxShadow: "0 0 0 0 rgba(39,196,181,.6)" }, { boxShadow: "0 0 0 18px rgba(39,196,181,0)" }], { duration: 700 }); }
+      if (opt.onDone) opt.onDone(mistakes);
+    };
+    const accept = i => {
+      const p = mk(D[i], "done"); gD.appendChild(p);
+      if (!calm()) p.animate([{ opacity: .2 }, { opacity: 1 }], { duration: 260 });
+      cur = i + 1; fails = 0; refresh();
+      if (cur >= n) finish(); else say("Đúng rồi! Viết nét tiếp theo.", "ok");
+    };
+    const pulse = i => {
+      gH.querySelectorAll(".pad__demo").forEach(x => x.remove());
+      const p = mk(D[i], "pad__demo"); gH.appendChild(p);
+      if (!calm()) p.animate([{ opacity: 0 }, { opacity: 1 }, { opacity: .2 }, { opacity: 1 }], { duration: 900 });
+      clearTimeout(timer); timer = setTimeout(() => p.remove(), 2600);
+    };
+    const toPt = e => { const q = svg.createSVGPoint(); q.x = e.clientX; q.y = e.clientY; const m = svg.getScreenCTM(); return m ? (p => [p.x, p.y])(q.matrixTransform(m.inverse())) : [0, 0]; };
+    const lineD = a => a.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + "," + p[1].toFixed(1)).join("");
+    const down = e => { if (busy || cur >= n || (e.button != null && e.button > 0)) return; e.preventDefault(); drawing = true; pts = [toPt(e)]; try { svg.setPointerCapture(e.pointerId); } catch (x) { /* bỏ qua */ } live.setAttribute("d", lineD([pts[0], [pts[0][0] + .01, pts[0][1]]])); live.classList.remove("bad"); };
+    const move = e => { if (!drawing) return; e.preventDefault(); const p = toPt(e), l = pts[pts.length - 1]; if (Math.hypot(p[0] - l[0], p[1] - l[1]) > .6) { pts.push(p); live.setAttribute("d", lineD(pts)); } };
+    const up = e => {
+      if (!drawing) return; drawing = false; e.preventDefault();
+      if (pts.length < 2) pts.push([pts[0][0] + .2, pts[0][1]]);
+      const res = strokeScore(pts, strokeMask(r.k, cur, D[cur], LAB[cur]), LAB[cur]);
+      if (res.ok) { live.setAttribute("d", ""); accept(cur); return; }
+      mistakes++; fails++;
+      // viết đúng nhưng sai thứ tự?
+      let other = -1; for (let j = cur + 1; j < n; j++) if (strokeScore(pts, strokeMask(r.k, j, D[j], LAB[j]), LAB[j]).ok) { other = j; break; }
+      live.classList.add("bad"); busy = true;
+      setTimeout(() => { live.setAttribute("d", ""); live.classList.remove("bad"); busy = false; }, 420);
+      if (!calm()) svg.animate([{ transform: "translateX(0)" }, { transform: "translateX(-6px)" }, { transform: "translateX(5px)" }, { transform: "translateX(0)" }], { duration: 260 });
+      if (other >= 0) { say("Đó là nét số " + (other + 1) + ". Hãy viết nét số " + (cur + 1) + " trước.", "bad"); pulse(cur); }
+      else { say(fails >= 2 ? "Chưa đúng. Hãy đi theo nét vừa hiện, bắt đầu từ chấm tròn." : "Chưa đúng, thử lại nhé. Viết đúng hướng và đúng chỗ của nét mờ.", "bad"); if (fails >= 2) pulse(cur); }
+    };
+    svg.addEventListener("pointerdown", down); svg.addEventListener("pointermove", move); svg.addEventListener("pointerup", up); svg.addEventListener("pointercancel", up);
+    const reset = () => { cur = 0; fails = 0; mistakes = 0; gD.innerHTML = ""; live.setAttribute("d", ""); box.classList.remove("is-done"); busy = false; refresh(); say(guide ? "Viết theo nét mờ, bắt đầu từ chấm tròn số 1." : "Viết chữ từ trí nhớ, nét nào sai sẽ được gợi ý.", ""); };
+    box.addEventListener("click", e => {
+      const b = e.target.closest("[data-p]"); if (!b || b.type === "checkbox") return; const a = b.dataset.p;
+      if (a === "reset") reset();
+      else if (a === "hint") { if (cur < n) { pulse(cur); say("Nét số " + (cur + 1) + ": bắt đầu từ chấm tròn.", ""); } }
+      else if (a === "demo") {
+        if (busy) return; busy = true; reset(); busy = true; let i = 0;
+        const step = () => { if (!alive) return; if (i >= n) { setTimeout(() => { if (!alive) return; reset(); busy = false; }, 900); return; } gD.appendChild(mk(D[i], "done demo")); if (!calm()) gD.lastChild.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300 }); i++; setTimeout(step, calm() ? 200 : 520); };
+        say("Đang viết mẫu…", ""); step();
+      }
+    });
+    box.addEventListener("change", e => { const c = e.target.closest('input[data-p="guide"]'); if (!c) return; guide = c.checked; refresh(); say(guide ? "Viết theo nét mờ." : "Chế độ không nét mờ: viết từ trí nhớ.", ""); });
+    reset();
+    return { destroy() { alive = false; clearTimeout(timer); } };
+  }
 
   /* ---------- hiệu ứng đúng / sai (cùng kiểu với Super Cihui) ---------- */
   const calm = () => window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -293,7 +415,7 @@
     if (!o) return;
     if (mode === "push") { if (CUR && CUR !== o) KSTACK.push(CUR); } else if (mode !== "back") KSTACK = [];
     CUR = o;
-    $("#kbody").innerHTML = o.comp ? compHTML(o) : detailHTML(o) + '<div class="kd__acts"><button class="btn ' + (P.known[o.k] ? "btn--primary" : "btn--ghost") + ' btn--sm" type="button" data-known="' + o.k + '">' + (P.known[o.k] ? "✓ Đã thuộc" : "Đánh dấu đã thuộc") + "</button></div>";
+    $("#kbody").innerHTML = o.comp ? compHTML(o) : detailHTML(o) + '<h4>Luyện viết tay</h4><div class="viet" data-viet="' + o.k + '"><button class="btn btn--primary btn--sm" type="button" data-vopen="' + o.k + '">✍ Tập viết chữ này</button><span class="viet__n">' + (VIET[o.k] ? "Đã viết đúng " + VIET[o.k] + " lần" : "Viết tay theo nét mờ, web kiểm tra từng nét") + '</span></div><div class="kd__acts"><button class="btn ' + (P.known[o.k] ? "btn--primary" : "btn--ghost") + ' btn--sm" type="button" data-known="' + o.k + '">' + (P.known[o.k] ? "✓ Đã thuộc" : "Đánh dấu đã thuộc") + "</button></div>";
     $("#kbody").scrollTop = 0;
     if (!dlg.open) dlg.showModal();
     if (!o.comp) { fillStrokes($("#kbody")); fillWords($("#kbody")); }
@@ -489,6 +611,7 @@
   /* ---------- trang một phạm vi ---------- */
   const svg = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + "</svg>";
   const ICO = {
+    viet: svg('<path d="M4 20l1-4L16.5 4.5a2 2 0 0 1 2.8 0l.2.2a2 2 0 0 1 0 2.8L8 19z"/><path d="M14 7l3 3"/><path d="M4 20h16" stroke-opacity=".45"/>'),
     flash: svg('<rect x="3" y="7" width="14" height="12" rx="2.2"/><path d="M7 7V5.2A1.2 1.2 0 0 1 8.2 4H19a2 2 0 0 1 2 2v8.8a1.2 1.2 0 0 1-1.2 1.2H17"/><path d="M7 12h6M7 15h3"/>'),
     mc1: svg('<path d="M4 5h16v10H9l-4 4v-4H4z"/><path d="M8 9h8M8 12h5"/>'),
     mc2: svg('<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/>'),
@@ -503,6 +626,7 @@
   function modesFor(S) {
     const m = [
       { id: "flash", t: "Flashcard", d: "Lật thẻ: mặt trước là chữ, mặt sau đủ thông tin" },
+      { id: "viet", t: "Luyện viết", d: "Viết tay từng nét theo chữ mờ, đúng thứ tự nét" },
       ...(S.tab === "hsk" ? [{ id: "goi", t: "Flashcard theo gói", d: "Chia chữ thành gói 10 hoặc 20 chữ để học từng chút" }] : []),
       { id: "mc1", t: "Chữ → Hán Việt", d: "Nhìn chữ, chọn âm Hán Việt" },
       { id: "mc2", t: "Hán Việt + nghĩa → chữ", d: "Nhìn âm Hán Việt và nghĩa, chọn chữ" },
@@ -737,6 +861,31 @@
     $$("[data-pk]").forEach(b => b.onclick = () => { PACK = +b.dataset.pk; try { localStorage.setItem("renzhen:hanzi:pack", PACK); } catch (e) { /* bỏ qua */ } draw(); });
     draw();
   }
+
+  /* ---------- chế độ Luyện viết: đi lần lượt từng chữ của phạm vi ---------- */
+  async function vViet(S) {
+    main.innerHTML = hero("Luyện viết · " + esc(S.title), "Đang tải dữ liệu nét…", "");
+    await Promise.all(uniq(S.list.map(r => r.l)).map(loadS));
+    const list = S.list.filter(r => K.S[r.k]), per = 10;
+    if (!list.length) { main.innerHTML = hero("Luyện viết · " + esc(S.title), "", "") + '<div class="wrap"><a class="crumb" href="' + href(S) + '">← ' + esc(S.title) + '</a><p class="empty">Phạm vi này chưa có dữ liệu nét để luyện viết.</p></div>'; return; }
+    let idx = 0, pad = null;
+    const wrote = () => list.filter(r => VIET[r.k]).length;
+    const render = () => {
+      if (pad) pad.destroy();
+      const r = list[idx], pg = Math.floor(idx / per), chips = list.slice(pg * per, pg * per + per);
+      main.innerHTML = hero("Luyện viết · " + esc(S.title), "Viết tay từng nét theo chữ mờ, đúng thứ tự. Nét đúng sẽ được tô đậm, nét sai thì viết lại. Chỉ gồm những chữ đã có dữ liệu nét (" + list.length + "/" + S.list.length + " chữ).", pill("Đã luyện viết", wrote() + "/" + list.length)) +
+        '<div class="wrap viet-wrap"><a class="crumb" href="' + href(S) + '">← ' + esc(S.title) + '</a>' +
+        '<div class="vchips" role="tablist" aria-label="Chọn chữ">' + chips.map(c => '<button type="button" class="vchip' + (c === r ? " is-cur" : "") + (VIET[c.k] ? " is-ok" : "") + '" data-vi="' + list.indexOf(c) + '" lang="zh">' + c.k + "</button>").join("") + '</div>' +
+        '<div class="vgrid"><div class="vmain" id="vpad"></div><aside class="vinfo"><div class="vinfo__g" lang="zh">' + r.k + '</div><div class="vinfo__hv">' + esc(r.hv) + '</div><div class="vinfo__p" lang="zh">' + esc((r.on || []).slice(0, 3).join("・")) + '</div><div class="vinfo__m">' + esc(r.m) + '</div><div class="tags"><span class="tag tag--lv">' + LVN[r.l] + '</span><span class="tag">' + r.s + ' nét</span></div>' +
+        '<button type="button" class="btn btn--ghost btn--sm" data-vsay>🔊 Nghe</button></aside></div>' +
+        '<div class="vnav"><button type="button" class="btn btn--ghost" data-vgo="-1"' + (idx === 0 ? " disabled" : "") + '>← Chữ trước</button><span class="vnav__c">' + (idx + 1) + " / " + list.length + '</span><button type="button" class="btn btn--primary" data-vgo="1" id="vnext"' + (idx === list.length - 1 ? " disabled" : "") + '>Chữ sau →</button></div></div>';
+      pad = mountPad($("#vpad"), r, { onDone: () => { const nx = $("#vnext"); if (nx && !nx.disabled) { nx.classList.add("is-pulse"); const c = $$(".vchip")[idx - pg * per]; if (c) c.classList.add("is-ok"); const h = $(".kh__stat .pill b"); if (h) h.textContent = wrote() + "/" + list.length; } } });
+      $$("[data-vi]").forEach(b => b.onclick = () => { idx = +b.dataset.vi; render(); });
+      $$("[data-vgo]").forEach(b => b.onclick = () => { idx = Math.max(0, Math.min(list.length - 1, idx + +b.dataset.vgo)); render(); });
+      const sy = $("[data-vsay]"); if (sy) sy.onclick = () => speak(r.k, sy);
+    };
+    render();
+  }
   function vFlash(S, wrongOnly) {
     const exit = S.exit || href(S);
     const base = wrongOnly ? S.list.filter(r => P.wrong[r.k]) : S.list;
@@ -924,6 +1073,7 @@
       if (ls.length) { const S2 = Object.assign({}, S, { list: ls, title: S.title + " · Gói " + (q + 1), exit: href(S, "goi"), groups: null }); document.title = "Super Hanzi — " + S2.title; return vFlash(S2); }
       return vPacks(S);
     }
+    if (mode === "viet") return vViet(S);
     if (mode === "flash") return vFlash(S);
     if (mode === "wrong") return vFlash(S, true);
     if (/^mc[1-4]$/.test(mode)) return vMC(S, mode);

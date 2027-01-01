@@ -692,3 +692,36 @@ button.oi__g { cursor: pointer; }
 .wrowx .wrow { flex: 1; min-width: 0; width: auto; }
 .wrowx__say { flex: none; width: 44px; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; font-size: 17px; cursor: pointer; }
 .wrowx__say:hover, .wrowx__say.is-playing { border-color: var(--brand-ink); background: var(--mint-soft); }
+
+/* ---- luyện viết tay ---- */
+.pad { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 22px; align-items: start; margin: 8px 0 4px; }
+.pad__board { background: var(--surface); border: 2px solid var(--ink); border-radius: 18px; padding: 8px; box-shadow: 5px 5px 0 var(--ink); }
+.pad__svg { display: block; width: 100%; aspect-ratio: 1; touch-action: none; user-select: none; -webkit-user-select: none; cursor: crosshair; border-radius: 12px; background: #fffdf8; }
+.pad__grid path { stroke: var(--coral); stroke-opacity: .35; stroke-width: .5; stroke-dasharray: 2 2; fill: none; }
+.pad__guide path, .pad__done path { stroke: none; }
+.pad__demo { fill: var(--coral); fill-opacity: .7; stroke: none; }
+.pad__guide .g { fill: var(--ink); fill-opacity: .13; }
+.pad__guide .g--cur { fill: #27c4b5; fill-opacity: .4; }
+.pad__done .done { fill: var(--ink); }
+.pad__demo { stroke: var(--coral); stroke-width: 6; stroke-opacity: .85; }
+.pad__live { fill: none; stroke: #16403f; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; opacity: .9; }
+.pad__live.bad { stroke: var(--coral); }
+.pad__start { fill: var(--coral); stroke: #fff; stroke-width: .8; }
+.pad__no { font: 800 3.4px var(--ui, sans-serif); fill: #fff; text-anchor: middle; pointer-events: none; }
+.pad__msg { min-height: 48px; font-weight: 700; font-size: 16px; line-height: 1.4; padding: 12px 14px; border-radius: 12px; background: var(--mint-soft); color: var(--ink); }
+.pad__msg.is-ok { background: #dff7ef; color: #0b6b4f; } .pad__msg.is-bad { background: #ffe9e6; color: #b3261e; }
+.pad__prog { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 14px 0 6px; } .pad__prog i { display: block; height: 100%; background: var(--mint, #27c4b5); transition: width .25s; }
+.pad__cnt { font-size: 13px; color: var(--muted); font-weight: 600; }
+.pad__btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 10px; }
+.pad__tg { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 600; cursor: pointer; }
+.viet { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 6px 0 14px; } .viet[data-viet] .pad { width: 100%; } .viet__n { color: var(--muted); font-size: 14px; }
+.vchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 18px; }
+.vchip { font-family: var(--jp); font-size: 24px; font-weight: 700; width: 52px; height: 52px; border-radius: 12px; border: 2px solid var(--line); background: var(--surface); cursor: pointer; position: relative; }
+.vchip.is-cur { border-color: var(--ink); background: var(--mint-soft); } .vchip.is-ok::after { content: "✓"; position: absolute; right: 3px; top: 0; font: 800 12px var(--ui); color: #0b8a63; }
+.vgrid { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 24px; align-items: start; }
+.vinfo { border: 1px solid var(--line); border-radius: 16px; padding: 16px; background: var(--surface); text-align: center; }
+.vinfo__g { font-family: var(--jp); font-size: 64px; line-height: 1.1; } .vinfo__hv { font-weight: 800; font-size: 20px; margin-top: 4px; } .vinfo__p { color: var(--coral); font-weight: 700; margin: 2px 0 8px; } .vinfo__m { color: var(--muted); font-size: 14px; margin-bottom: 10px; }
+.vinfo .tags { justify-content: center; margin-bottom: 12px; }
+.vnav { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 22px 0 6px; } .vnav__c { font-weight: 700; color: var(--muted); }
+#vnext.is-pulse { animation: vpulse .9s ease-in-out 3; } @keyframes vpulse { 50% { transform: scale(1.07); } }
+@media (max-width: 760px) { .pad { grid-template-columns: 1fr; } .vgrid { grid-template-columns: 1fr; } .vinfo { display: grid; grid-template-columns: auto 1fr; text-align: left; gap: 4px 14px; align-items: center; } .vinfo__g { grid-row: span 4; font-size: 54px; } .vinfo .tags { justify-content: flex-start; } }
